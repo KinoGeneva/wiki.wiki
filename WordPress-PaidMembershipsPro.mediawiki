@@ -1,8 +1,9 @@
-= Plugin: PaidMembershipsPro
+= Plugin: PaidMembershipsPro=
+Plugin non utilisé depuis plusieurs édition (oct. 2019)
 
 Fonctionnement du plugin Paid Memberships Pro pour l'édition 2015
 
-=== 8 niveaux d'adhésion, dont 5 visibles:
+=== 8 niveaux d'adhésion, dont 5 visibles:===
 
 PARTICIPANT KABARET (COMÉDIENS, ARTISANS, TECHNICIENS) - 1 SESSION    
 Prix: CHF 40.-
@@ -19,13 +20,13 @@ Prix: CHF 90.-
 PARTICIPANT KABARET (RÉALISATEURS)    
 Prix: CHF 150.-
 
-=== Les niveaux non-visibles en frontend:
+=== Les niveaux non-visibles en frontend:===
 
 * Membre Kino (réalisateurs)
 * Membre Kino (comédiens, artisans, techniciens)
 * Membre Comités
 
-=== Page d'inscription
+=== Page d'inscription===
 
 La page d'inscription contenait ce message:
 
