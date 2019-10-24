@@ -1,0 +1,131 @@
+= Performance =
+
+Suite à la migration sur un server Infomaniak Cloud, le site continue à présenter des lenteurs et à consommer beaucoup de RAM.
+
+Les capacités du serveur:
+
+* CPU: 2
+* Mémoire: 6 Go
+* Espace disque: 100 Go
+
+À noter qu'il est possible d'augmenter ces capacités: https://www.infomaniak.com/en/hosting/managed-cloud-server
+
+* 2 CPU / 6 Go : 42.12 CHF / mois
+* 4 CPU / 10 Go : 71.28 CHF / mois
+* 8 CPU / 18 Go : 106.92 CHF / mois
+* 12 CPU / 26 Go : 139.32 CHF / mois
+* 16 CPU / 34 Go : 171.72 CHF / mois
+* 24 CPU / 50 Go : 247.32 CHF / mois
+
+==Notions de performance serveur==
+
+Quelques discussions sur le sujet:
+
+https://premium.wpmudev.org/forums/topic/how-to-track-down-a-memory-leak
+
+"but we just solved a pesky escalting memory use issue that would take down the server on a cycle of about 3-5 days. We discovered a bug in Cpanel with its handling of Fasctcgi process killing that was allowing the numbr of active processes to grow forever without killing any off even though settings were in place to kill them after a certain time period."
+
+
+==Mesures d'optimisation==
+
+Voici quelques optimisations entreprises.
+
+===Suppression du Error Logging===
+
+Le "error logging" était activé, et pourrait être une cause de ralentissement. Il est désormais désactivé (depuis le 27 décembre 2017). Ce réglage est dans le fichier wp-config.php.
+
+**Avant:**
+
+{{{
+ini_set('log_errors','On');
+ini_set('display_errors','Off');
+ini_set('error_reporting', E_ALL );
+
+define('WP_DEBUG', true);
+define('WP_DEBUG_LOG', true);
+define('WP_DEBUG_DISPLAY', false);
+}}}
+
+**Après:** 
+
+{{{
+ini_set('log_errors','Off');
+ini_set('display_errors','Off');
+error_reporting(0);
+
+define('WP_DEBUG', false);
+define('WP_DEBUG_LOG', false);
+define('WP_DEBUG_DISPLAY', false);
+}}}
+
+===Suppression du XML-RPC===
+
+Cette fonctionalité serait une cause possible pour le ralentissement d'un site ([[https://www.digitalocean.com/community/questions/wordpress-server-that-worked-flawlessly-for-months-now-runs-out-of-memory-and-crashes-for-no-apparent-reason-how-to-troubleshoot-and-fix|source]]). Pour exclure cette cause, Manuel a désactivé le service XML-RPC (le 27 décembre 2017):
+
+* les fonctions XML-RPC (dans kinogeneva-settings/utilities.php)
+* l'accès à xml-rpc est interdit via une règle .htaccess:
+
+{{{
+<Files xmlrpc.php>
+Order Deny,Allow
+Deny from all
+</Files>
+}}}
+
+===Cron Job===
+
+Remplacement du wp-cron par un Cron Job du serveur (le 29 décembre 2017).
+
+Infos: http://support.hostgator.com/articles/how-to-replace-wordpress-cron-with-a-real-cron-job
+
+"Linux cron jobs can be controlled by the user, making certain that the items constrained by schedule are run appropriately. Also, for a high-traffic WordPress site, a Linux cron job can assist with reducing the chances of downtime by lowering the bandwidth on the server, thus using less server resources."
+
+Il y a un outil pour programmer un Cron Job chez infomaniak: https://www.infomaniak.com/en/support/faq/2161/task-planner-tool-cronjob
+
+C'est sous Outils : Planificateur de tâches - Cron. Voici le Cron configuré (toutes les 15 minutes):
+https://manager.infomaniak.com/hebergement/tools/cron/log.php/g18934s1i224220?sId=18673
+
+En parallèle, le cron interne de WordPress a été désactivé, avec cette ligne de code dans wp-config.php:
+
+{{{
+define('DISABLE_WP_CRON', true);
+}}}
+
+=== Mesures consommation de RAM===
+
+Selon l'extension UsageDD, voici les charges observées pour certaines pages (décembre 2017):
+
+résultat frontpage:
+
+* 130 Q
+* 1.522s | 2.633s
+* 79.18 MB
+
+résultat page membres:
+
+* 350 Q
+* 1.53s | 2.98s
+* 81.03 MB
+
+résultat page C'est Quoi:
+
+* 111 Q
+* 1.559s | 2.404s
+* 78.94 MB
+
+page Modifier mon profil:
+
+* 182 Q
+* 1.466s | 2.308s
+* 80.13 MB
+
+===Requêtes et Extensions===
+
+Requêtes FrontPage selon QueryMonitor (analyse en décembre 2017):
+
+Queries by Component
+
+* Plugin: buddypress : 20
+* Parent Theme : 44
+* Plugin: js_composer (WPBakery Page Builder (formerly Visual Composer)) : 20
+* Plugin: the-events-calendar : 9

@@ -1,0 +1,32 @@
+= User Groups : Compétences=
+
+Il existe une série de groupes afin de lister les utilisateurs par compétence - comedien, image, postprod-image, postprod-son...
+
+https://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-competences
+
+Etat janvier 2018: 9 groupes sont définis. Ils sont identifiés dans bp-fields.php:
+
+{{{
+// Groupes Compétences
+$kino_fields['group-comp-comedien'] = 278 ;
+$kino_fields['group-comp-technicien'] = 279 ;
+$kino_fields['group-comp-image'] = 280 ;
+$kino_fields['group-comp-postprod-image'] = 281 ;
+$kino_fields['group-comp-postprod-son'] = 282 ;
+$kino_fields['group-comp-prod-scenar'] = 283 ;
+$kino_fields['group-comp-da-hmc'] = 284 ;
+$kino_fields['group-comp-autres'] = 285 ;
+$kino_fields['group-comp-staff'] = 286 ;
+}}}
+
+==Utilisation des groupes==
+
+Ces groupes sont utilisés sur la page d'impression des fiches. On peut les utiliser comme paramètre "kinorole" pour filtrer les fiches (imprimer un groupe précis). 
+
+Exemple: https://kinogeneva.ch/impression-fiches/?kinorole=postprod
+
+==Comment les kinoïtes sont-ils classés dans ces groupes?==
+
+Cette action est effectuée par le script "kino_super_moulinette" qui, lorsque l'extension Kino-Moulinette est active, va s'exécuter une fois par heure. Elle va classer les inscrits dans les groupes, en fonction des champs de leur profil.
+
+Il existe une fonction, dans kinogeneva-settings, pour ajouter un membre à une compétence: kino_add_to_comp(). 

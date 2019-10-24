@@ -1,0 +1,138 @@
+= Archive des formulaires Contact Form 7
+
+Les formulaires Contact Form 7 utilisés pour l'édition 2015
+
+<<toc>>
+
+=== 1) Formulaire de contact bénévole
+
+Utilisation:
+
+Sur http://kinogeneva.ch/rejoindre-l-equipe/
+
+"Pendant le Kino Kabaret, l’équipe du KinoGeneva s’agrandit considérablement pour des besoins spécifiques et sollicite le concours de nombreux bénévoles dont le travail garantit le bon déroulement de l’événement. Nous avons besoin d’aide dès maintenant pour finir tous les travaux préparatifs ainsi que pendant le Kabaret, selon les profils et disponibilités de chacun.
+
+Vous désirez goûter à l’aventure et souhaitez rejoindre l’équipe? Bienvenu! Remplissez le formulaire ci-dessous et vous serez avisé rapidement! (le plus tôt sera le mieux pour l’équipe organisatrice!)."
+
+{{{
+<p><b>* Prénom</b><br />
+    [text* text-344 id:FirstName placeholder "Indiquer votre prénom"] </p>
+
+<p><b>* Nom</b><br />
+    [text* text-779 id:Name placeholder "Indiquer votre Nom"] </p>
+
+<p><b>* Votre date de naissance</b><br />
+    [text* text-195 id:DateBirth placeholder "jj.mm.year"]
+
+<p><b>* Votre adresse</b><br />
+    [text* text-286 id:adresse placeholder "Rue, n°"] <br />
+    [text* text-265 id:PostalCode placeholder "code postal"] <br />
+    [text* text-38 id:Ville placeholder "Ville"] <br />
+    [text* text-269 id:pays placeholder "Pays"]
+
+<p><b>* Votre téléphone</b><br />
+    [text* text-435 placeholder "séparer par un / si deux numéros"] </p>
+
+<p><b>* Votre email</b><br />
+    [email* your-email placeholder "indiquer une adresse valide pour correspondre avec KinoGeneva"] </p>
+
+<p><b>* Présentez-vous</b><br />
+    [textarea* textarea-408 id:presentation placeholder "Bref texte de présentation (parcours, activité, compétences, etc.)"] </p>
+
+<p><b>* Avez-vous le permis de conduire?</b><br />
+    [radio radio-322 id:DrivingLicense "Oui" "Non"]
+
+<p><b>* Vos disponibilités</b><br />
+    [checkbox* checkbox-307 id:Dispos "Avant le Kabaret (15 décembre 2014 au 11 janvier 2015)" "Tout le kabaret" "12 janvier 17h (soirée d’ouverture)" "13 janvier" "13 janvier 18h (réunion de production session 1)" "14 janvier" "15 janvier" "16 janvier" "16 janvier 18h (réunion de production session 2)" "17 janvier" "17 janvier à 20h (projection session 1)" "18 janvier" "18 janvier 18h (réunion de production session 3)" "19 janvier" "19 janvier à 22h (projection session 2)" "20 janvier" "21 janvier" "21 janvier 20h ou 22h (projection session 3)"] </p>
+
+<p>Précisions sur vos disponibilités:<br />
+    [text text-459 id:DispoPartielles placeholder "Indiquer si vous avez des disponibilités partielles pour certains jours"] </p>
+
+<p><b>Quel(s) poste(s) vous intéresse(nt)?</b><br />
+    [checkbox checkbox-866 "aide de cuisine" "accueil et inscriptions (12, 13, 16 et 18 janvier)" "service au bar" "chargé-e du petit déjeuner" "chauffeur-se" "assistant de production/régie" "accueil entrée projection (17, 19 et 21 janvier)" "installation KinoLab (11 et 12 janvier)" "entretien du Kino Lab" "rangement KinoLab (21 et 22 janvier)" "distribution flyers (8-20 décembre)"] </p>
+
+    [text text-737 id:AutresContributionsPossible placeholder "Indiquer autres contributions possibles"]
+
+<p><b>Si vous avez envie de vous impliquer pleinement avant et/ou durant le Kabaret, noter le poste à responsabilité que vous êtes prêt à assumer?</b><br />
+    [checkbox checkbox-185 id:PosteRespon "gestion hébergements" "gestion bénévoles" "gestion des inscriptions" "gestion des inscriptions (avec une maîtrise avancée du logiciel Excel pour gérer des tableaux complexes)"] </p>
+
+<p><b>Souhaiteriez-vous aider au fonctionnement de KinoGeneva pendant l’année?</b><br />
+    [checkbox checkbox-33 id:rejoindrelquipe "à l’administration" "à l’organisation des soirées de projections bimestrielles" "à l’organisation des Kino Kabarets"] [text text-894 id:rejoindreequiperemarques placeholder "Indiquer autres contributions possibles"]</p>
+
+<p><b>* Informations pour la logistique du Kino Kabaret</b><br />
+Avez vous besoin d’être hébergé-e à Genève pendant le kabaret?:
+    [radio radio-22 id:besoinlogement "Non" "Oui" ] [text text-230 1/ id:remarqueslogement akismet:author placeholder "Saisir vos remarques éventuelles à propos du logement d’accueil"]</p>
+
+<p>* Pouvez-vous héberger un ou plusieurs kinoïtes?
+    [radio radio-122 id:besoinlogement "Non" "Oui"]  [text text-165 1/ id:infoslogement akismet:author placeholder "Indiquer nombre et type de couchages (lits, canapés, chambre à part) et toutes remarques utiles"]</p>
+
+<p>* Est-il possible de tourner chez vous?
+    [radio radio-872 id:lieudetournage "Non" "Oui"] [text text-751 akismet:author placeholder "Indiquer le type de lieu et toute description utile (si décor particulier ou original)"]</p>
+
+<p>* Avez-vous un véhicule disponible?
+    [radio radio-499 id:Vehiculedisponible "Non" "Oui"] [text text-132 akismet:author placeholder "Indiquer le type de véhicule et sa couleur, ainsi que les contraintes éventuelles d’usage (assuré tout conducteur ou seulement vous, disponibilité, etc.)"]</p>
+
+<p>Remarques:<br />
+    [text text-66 id:remarques placeholder "Indiquer tout complément d’information utile"] </p>
+
+<p><b>* Télécharger votre photo (obligatoire, nommer le fichier: prénom_nom.jpg, max. 3Mo):<b><br />
+    [file* file-425 id:photo limit:3000000]
+
+<p><b>Télécharger votre C.V (obligatoire pour poste à responsabilité, facultatif pour les autres, max. 3Mo):<b><br />
+    [file file-725 id:cv limit:3000000]
+
+<p>Finalisez votre inscription comme bénévole en validant le test CAPTCHA ci-dessous, puis cliquez sur ENVOYER et vous recevrez un e-mail de confirmation (le cas échéant, écrivez à: equipe(at)kinogeneva.com). L’équipe entrera en contact avec vous dans les meilleurs délais. <br />
+[captchac captcha-934 size:m]
+[captchar captcha-934 id:benevolatCaptcha placeholder "Indiquer ce que vous lisez ci-dessus (respectez les majuscules éventuelles)"]
+[submit "Envoyer"]</p>
+}}}
+
+Message après inscription:
+
+{{{
+Messages : 
+
+
+Votre inscription pour rejoindre l’équipe de bénévoles pendant le Kino Kabaret a bien été prise en compte. Nous vous contacterons dans les meilleurs délais.
+
+Meilleurs messages,
+Sandrane & Damien, KinoGeneva
+
+--
+Cet email a été envoyé via le formulaire de contact de KinoGeneva. Si vous souhaitez ajouter une information concernant votre inscription, vous pouvez nous écrire (en précisant votre nom dans le sujet de l’e-mail) à: equipe(at)kinogeneva(point)com
+}}}
+
+=== 2) Formulaire de paiement
+
+{{{
+<p><b>* Prénom</b><br />
+    [text* text-314 id:FirstName placeholder "Merci de rappeler votre prénom"] </p>
+
+<p><b>* Nom</b><br />
+    [text* text-736 id:Name placeholder "Merci de rappeler votre Nom"] </p>
+
+<p><b>* e-mail</b><br />
+    [email* your-email placeholder "Merci de rappeler votre e-mail (bien vérifier car adresse de validation)"] </p>
+
+<p><b>Informations pour la logistique du Kino Kabaret</b><br />
+Avez vous besoin d’être hébergé-e à Genève pendant le Kabaret?
+[radio radio-22 id:besoinlogement "Non" "Oui" ] [text text-230 1/ id:remarqueslogement akismet:author placeholder "Saisir vos remarques éventuelles à propos du logement d’accueil"]</p>
+
+<p>Pouvez-vous héberger un ou plusieurs kinoïtes?
+[radio radio-122 id:besoinlogement "Non" "Oui"]  [text text-165 1/ id:infoslogement akismet:author placeholder "Indiquer nombre et type de couchages (lits, canapés, chambre à part) et toutes remarques utiles"]</p>
+
+<p>Est-il possible de tourner chez vous?
+[radio radio-872 id:lieudetournage "Non" "Oui"] [text text-751 akismet:author placeholder "Indiquer le type de lieu et toute description utile (si décor particulier ou original)"]</p>
+
+<p>Avez-vous un véhicule disponible?
+[radio radio-499 id:Vehiculedisponible "Non" "Oui"] [text text-132 akismet:author placeholder "Indiquer le type de véhicule et sa couleur, ainsi que les contraintes éventuelles d’usage (assuré tout conducteur ou pas, disponibilité, etc.)"]</p>
+
+<p>Souhaiteriez-vous aider au fonctionnement de KinoGeneva pendant l’année?
+[checkbox checkbox-33 id:rejoindrelquipe "à l’administration" "à l’organisation des soirées de projections bimestrielles" "à l’organisation des Kino Kabarets"] [text text-894 id:rejoindreequiperemarques placeholder "Indiquer autres contributions possibles"]</p>
+
+<p><b>Remarques:<b><br />
+[text text-66 id:remarques placeholder "Indiquer tout complément d’information utile"] </p>
+
+<p> Finalisez votre inscription en cliquant sur ce bouton et vous recevrez un email de confirmation: <br />
+[submit "Envoyer"]</p>
+}}}

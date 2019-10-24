@@ -1,0 +1,92 @@
+= Interface & terminologie Espace membre
+
+== 1. home de l’espace
+
+contenu de l’accueil à définir (maybe “Recent activity”?)
+
+Charte espace membre: énonce la charte d’utilisation
+
+== 2. Membres = Profil des membres
+
+affiche l’annuaire des membre
+
+Cet annuaire doit être filtrable selon les catégories de membres (rendre combinaisons “ET” “OU” possibles)
+ 
+(compétence, et chaque sous-catégorie; cf. fiche membre)
+
+Mon profil membre: lien vers le profil du membre connecté [lien généré]
+
+== 3 Groupes = Projets de films
+
+affiche tous les projets de films
+
+Cette liste devra être filtrable selon les catégories des films
+(genres, styles; cf. fiche film)
+
+Mes projets de films: lien vers les projets du membre connecté [lien généré]
+
+pouvoir filtrer les projets: ceux qu’il administre (si utilisateur = réalisateur) et/ou ceux qu’il a rejoint (si utilisateur = réal ou autre)
+
+Créer un nouveau projet de film: lien vers création actif [lien à vérifier]
+
+!: Ce lien n’existe au menu que si l’utilisateur qui se connecte = réalisateur
+
+Projeter un film: décrit la procédure pour notifier adminKino d’un film fini à présenter à débattre
+
+Prévoir une fonction dans l’administration d’un projet de film pour notifier l’AdminKino d’un film fini
+cette notification contient notamment un lien temporaire pour le visionnement du film (champs texte)
+puis l’adminKino gère manuellement et répond e-mail, et valide (option sur le projet de film) projection: auto-reply
+
+Infos techniques films: affiche ces infos concernant les films des membres-participants
+Page éditée manuellement
+
+=== 3.1. Activity: Activité (fil d’activité des membres)
+
+réfléchir aux filtres pertinents de mettre en place (ex: nouveaux projets, nouveaux membres, quels projets pour tel membre, quelles sont les annonces sans réponses –cf. 2.3.3 ci-dessous–, etc.) 
+
+=== 3.2. Accueil Groupe = Accueil Projet de film
+
+Actuellement, liste tous les types de notifications par ordre chrono, avec filtre des types. Paraît très forum. 
+
+=== 3.3. Forum
+
+Réfléchir si on garde les forums. Why not? Mais réfléchir à la distinction entre forums génériques et forums liés à un projet de film (si cela existe...)
+
+=== 3.4. Announcements = Annonces
+
+Dans le cadre KinoGeneva, ça servirait à chercher: des personnes/compétences, des décors de tournage, des accessoires, et divers.
+Pouvoir catégoriser les annonces (= prendre les compétences de membres comme catégories, et d’autres comme “décor”)
+Au niveau supérieur (ou sur Activity?) il faudrait rajouter un accès “Annuaire des annonces” où on pourrait toutes les consulter (inter projets) en filtrant les catégories (membres concernés) selon ses compétences et/ou détails (par ex. sexe d’un comédien)
+[si faisable, liste des catégories de base à définir]
+
+=== 3.5. Calendar = Calendrier
+
+Dans le cadre KinoGeneva, indique début et fin d’un projet et quelques dates liées.
+Cool si on peut améliorer son affichage.
+Si faisable, pourrait être utile d’en avoir un au niveau d’un membre, afin qu’il voit les dates des différents projets auxquels il participe.
+[pour une gestion plus pointue, on propose dans un premier temps d’aller sur Trello, afin de vérifier l’usage véritable, voir les éventuelles possibilités API]
+
+=== 3.6. Documents
+
+Les utilisateurs peuvent charger textes et images, films? taille maxi?
+
+=== 3.7. Membres = “Equipe” ou “Membres du projet” ?
+
+[terme à définir, pour éviter confusion avec membre plateforme]
+
+Affiche simplement tous les membres liés au projet de film sur lequel on est.
+Si possible, remonter ce bouton juste après “Accueil”, l’esprit Kino étant de faire des film en équipe.
+
+=== 3.8. Invite = Inviter
+
+Si possible, remonter ce bouton juste après “Annonces”, celui-ci est comme une annonce (on cherche une personne) mais dédiée à quelqu’un (on croit connaître la personne: ex: “tu voudrais pas jouer dans mon film?”).
+
+=== 3.9. Options
+
+=== 3.10. Admin
+
+Ajouter des fonctions: upload de médias (images, links, films, etc.) qu’on retrouve aussi sur la fiche publique. Là qu’on a un bouton pour notifier l’Admin Kino que le film est fini et prêt pour projection?
+
+=== 3.11. Wiki
+
+usage à réfléchir; genre wiki-kinoGeneva

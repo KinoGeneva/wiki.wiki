@@ -1,0 +1,44 @@
+= Lieux de tournage =
+
+Idées en vrac: 
+
+* Afficher une carte Google Map avec tous les lieux de tournage.
+* Automatiser: quand un lieu est proposé (lors de la soumission du formulaire Buddypress), créer un objet "Lieu de tournage".
+* Possibilité d'ajouter des photos.
+
+===Etat en 2017===
+
+Ce qu'on a:
+
+1) Les lieux comme type de contenu "tribe_venue" (produit par l'extension Event Manager de Modern Tribe):\\
+https://kinogeneva.ch/wp-admin/edit.php?post_type=tribe_venue \\
+Utilisé seulement pour cinq lieux (Fonction Cinéma, 76 rte des Acacias, Salle Centrale Madeleine, Alhambra, Kino Lab Kügler).
+
+2) Un champ ACF "lieux_de_tournage" dans le groupe de champs Films (enregistré sur un article "portfolio"). C'est un champ répétiteur qui contient les sous-champs: Adresse, Date, Heure de début et de fin.
+
+3) Une page maintenue à la main:\\
+https://kinogeneva.ch/lieux-de-tournage/
+
+L'idéal serait que cette page soit constituée "automatiquement".
+
+Idées: 
+* créer un template spécifique qui affiche la liste des types de contenu "tribe_venue" (si on choisit cette méthode)
+* faire le lien vers les films qui y ont été tournés (donc ajouter un champ ACF sur la fiche film)
+
+===Questions ===
+
+Devrait-on afficher la liste des lieux **dans la fiche film**?  \\  
+Non. Les fiches des films doivent rester simples, en vue de la promotion des films. Ne pas les surcharger d'informations!
+
+Comment attacher **des images** aux Lieux? \\    
+* Une galerie dans le **champ de contenu** du lieu ?
+* Galerie ACF sur les lieux (s'il s'agit d'un custom post type)?
+
+**Note:** sur la page d'édition des Lieux Event Manager apparait un bloc meta "sidebar". Il est créé par le thème Kleo, et n'a pas de raison d'être pour les Lieux.
+
+=== Issues ===
+
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues?component=lieux%20de%20tournage|Component: lieux de tournage]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/245/page-lieux-de-tournage-possibles-am-liorer|#245: Page lieux de tournage]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/294/page-lieux-de-tournage|#294: Page lieux de tournage]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/163/page-lieux-de-tournage|#163: Page lieux de tournage]] (closed)

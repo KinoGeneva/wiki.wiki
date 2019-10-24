@@ -1,0 +1,23 @@
+= Galerie des photos =
+
+Le site devrait comporter une page "photo-stream", affichant un flux de photos fraichement publiées.
+
+Souhaits:
+
+* Chaque photographe dans le cabaret doit pouvoir uploader des photos!
+* Tout le monde doit pouvoir uploader les photos, pour chaque projet!
+* Il y aura aussi des photos générales: la vie du kabaret, le lieu central.
+
+Manières possibles d'implémenter cela: 
+
+* les photos sont uploadées **sur les éléments portfolio** (films). Mais cela ne donne pas d'endroit aux photos générales.
+* créer un nouveau Content Type "galerie" ou "album photo". Permettre à ces Content Types d'être liés à un Film (ce qui permettra de les montrer sur la page du Film)
+
+Solution d'urgence de l'année 2017:
+
+Champ ACF sur les fiches-projet (c'est le groupe Médias dans ACF)
+
+=== Issues ===
+
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/152/fiches-projet-upload-de-photos|#152: Fiches projet : Upload de photos]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/202/cr-er-une-page-photos-avec-filtres|#202: créer une page photos avec filtres]]

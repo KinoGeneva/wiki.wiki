@@ -1,0 +1,78 @@
+= Les extensions utilisées sur Kinogeneva
+
+<<toc>> 
+
+== Extensions Actives
+
+* KinoGeneva Settings = plugin maison
+* Advanced Cron Manager = pour gestion des "moulinettes"
+* BackUpWordPress
+* bbPress = logiciel de forum = sera utilisé pour des projets de films
+* Black Studio TinyMCE Widget
+
+=== Pour BuddyPress
+
+* BuddyPress - évidemment
+* BP Group Announcements
+* BP Groups Taxo - par imath
+* BP Profile Search
+* BuddyPress Cover Photo
+* BuddyPress Docs
+* BuddyPress Group Email Subscription
+* Buddypress Xprofile Custom Fields Type
+* Buddypress xProfile Rich Text Field
+* Invite Anyone
+
+=== Autres extensions actives
+
+* MailPoet Newsletters + MailPoet Newsletters Premium = vérifier si utile!
+* Menu Items Visibility Control
+* Polylang
+* Simple History
+* WP Better Emails
+* WP Comment Humility
+* WP User Groups = pour classification des inscrits!
+* WPBakery Visual Composer = page builder, utilisé sur bcp de pages
+
+---
+
+== Extensions Désactivées
+
+* BuddyPress Groups Calendar - Par WPMU DEV
+* Export User Data / Exportez les données utilisateurs.
+* Formidable - testé mais non-utilisé
+* Formidable Payment
+* K Elements = inclus avec le thème
+* Paid Memberships Pro - voir [[PaidMembershipsPro]] pour l'utilisation de 2015 [[https://bitbucket.org/ms-studio/kinogeneva/wiki/PaidMembershipsPro|PaidMembershipsPro]]
+* Query Monitor
+* Query Monitor bbPress & BuddyPress Conditionals
+* Really Simple CAPTCHA = utilisé pour les formulaires CF7
+
+== Extensions Eliminées (non utilisées en 2016)
+
+* Advanced Custom Fields
+* Akismet
+* Backup & Clone Master - par GetBusinessBlog.com
+* BP Redirect to Profile for Buddypress
+* BuddyPress Docs Wiki add-on - Par Boone B Gorges
+* BuddyPress Real Names
+* CodeStyling Localization == Utilisé pour ???
+* CodeStyling Localization Preserver
+* Conditional Profile Feilds for BuddyPress - non maintenu
+* Convert Post Types
+* Custom Profile Filters for BuddyPress
+
+* Contact Form 7 (2 formulaires) - voir [[Formulaires-ContactForm7]]
+* Contact Form DB
+
+* Custom Post Type UI = NON UTILISÉ => disabled
+* Duplicate Post
+* PMPro Email Templates
+* Post Type Switcher
+* Revolution Slider = inclus avec le thème
+* rtMedia for WordPress, BuddyPress and bbPress (adds missing media rich features like photos, videos and audio uploading to BuddyPress)
+* Taxonomy Metadata
+* TinyMCE Advanced
+* WooSidebars - Par WooThemes
+
+***

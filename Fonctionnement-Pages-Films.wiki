@@ -1,0 +1,47 @@
+= Page des films =
+
+Fonctionnement de la page des films:
+
+Pour présenter les films tournés durant le Kino, on utilise un type de contenu proposé par Kleo: **portfolio**.
+
+Ce post type est déclaré dans: kleo/lib/post-types.php
+
+== Les templates des pages des films ==
+
+===Template de la page films===
+
+La page "films" est la **page archive** du portfolio. Elle utilise le template **archive-portfolio.php**. Le permalien de cette page est défini dans les options du thème.
+
+===Template d'un film unique===
+
+Utilise le template de Kleo, **single-portfolio.php**
+
+===Template des catégories===
+
+Les films sont classifiés avec une taxonomie, "portfolio-category". Les pages de cette taxonomie étaient générées initialement avec le template archive.php (et page-parts/post-content-masonry). Afin de permettre un design plus spécifique, nous avons créé le template **taxonomy-portfolio-category.php**.
+
+Un filtre permet de modifier le "slug" de portfolio-category: 
+
+{{{
+apply_filters( 'kleo_portfolio_cat_slug', 'portfolio-category' )
+}}}
+
+Nous l'utilisons pour changer le slug en "lesfilms", afin d'avoir des permaliens comme ceci: http://kinogeneva.ch/lesfilms/kabaret-2014/
+
+Cela fonctionne pour les pages "archive de la taxonomie", qui utilisent le template page-parts/portfolio-masonry.php pour produire les vignettes.
+
+Par contre, suite au changement de slug, la page archive-portfolio.php (/films/) ne fonctionne plus (n'affiche aucun film). Visiblement la fonction kleo_portfolio_items() bugge – on la remplace donc par une boucle faisant appel à page-parts/portfolio-masonry.php. Ainsi le même template produit la page Films et les pages des catégories de film, ce qui est plus cohérent.
+
+==== Filtrage des catégories ====
+
+Le filtrage repose sur Isotope (dans kleo/assets/js/app.js - ligne 1671), il se fait donc dynamiquement sur les éléments déjà chargés. Cela pose problème dès qu'on a un nombre de films suffisants pour que la pagination s'active, car le tri se fait uniquement sur la page 1.
+
+La solution: au lieu de trier dynamiquement, les éléments du menu envoient vers les pages spécifiques des catégories (Kino 2015, Kino 2016...).
+
+Au lieu d'utiliser la fonction kleo_portfolio_items(), on a créé une nouvelle fonction, kino_film_category_filter() (dans functions/portfolio-films.php).
+
+=== Issues ===
+
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues?component=portfolio%20de%20films|component: portfolio de films]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/296/portfolio-de-films-2018|#296 : portfolio de films (2018)]]
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/4/portfolio-de-films|#4 : portfolio de films]]

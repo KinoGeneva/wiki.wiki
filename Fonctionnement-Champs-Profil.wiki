@@ -1,0 +1,120 @@
+= Inscriptions et profils =
+
+<<toc>>
+
+== Notions générales BuddyPress: champs et groupes de champ ==
+
+Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress. 
+
+La fonction pour vérifier le contenu d'un champ est: bp_get_profile_field_data().
+Pour entrer automatiquement des données, on peut utiliser xprofile_set_field_data().
+
+Il est possible de grouper les champs par Groupes de champs. C'est ce que nous faisons pour le Kino, voici les groupes de champs utilisés (sous Utilisateurs > Champs de profil):
+
+* Profil Kinoïte: ce premier groupe de champs ("primaire") est celui que l'on remplit lors de l'inscription initiale sur le site.
+
+Les groupes de champs suivants ne peuvent être remplis qu'après validation de l'adresse email... donc on envoie des notifications pour pousser les participants à remplir ces champs!
+
+* Identité
+* Compétence Comédien
+* Compétence Technicien
+* Compétence Réalisateur
+* Aide Bénévole
+* Kino Kabaret 2017
+
+
+== Affichage conditionnel des Groupes de champs ==
+
+Ces champs existent pour tous les utilisateurs, mais on va les afficher de manière conditionelle, en fonction des choix effectués sur le Profil Kinoïte.
+
+Cela est réglé dans le thème, avec la fonction kino_get_field_group_conditions() définie dans /functions/bp-group-tabs.php, 
+
+Voilà par exemple le filtrage pour la Compétence Comédien:
+
+{{{
+#!php
+if (!in_array( "comedien", $kino_user_role )) {
+  $forbidden_groups[] = "Compétence Comédien";
+}
+}}}
+
+Les données $kino_user_role sont obtenues de cette manière:
+
+{{{
+#!php
+$kino_user_role = kino_user_participation( bp_displayed_user_id(), $kino_fields );
+}}}
+
+La fonction kino_user_participation() est définie dans /functions/bp-user-fields.php
+
+Cette fonction effectue un test sur les champs "cases à cocher" du profil, pour vérifier quelles cases ont été cochées. Elle retourne des infos pour les rôles (Réalisateur, Comédien, Technicien), la participation comme aide bénévole, la participation au Kabaret 2017.
+
+== Modifications des champs par JavaScript ==
+
+Un utilise du JavaScript pour influer sur des détails des formulaires: 
+
+* Pour effectuer une validation côté client (notamment rendre les champs obligatoires)
+* Pour rendre certains champs non-modifiables
+* Pour afficher et masquer certains champs
+
+Le code est ajouté sur les pages d'édition à travers les templates buddypress, dans le dossier du thème: /buddypress/members/single/profile/edit.php
+
+La logique en détail se trouve dans **edit-javascript.php**
+
+=== Validation des champs ===
+
+Pour assurer la validation des champs remplis côté navigateur, on utilise une librairie jQuery: jQuery Form Validator, par Victor Jonsson, documentation sous http://formvalidator.net
+
+On fait notamment les validations suivantes:
+
+* Limitation de longueur sur le champ "Présentez-vous"
+* Limitation de longueur sur "Mes motivations"
+* Champ d'acceptation des Conditions Générales: une fois le champ coché, on empêche la modification.
+* Pour les champs avec indication "obligatoire", on ajoute la validation javascript.
+
+Autre action Javascript : si le champ du Nom est identifique à l'identifiant, le champ est vidé par Javascript. Cela oblige le participant à vraiment entrer nom et prénom.
+
+=== Exceptions à la validation ===
+
+On a constaté des bugs avec les champs de type "checkbox group". Du coup, on ne rend pas la validation obligatoire pour les groupes de cases à cocher. Car mieux vaut quelques personnes qui oublient de remplir, plutôt que des participants qui n'arrivent pas à soumettre leur formulaire alors qu'il est rempli ...
+
+Idem pour les champs de type "fichier attaché" (field_type_file). On ne fait donc pas de validation, même s'ils sont marqués obligatoires.
+
+=== Code pour le groupe Kino Kabaret 2017 ===
+
+Code spécifique à ce groupe de champs:
+
+* Un code qui rend impossible la modification de la participation en tant que réalisateur, une fois la demande soumise par la personne.
+* Un code qui affiche les cases de choix de session, SI la personne coche le rôle réalisateur, et les masque si on décoche.
+* Un code qui rend obligatoire l'ajout du CV pour les rélisateurs.
+
+=== Actions de champ de profil effectués en PHP ===
+
+Une fonction PHP effectue des actions côté serveur quand un utilisateur édite son profil.
+
+Cela se passe dans /functions/bp-messages.php
+
+La fonction qui effectue des tests: 
+kino_edit_profile_notifications()
+
+Cette fonction est appelée dans /buddypress/members/singele/profile.php : elle est donc déclenchée quand l'utilisateur se promène dans les pages de Profil.
+
+Voici ce que fait cette fonction:
+
+* Elle gère d'une part les notifications affichées, et les emails envoyées à l'utilisateur.
+* Elle effectue également un "tri" dans les groupes-utilisateurs. 
+
+Voici les groupes utilisés:
+
+# group-real-platform-pending
+# group-real-kabaret-pending
+# group-benevoles-kabaret
+# group-cherche-logement
+# group-offre-logement
+# group-kino-pending
+# Si le profil semble complet, l'utilisateur est ajouté à group-kino-complete.
+
+On voit les groupes ici:
+https://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-group
+
+

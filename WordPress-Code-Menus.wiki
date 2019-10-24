@@ -1,0 +1,90 @@
+= Emplacement des menus =
+
+== Login et Logout==
+
+Les menus Login et Logout (se déconnecter) sont créés de la manière suivante:
+
+* Aller sur la page de gestion des menus: https://kinogeneva.ch/wp-admin/nav-menus.php
+* Cliquer l'onglet Options de l'écran, en haut de la page, et s'assurer que dans la liste des blocs KLEO soit coché.
+* Dans la liste de gauche, sous KLEO, séléctionner l'option voulue, p.ex. Se déconnecter. Ajouter l'élément au menu.
+
+== Masquer des menus ==
+
+Dans certains cas, un menu doit rester visible pour les admins, mais caché pour les participants : on utilise pour cela une classe CSS qu'on ajoute aux éléments de menu: kino-menu-hidden 
+
+Méthode: 
+
+* Aller sous Apparence > Menus: 
+* Vérifier dans "Options de l'écran" sous "Afficher les propriétés avancées du menu" que "Classes CSS" est activé.
+* Pour l'élément de menu qui doit être visible pour les admins uniquement, entrer dans le champ "Classes CSS (facultatives)" cette classe: kino-menu-hidden
+
+
+== Emplacement des menus dans le code ==
+
+Les menus de navigation sont chargés dans le fichier suivant du thème:
+
+{{{
+#!php
+
+/page-parts/general-header-section.php
+}}}
+
+C'est là que sont chargés le $top_menu et le $primary_menu
+
+
+
+On peut réserver un menu pour des utilisateurs admin, en l'entourant de la conditions suivante:
+
+{{{
+#!php
+
+if ( current_user_can( 'publish_pages' ) ) {
+
+}
+}}}
+
+== Contenu des menus ==
+
+Contenu du Top Menu, au 28 octobre 2016:
+
+* Recherches
+** Recherche de Bénévoles (page admin)
+* Impressions
+** Impression Fiches
+** Impression Badges
+** Impression Badges (Timing)
+** Impression Badges (no ID)
+* Admin
+** Participants Kabaret
+** Inscription au Kabaret
+** Validation Réalisateurs
+** Motivation Réalisateurs
+** Gestion des bénévoles
+** Gestion des logements
+** Véhicules et Logements
+** Membres hors-Kabaret
+** Sessions
+* Lieux Tournages
+** Véhicules et Logements
+** Lieux tournages - contacts
+* Kino Kabaret
+** Forum du KKG 2016
+** Lieux de tournage possible
+* Membres
+** Profils des Membres
+** Projets de films en cours
+** Activités de la plateforme
+** Inviter à rejoindre KinoGeneva
+** FAQ / Q&A Plateforme fonctions
+* My Account
+** Réglages du comptes
+** Modifier mon profil
+** Mes projets
+** Mes documents
+** Mes messages
+** Mes notifications
+** Mes activités
+** Mes sujets de forums
+* Login (classes: kleo-menu kleo-login-nav)
+* Register (classes: kleo-menu kleo-register-nav)
+* Logout (classes: kleo-menu kleo-logout-n)

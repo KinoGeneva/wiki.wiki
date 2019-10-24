@@ -1,0 +1,27 @@
+= Formulaire de soumission d’un film
+
+JR finalise un formulaire formidable pour la soumission d’un film.
+
+Ce formulaire pourrait servir:
+
+* implémenter les films du passé
+* d’étape de validation pour la soumission de prochains films.
+
+En effet, selon comment évolue l’espace de travail collaboratif autour d’un projet de film (‘Groupe’ dans BuddyPress) auquel on associera des profils, des fonctions, des textes, des images, etc., on peut imaginer implémenter une fonction “soumettre le film fini” qui redirige vers une page de soumission d’un film contenant le formulaire formidable dans lequel les champs seraient pré-remplis.
+L’utilisateur vérifie et/ou corrige éventuellement des données avant d’envoyer le film à l’administrateur.
+
+== Différents types de soumission
+
+Selon type de “projets de film”, distinguer les types de soumission:
+
+* un défi
+* un film pour projection bimestrielle
+* un film fait pdt le kabaret
+
+Cela peut se faire par une taxonomie “type de films”.
+
+== Validation d’une soumission
+
+Décider si l’étape de validation (via le formulaire formidable) est la même pour tous les types de films (et on retrouve un champs à choix avec les 3 “types de films” dans le formulaire), ou si elle varie selon les types de soumissions (3 pages de validation différentes).
+
+à réfléchir et discuter si on poursuit cette piste de travail, sachant qu’il faut récupérer des informations éparses dans l’espace de travail collaboratif pour les réunir.

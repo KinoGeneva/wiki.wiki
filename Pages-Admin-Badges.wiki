@@ -1,0 +1,37 @@
+= Pages de Gestion Admin
+
+== Impression de Fiches et Badges
+
+La page https://kinogeneva.ch/impression-fiches/ permet de générer les fiches des participants.
+
+Cette page peut prendre des variables qu'on ajoute à l'URL:
+
+=== Critère par identifiant (id):
+ 
+Fonctionne en donnant une liste d'identifiants (utilisateurs du site): 
+
+https://kinogeneva.ch/impression-badges/?id=8,203
+
+https://kinogeneva.ch/impression-fiches/?id=8,203
+
+===  Critère par X heures (kinodate): 
+
+Cela prend les fiches des kinoïtes qui ont complété leur profil dans les X dernières heures:
+
+https://kinogeneva.ch/impression-badges/?kinodate=2
+
+https://kinogeneva.ch/impression-fiches/?kinodate=2
+
+P.ex. [[https://kinogeneva.ch/impression-badges/?kinodate=5|kinodate=5]] donne les badges des usagers qui ont complété leur profil dans les 5 dernières heures.
+
+=== Fiches uniquement: Critère par Rôles et Sessions 
+
+La variable **"kinorole"** indique quel groupe afficher:
+
+* **[[https://kinogeneva.ch/impression-fiches/?kinorole=realisateur|realisateur]]** = les réalisateurs approuvés
+* Autres filtres "kinorole" disponibles: Réalisateurs / Comédiens / Image / Postproduction Image / Son & Postproduction son / Production & Scénario / Direction artistique & HMC / Autres talents / Staff (utiliser les liens de l'en-tête de la page)
+
+
+On peut cumuler les variables, p.ex. les réals approuvés inscrits les 10 dernières heures:
+
+https://kinogeneva.ch/impression-fiches/?kinorole=realisateur&kinodate=10

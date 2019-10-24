@@ -1,0 +1,28 @@
+= Les "Post Types" du site
+
+Les post-types (types de contenus) par défaut de WordPress:
+
+* Articles
+* Pages
+* Fichier média
+
+=== BBpress
+
+Post-types ajoutés par BBpress:
+
+* Forums
+* Sujets (topic)
+* Réponses (reply)
+
+=== Kleo Theme
+
+Post-types ajoutés par le thème Kleo:
+
+* Films (portfolio)
+* Clients (kleo_clients) = Désactivé
+* Testimonials (kleo-testimonials) = Désactivé
+
+=== Autres
+
+* Buddypress Docs
+* MailPoet page

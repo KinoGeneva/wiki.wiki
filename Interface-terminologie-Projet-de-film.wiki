@@ -1,0 +1,310 @@
+= Interface & terminologie Projet de film
+
+== FICHE PROJET DE FILM
+
+On utilise le plugin ACF pro. Les groupes de champs définis dans le plugin sont intégrés à la fiche projet, éditable via un menu ajouté sur l'entête du projet. 
+
+Les champs: titre, description, session sont liées au projet et ne sont pas dans les champs ACF de la fiche projet.
+
+On part dans une version FR pour tout ce qui est taxonomie, catégories, etc. On les traduira par la suite via Polylang
+
+Les informations demandées dans la fiche projet
+
+(*) informations obligatoires au moment de l’inscription du Projet; modifiable par la suite.
+
+(°) A la fin du Kabaret, selon validation adminKino, ces informations sont envoyées dans les fiches de films cataloguées sur le front-end publique.
+
+=== 1. *°NOM (= titre du film), *° Synopsis (+ EN opt.) et *° Session
+
+1.1 Deux champs text [FR / EN]
+
+[text field] 
+
+1.2 Une image vignette (=Avatar) du film sur le site (peut être modifiée)
+
+1.3 Synopsis
+
+1.4 Session
+
+[checkbox]
+
+**Notes**
+* les informations sont éditables via les onglets du menu "gestion de projet"
+* le titre de la fiche projet est celui de la fiche projet (du film)
+
+=== 2. DESCRIPTION
+
+(plusieurs champs ou boutons radio, catégories, sous-catégories, tags.)
+[plusieurs choix possibles]
+
+==== 2.1 ° Réalisateur
+
+Liste déroulante des utilisateurs buddypress
+
+==== 2.2 ° Genre [FR / EN]
+
+Liste déroulante:
+
+* Action
+* Aventure
+* Clip
+* Comédie
+* Comédie dramatique
+* Comédie musicale
+* Comédie noire
+* Comédie romantique
+* Comédie satirique
+* Documentaire
+* Drame
+* Expérimental
+* Fantastique
+* Film noir
+* Horreur
+* Mythologique
+* Parodie
+* Poétique
+* Science-Fiction
+* Suspens
+* Western
+
+==== 2.3 Durée
+
+Sélecteur de minute / seconde
+
+==== 2.3 Liste d’équipe
+
+Sous groupe de champs avec répétition:
+
+2.3.1 Rôle
+
+Liste déroulante:
+
+* Accessoiriste
+* Arrangeur-euse musical
+* Assistant-e à la réalisation
+* Assistant-e caméra
+* Assistant-e de production
+* Cantine
+* Chef-fe opérateur-rice
+* Chorégraphe
+* Compositeur-trice
+* Conseiller-ère à l’écriture
+* Décorateur-rice
+* Designer graphique
+* Dialoguiste
+* Directeur-rice artistique
+* Directeur-rice de casting
+* Directeur-rice de production
+* Électricien-ne
+* Étalonneur-se
+* Ingénieur-e / Preneur-se Son
+* Machiniste
+* Menuisier
+* Mixeur-se son / Ingénieur-e du son
+* Monteur-se image
+* Monteur-se son
+* Musicien-ne (chant, instrument)
+* Opérateur-trice Steadycam
+* Perchman
+* Pilote drone
+* Régisseur-se
+* Scénariste
+* Scripte
+* Technicien-ne effets spéciaux
+* Technicien-ne postsynchronisation
+* Technicien-ne VFX / Compositing / 3D
+
+2.3.2 Membre Kino
+
+Liste déroulante des utilisateurs buddypress
+
+2.3.3 Hors membres Kino
+
+Champ texte
+
+==== 2.4 Comédiens
+
+2.4.1 Comédien-ne-s membres Kino
+
+Champ "utilisateur": on indique les 3 premières lettres et le champs propose des noms. Les noms s'ajoutent au fur et à mesure  dans le champ visible.
+
+2.4.2 Comédien-ne-s hors membres Kino
+
+Un champ texte pour indiquer tous les noms.
+
+==== 2.5 * Lieux de tournage (Calendrier de Production)
+
+Sous-groupe de champs avec répétition:
+
+2.5.1 Adresse
+
+Carte goole map
+
+2.5.2 Date
+
+mini-calendrier pour choisir la date
+
+2.5.3 Heure de début
+
+Sélecteur d'heure / minute
+
+2.5.4 Heure de fin
+
+Sélecteur d'heure / minute
+
+**NOTES**
+
+Pas encore opérationnel:
+
+2.5.5 Si pdt Kino Kabaret, choisit la session 1, 2, ou 3 (déroulant ou boutons prédéfinis),
+
+Cela génère le titre du film dans la programmation de la projection correspondante (prédéfinie par adminKino)
+
+ou (option possible seulement après la fin du kabaret – paramétrable AdminKino)
+
+2.5.6 Si pdt l’année, définit une période de production entre 2 dates, ET une date de projection bimensuelle souhaitée (avec indication “min. 1 mois après fin production du film”)
+
+Cela envoie un auto “reply de confirmation de projection”:
+
+Ça passe ensuite en attente de validation de l’AdminKino.
+(Cette date ne s’affiche pas publiquement avant validation du comité/admin)
+
+==== 2.6 Besoins pour le tournage
+
+2.6.1 Équipe recherchée
+
+Case à cocher:
+
+* Accessoiriste
+* Arrangeur-euse musical
+* Assistant-e à la réalisation
+* Assistant-e caméra
+* Assistant-e de production
+* Cantine
+* Chef-fe opérateur-rice
+* Chorégraphe
+* Compositeur-trice
+* Conseiller-ère à l’écriture
+* Décorateur-rice
+* Designer graphique
+* Dialoguiste
+* Directeur-rice artistique
+* Directeur-rice de casting
+* Directeur-rice de production
+* Électricien-ne
+* Étalonneur-se
+* Ingénieur-e / Preneur-se Son
+* Machiniste
+* Menuisier
+* Mixeur-se son / Ingénieur-e du son
+* Monteur-se image
+* Monteur-se son
+* Musicien-ne (chant, instrument)
+* Opérateur-trice Steadycam
+* Perchman
+* Pilote drone
+* Régisseur-se
+* Scénariste
+* Scripte
+* Technicien-ne effets spéciaux
+* Technicien-ne postsynchronisation
+* Technicien-ne VFX / Compositing / 3D
+
+2.6.2 Profil des comédien-ne-s recherché-e-s
+
+Sous groupe de champs avec répétition:
+
+* Sexe
+* Age caméra min.
+* Age caméra max.
+* Teinte des cheveux
+* Couleurs des yeux
+* Langues jouées facilement
+* Talents particuliers
+
+**NOTE**: les informations des listes déroulantes sont définies dans les champs ACF et ne sont pas liées aux champs de profile.
+
+2.6.3 "J’ai besoin d’aide pour le casting et/ou la direction d’acteur"
+
+checkbox
+
+2.6.4 "J’ai besoin d’aide pour le maquillage"
+
+Checkbox. Si cochée, on demande, pour chaque style, le nombre de comédien-ne-s et le jour et horaire PAT.
+
+//Styles//:
+
+* Naturel 
+* Soutenu
+* Vieillir
+* Fx
+
+2.6.5 "J’ai besoin d’aide pour la coiffure"
+
+Checkbox. Si cochée, on demande, le nombre de comédien-ne-s, le style et le jour et horaire PAT.
+
+2.6.7 Accessoires
+
+champ texte long
+
+2.6.8 Photos exemples (accessoires recherchés)
+
+upload de photos
+
+2.6.9 Costumes
+
+champ texte long
+
+2.6.10 Photos exemples (costumes recherchés)
+
+upload de photos
+
+2.6.11 Lieux de tournage
+
+champ texte long
+
+2.6.12 Photos exemples (lieux de tournages recherchés)
+
+upload de photos
+
+==== 2.7 Médias
+
+Upload de photos du tournage
+
+==== 2.8 ° Crédits: par encore opérationnel
+
+Le menu se déploie (on invite à le remplir en détail en fin de kabaret)
+
+Le(s) membre(s) admin du projet y indique tous les noms et fonctions participant
+
+Possibilité d’ajouter des champs si plusieurs pour un même crédit, ou de séparer par des virgules
+
+Possibilité d’appeler les noms par noms des membres [drag & drop?]
+
+==== 2.9 Documents
+
+Upload des documents (scénario, photos, etc.) utiles à la production du film
+
+Sous l'onglet du projet "documents" (non lié à la fiche projet)
+
+==== 2.10 Documents pour publication
+
+Upload des documents utiles au catalogue films du front-end publique.
+
+**NOTE**: Voir comment utiliser l'upload de documents pour une partie "projet" et un autres partie "film"
+
+2.10.1 Image finale du film (still ou photo)
+
+2.10.2 Images extraites du film / illustratives (pour un carrousel)
+
+2.10.3 photographies de plateau (pour un carrousel “album”)
+
+2.10.4 prévoir un text field html pour indiquer le embed code de la vidéo une fois online (genre un après ou avant selon utilisateurs)
+
+=== 3.Propriétés d’un Projet de film
+
+3.1 Durée (cf. calendrier IV.2.5): Une fois les dates passées (à définir = fin plus 2 mois?), il bascule en admin-Kino pour être suivi/vérifié.
+
+notification admin-kino (e-mail ou via page WP)
+
+**NOTE**: actuellement, les fiches projets sont non publiées (statut brouillon). La liste est sous portfolio > année en cours

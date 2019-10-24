@@ -1,0 +1,76 @@
+# Gestion des projets:
+
+- Un formulaire à remplir, pour chaque projet.
+- Le remplissage se fait en début de Kino, après son pitch.
+- Concerne les besoins, acteurs, matos, lieux de tournage...
+
+Idée: avoir un "scribe" qui remplit le formulaire (les besoins) au moment du Pitch.
+
+- LIEUX
+- ACCESSOIRES
+- COSTUMES
+- TRANSPORT
+
+Avoir une "page des besoins", qui résume tout:
+- Donner une bonne visibilité aux besoins des différents tournages:
+
+- Egalement mis en avant sur la page du Projet!
+- les réalisateurs doivent pouvoir entrer leurs besoins
+- tous les participants doivent pour voir les besoins
+
+Où est-ce qu'on trouve ces annonces?
+
+***
+
+Système existant: le système des annonces BuddyPress.
+
+Mais: cela donne une liste non-structurée des messages, pas très clair à naviguer.
+
+****
+
+Besoin Pratique:
+
+Rendre la fiche IMPRIMABLE
+- permettre l'emprunt de matériel via cette "FICHE PROJET"
+
+***
+
+PASSAGE DE LA PAGE PROJET EN PAGE FILM !
+
+Rendre plus richers les pages-film.
+
+Ajouter synopsis, etc
+
+***
+
+LES PHOTOS: 
+
+Les photos de tournage (prix par Alex), les stills du film:
+- Permettre aux photographes de les uploader, de les lier au film
+- Générer un "photostream" global ...
+
+Comment articuler cela sur la page des Films?
+
+Idée: une page PHOTOS similaire à la page FILMS, qui les liste par "albums"
+
+- Catégorie par Cabaret (2014, 2015, 2016)
+- Catégorie par Film, ...
+
+***
+
+IDEE FUTURE: 
+
+Générer un petit booklet, un programme de soirée, à partir des fichers de projet films
+
+***
+
+POUR LES PHOTOGRAPHES:
+
+- Leur envoyer une information sur les tournages du jour:
+- Un vue "calendrier des tournages" qui indique quels tournages ont lieu un jour donné.
+- Pour cela, il faut des infos de date sur le projet.
+
+
+
+
+

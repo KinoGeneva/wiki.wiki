@@ -1,0 +1,73 @@
+= Noms d'utilisateur et Profile Syncing
+
+=== Champs du profil WordPress
+
+Concernant le nom d'utilisateur dans WordPress: il y a un réglage dans le profil général de WordPress, avec des champs Nom et Prénom:
+
+* Identifiant (non modifiable)
+* Prénom
+* Nom
+* Pseudonyme (obligatoire)
+* Nom à afficher publiquement
+
+Lien: http://kinogeneva.ch/wp-admin/profile.php
+
+=== Champs de profil BuddyPress:
+
+* Nom (champ primaire, field_id = 1) 
+* Prénom
+
+=== Synchronisation
+
+Il y a une option de synchronisation, on peut l'activer dans les réglages Buddypress:
+
+en anglais: Profile Syncing - Enable BuddyPress to WordPress profile syncing
+
+http://kinogeneva.ch/wp-admin/admin.php?page=bp-settings
+
+Info :  "The BP-WP profile syncing is basically a syncing mechanism for full names and email addresses. 
+On the vast majority of BP installations, users will never have any contact with their WP profile data – all of their profile management will happen through BP, with changes automatically synced back to WP."
+
+=== Résultats: 
+
+==== WP > BuddyPress:
+
+* Si on met à jour "Nom à afficher publiquement": cela modifie le champ "Nom" dans BuddyPress.
+* Si on met à jour "Nom" et "Prénom": aucune influence sur les champs BuddyPress.
+
+==== Buddypress > WP:
+
+Si on met a jour le champ "Nom" de BuddyPress, on va mettre à jour les champs WP:
+
+* "Prénom"
+* "Pseudonyme"
+* "Nom à afficher publiquement"
+* bizarrement, le champ "Nom" est vidé!
+
+Si on met a jour uniquement le champ "Prénom" de Buddypress:
+
+* aucun effet, mais on vide le champ "nom" de WP!
+
+La raison de ce comportement: 
+
+La fonction de synchronisation attend que le champ "nom" contienne le nom apparent sous la forme "Prénom Nom" (p.ex. "Julien Roby"), **partagé par un espace**.
+
+Si c'est le cas, l'espace est utilisé comme séparateur, et la fonction va mettre dans les champs WP:
+
+* nickname = le champ complet (Prénom + Nom)
+* first_name = le prénom (1ère partie du champ)
+* last_name = nom de famille (2ème partie du champ)
+
+---
+
+=== Infos techniques:
+
+There are two functions that perform the ‘syncing’ of data.
+
+xprofile_sync_wp_profile()
+
+This syncs Xprofile data (nickname, first name and last name) to the standard built in WordPress profile data.
+
+xprofile_sync_bp_profile()
+
+This syncs the standard built in WordPress profile data to XProfile.

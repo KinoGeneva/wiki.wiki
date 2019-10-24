@@ -1,0 +1,45 @@
+= Le champ kino_timestamp_complete
+
+Le champ "kino_timestamp_complete_201x" est un champ user_meta introduit lors de l'édition 2017, afin de détecter le moment de l'inscription d'un utilisateur.
+
+Utilité pour l'impression des badges: on peut imprimer à postériori les nouveaux inscrits (p.ex. ceux de la journée).
+
+== Enregistrement du champ==
+
+À quel moment le champ est-il enregistré?
+
+Le champ est enregistré par le plugin Kino Moulinette, via une action qui est effectuée chaque heure.
+
+Attention: lors du passage au serveur Cloud Infomaniak en Novembre 2017, ce plugin a été temporairement désactivé. 
+
+Fait le 10 janvier 2018: création (avec Kino Moulinette) du nouveau champ "kino_timestamp_complete_2018".
+
+TODO: l'enregistrement du timestamp devrait se faire lorsque le profil est complété, plutôt que par la moulinette (= charge serveur inutile).
+
+==Utilisation du champ==
+
+Ce champ est utilisé dans les endroits suivants:
+
+- Page impression badges
+- Page impression fiches
+
+Dans les badges, on teste le champ de cette manière:
+
+{{{
+'meta_query' => array(
+  array(
+    'key' => 'kino_timestamp_complete_2018',
+    'value' => $kinodate_offset,
+    'type' => 'CHAR',
+    'compare' => '>'
+  )
+)
+}}}
+
+Le paramètre kinodate_offset est défini à 720 heures, c.à.d. 30 jours. Cela prend tous les participans, le "timestamp" ayant été implémenté plus tard.
+
+Pages admin:
+
+* Gestion bénévoles: information affichée
+* Gestion logements: information affichée
+* Validation réalisateurs: information affichée

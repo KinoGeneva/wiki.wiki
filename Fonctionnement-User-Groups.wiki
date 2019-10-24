@@ -1,0 +1,102 @@
+= User Groups=
+
+On utilise un plugin pour gérer les groupes de membres: [[https://github.com/stuttter/wp-user-groups/|WP User Groups]], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
+
+NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
+
+La page admin pour gérer les groupes: http://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-group
+
+== Groupes existants==
+
+Les groupes existant actuellement:
+
+* real-platform: les réalisateurs acceptés
+* real-kabaret
+
+* real-platform-pending : 'group-real-platform-pending'
+* real-kabaret-pending : 'group-real-kabaret-pending'
+
+* real-platform-canceled
+* real-kabaret-canceled
+
+* real-platform-rejected
+* real-kabaret-rejected
+
+* session-1
+* session-2
+* session-3
+* (super8)
+
+* candidats-vus-biens: les réalisateurs dont le profil a été évalué et jugé "bien"
+* candidats-vus-moyens
+
+* kino-pending - group-kino-pending : la personne a coché la case "Participation au Kabaret 2017"
+* kino-complete - group-kino-complete : la personne a rempli le dernier champ (Kabaret 2017)
+* kino-kabaret-profil-incomplet : 'group-kino-incomplete'
+* kino-approved
+
+* benevoles-kabaret : 'group-benevoles-kabaret' : la personne a coché la case
+
+* cherche-logement (200) - group-cherche-logement
+* offre-logement (201) - group-offre-logement
+
+
+== Valeurs de l'année en cours ==
+
+Ils sont définis dans un fichier du plugin kinogeneva-settings:
+
+[[https://bitbucket.org/ms-studio/kinogeneva-settings/src/39ca6728426cd378459760b88ee5b2c516989b2b/buddypress/bp-fields.php?at=master|bp-fields.php]]
+
+== Opérations automatiques
+
+Voilà les opérations "automatisées" qui sont configurées pour les groupes.
+
+NOTE: voir aussi [[https://bitbucket.org/ms-studio/kinogeneva/wiki/Pages-Admin-Vues.wiki#!vues-admin|les pages kino-admin]] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
+
+=== 1) Statut des réalisateurs
+
+==== Réalisateur (plateforme)
+
+Au moment de l'édition du profil par un membre: 
+
+* Quand l'usager coche le rôle "Réalisateur" sur le profil kinoïte, il est mis dans le groupe "En attente: Réalisateurs Plateforme".
+* Cela va rendre la case non-modifiable (sauf par un admin).
+* Un admin peut modifier la case, et peut le déplacer dans le groupe "Validés: Réalisateurs Plateforme" ou "Refusés: Réalisateurs Plateforme".
+* Tant que l'usager fait partie d'un de ces groupes, il ne peut plus modifier la case.
+
+==== Réalisateur (Kabaret 2016)
+
+Au moment de l'édition du profil par un membre:
+
+* Quand l'usager coche le rôle "Réalisateur" dans la section Kino Kabaret, il est mis dans le groupe "En attente: Réalisateurs Kino Kabaret".
+* Cela va rendre la case non-modifiable (sauf par un admin).
+* Un admin peut modifier la case, et peut le déplacer dans le groupe "Validés: Réalisateurs Kino Kabaret" ou "Refusés: Réalisateurs Kino Kabaret".
+* Tant que l'usager fait partie d'un de ces groupes, il ne peut plus modifier la case.
+
+Les vues [[https://bitbucket.org/ms-studio/kinogeneva/wiki/Pages-Admin-Vues.wiki#!vues-admin|kino-admin]] permettent de déplacer les réalisateurs d'un groupe à l'autre.
+
+=== 2) Statut des inscriptions
+
+* Quand l'utilisateur a complété tous les onglets du processus d'inscription, il est automatiquement mis dans le groupe "Participants Kino : profil complet"
+
+On a aussi les groupes "Participants Kino : profil incomplet" et "Participants Kino : validés", il n'y a pas encore de règles automatiques pour ces groupes.
+
+=== 3) Logements
+
+Au moment de l'édition du profil par un membre:
+
+* Si l'usager répond "OUI" à la question "Besoin d'un logement", il est automatiquement mis dans le groupe "Logement: Cherche".
+* Si l'usager répond "OUI" à la question "Offrir un logement", il est automatiquement mis dans le groupe "Logement: Offre".
+
+==== NOTE ====
+
+En 2017, les informations relatives au nombre de couchage et aux particularités du logement proposé étaient stockées dans 2 tables de la base de données. Les informations xprofile de l'utilisateur et les informations meta de la taxonomie logement.
+Les informations meta, une fois ajoutées dans la base de données, n'étaient pas mises à jour en fonction des informations saisies dans le profil de l'utilisateur.
+
+** -> En début d'édition, il faut supprimer tous les logements pour que les informations saisies par les utilisateurs de l'édition en cours (sous l'onglet Kabaret) soient indiquées correctement dans les logements disponibles**.
+
+== Autres taxonomies utilisateurs:
+
+* Logements = 
+* Compétences = création de groupes (Comédiens, Image, Staff...)
+* Compta = quatre groupes: carte repas 100, carte repas 60, payé 100, payé 25

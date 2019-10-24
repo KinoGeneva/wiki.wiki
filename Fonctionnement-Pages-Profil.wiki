@@ -1,0 +1,48 @@
+= Pages Profil =
+
+Les pages profil des membres sont produites par les templates suivants, situés dans buddypress/members/single/
+
+* home.php : produit la navigation #item-nav "Profil / Membres suivis / Membres me suivant / Réglages". Ce template n'est pas modifié dans le thème enfant, il vient de Kleo.
+* profile.php : produit la navigation #subnav : "Afficher / Modifier / Photo du profil / Edition Admin / Groupes" (ces deux derniers liens sont un ajout "custom" dans le thème Kinogeneva)
+* profil/profile-loop.php : affiche les groupes de champs.
+
+Fonctions custom utilisées dans profile-loop:
+
+* kino_get_field_group_conditions : définit les "forbidden_groups", les groupes de champs qui doivent être masqués.
+* kino_list_of_excluded_profile_fields() : permet de masquer certains champs à l'intérieur d'un groupe. P.ex. les champs "admin bénévoles"
+
+Ces fonctions sont définies dans functions/bp-group-tabs.php
+
+=== Issues ===
+
+* [[https://bitbucket.org/ms-studio/kinogeneva/issues/162/|Issue #162]]
+
+===Documentation des templates BuddyPress===
+
+* [[https://codex.buddypress.org/themes/theme-compatibility-1-7/a-quick-look-at-1-7-theme-compatibility/|Theme Compatibility & Template Files]]
+* [[https://codex.buddypress.org/themes/theme-compatibility-1-7/template-hierarchy/|Template Hierarchy]]
+
+===Anciennes notes:===
+
+Les DOCS: 
+Les masquer sur les profils personnels!
+
+Les Forums: 
+Masquer sur les profils personnels!
+
+Send Invites:
+Garder actif pour les admins uniquement.
+
+Settings: 
+Enlever des icônes, laisser dans menu
+
+Activité: 
+Masquer sur les profils perso.
+
+Notificiations: à vérifier...
+
+Simplification de l'interface
+
+Enlever la deuxième barre de navigation dans les profils
+
+***

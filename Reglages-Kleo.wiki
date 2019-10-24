@@ -1,0 +1,103 @@
+=Réglages du thème Kleo=
+
+Au cas où le thème devait perdre ses réglages, voici les configurations effectuées dans Theme Options:
+
+=== General Settings:===
+
+* Logo : /wp-content/uploads/2015/11/KinoGeneva_Red_S.jpg
+* Logo Retina : /wp-content/uploads/2015/11/KinoGeneva_Red_R1.jpg
+* Favicon: /wp-content/uploads/2015/11/KinoGeneva_RedSquare_32.jpg
+
+* Apple Iphone Icon : /wp-content/uploads/2015/11/KinoGeneva_RedSquare_57.jpg
+* Apple Iphone Retina Icon (114px 114px) : /wp-content/uploads/2015/11/KinoGeneva_RedSquare_114.jpg
+* Apple iPad Icon : /wp-content/uploads/2015/11/KinoGeneva_RedSquare_72.jpg
+* Apple iPad Retina Icon : /wp-content/uploads/2015/11/KinoGeneva_RedSquare_144.jpg
+
+=== JavaScript code :===  
+
+Le code Google Analytics était inséré via cette option. Depuis décembre 2017, ce code est inséré via l'extension Kinogeneva-Settings/statistics.php. L'identifiant GA reste le même: UA-57694141-1.
+
+{{{
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-57694141-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+}}}
+
+Quick css: span.wpcf7-list-item { display: block; }
+
+Enable socket text: Off
+
+
+=== Header Options=== 
+
+Resize logo on scroll : off
+
+
+===Layout Settings=== 
+
+To Email: 
+info@kinogeneva.com = infos générales (Damien)
+
+Pour info: l'adresse onvafairedesfilms@kinogeneva.ch = gestion des inscriptions (Alex)
+
+Contact form title: 
+Quelque chose à nous dire ?
+
+Contact form text:
+On vous répondra ASAP !
+
+=== Blog=== 
+
+* Blog Page Layout: 1 column
+* Categories/Archives Layout: 1 column
+* Posts per row : 4
+* Display post meta on archive listing : Off
+* Display Meta Fields: Date, Categories, Tags, Comments
+* Enable related posts: Off
+
+=== Fonts:=== 
+
+Configuration Kino Geneva
+
+* H1: Roboto, Bold 700, 36/40
+* H2: Roboto, Bold 700, 28/32
+* H3: Roboto, Bold 700, 22/28
+* H4: Roboto, Book 300, 18/24
+* H5: Roboto, Book 300, 18/24
+* H6: Roboto, Book 300, 16/21
+* Body: Roboto, Book 300, 14/21
+
+Configuration par défaut de Kleo:
+
+* H1: Roboto Condensed, Book 300, 36/48
+* H2: Roboto Condensed, Book 300, 28/36
+* H3: Roboto Condensed, Book 300, 22/28
+* H4: Roboto Condensed, Book 300, 18/28
+* H5: Roboto Condensed, Book 300, 17/27
+* H6: Roboto Condensed, Book 300, 16/24
+* Body: Open Sans, Normal 400, 13/20
+
+Note: Kleo va charger les fontes depuis Google, en fonction de la configuration choisie.
+
+=== Portfolio:=== 
+
+* Portfolio name: Films
+* Porfolio link: films
+* Display style for Portfolio page: default
+* Show/Hide subtitle: On
+
+=== Buddypress=== 
+
+* Layout: 1 column
+* Page Title location : Breadcrumb Section
+* Show breadcrumb : off
+* Enable online status: was on, but can be set off...
+* Enable member navigation*
+* Display previous and next member navigation : On

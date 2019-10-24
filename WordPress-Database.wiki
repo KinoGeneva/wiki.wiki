@@ -1,0 +1,6 @@
+= Modifications à la base de données
+
+Modifications pour optimiser la base de données:
+
+- suppression des tables:
+wp_cf7dbplugin (10 MB)

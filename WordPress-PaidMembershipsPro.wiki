@@ -1,0 +1,34 @@
+= Plugin: PaidMembershipsPro
+
+Fonctionnement du plugin Paid Memberships Pro pour l'édition 2015
+
+=== 8 niveaux d'adhésion, dont 5 visibles:
+
+PARTICIPANT KABARET (COMÉDIENS, ARTISANS, TECHNICIENS) - 1 SESSION    
+Prix: CHF 40.-
+
+PARTICIPANTS EXCEPTIONNELS (COMÉDIENS, ARTISANS, TECHNICIENS) - 1 JOUR    
+Prix: CHF 20.-
+
+PARTICIPANT KABARET (COMÉDIENS, ARTISANS, TECHNICIENS) - 2 SESSIONS    
+Prix: CHF 70.-
+
+PARTICIPANT KABARET (COMÉDIENS, ARTISANS, TECHNICIENS) - 3 SESSIONS    
+Prix: CHF 90.-
+
+PARTICIPANT KABARET (RÉALISATEURS)    
+Prix: CHF 150.-
+
+=== Les niveaux non-visibles en frontend:
+
+* Membre Kino (réalisateurs)
+* Membre Kino (comédiens, artisans, techniciens)
+* Membre Comités
+
+=== Page d'inscription
+
+La page d'inscription contenait ce message:
+
+> <strong>Pour les comédiens-nes et artisans-nes/techniciens-nes:</strong> vous devez choisir une des options ci-dessous. Vous pourrez ensuite payer via PayPal ou opter pour un paiement sur place (argent content !) au KinoLab. Il vous sera toujours possible d’adapter votre option d’inscription si nécessaire.
+
+> <strong>Pour les réalisateurs-rices:</strong> Sélectionner l’option “réalisateurs”. Le paiement (via PayPal ou sur place) ne s’effectuera qu’après validation de votre candidature par le comité de sélection qui vous informera par e-mail. Si vous n’étiez pas retenu-e mais souhaitiez tout de même participer au Kino Kabaret (comme comédien-ne, artisan-ne/technicien-ne), il sera possible d’adapter votre option d’inscription en conséquence.
