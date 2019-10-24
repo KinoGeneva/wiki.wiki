@@ -1,0 +1,9 @@
+= La hiérarchie des rôles utilisateurs dans WordPress=
+
+WordPress has five pre-defined Roles: Administrator, Editor, Author, Contributor and Subscriber.
+* '''Administrator / Administrateur'''
+* '''Editor / Editeur''' : can publish and manage posts and pages as well as manage other users' posts
+* '''Author / Auteur''' : can publish and manage their own posts
+* '''Contributor / Contributeur''' : can write and manage their posts but not publish them
+* '''Subscriber / Abonné''' : only manage their profile
+
