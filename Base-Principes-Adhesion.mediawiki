@@ -1,15 +1,15 @@
-= Principes d’adhésion à la plateforme KinoGeneva
+= Principes d’adhésion à la plateforme KinoGeneva =
 
 Les inscriptions à la plateforme sont gratuites pour l’instant (éventuellement payante dans le futur).
 
-== I. Les 2 types de moments
+== I. Les 2 types de moments ==
 
 1. Membre de KinoGeneva actif pdt l’année
 2. Membre de KinoGeneva participant au Kino Kabaret
 
 On s’inscrit comme membre de KinoGeneva à l’année. Puis, une fois membre, on peut s’inscrire pour participer au KinoKabaret (cette année les inscriptions coïncident). Il est nécessaire d’être inscrit comme membre actif pour s’inscrire à un Kabaret.
 
-== II. Membres & Compétences
+== II. Membres & Compétences ==
 
 Un membre inscrit à la plateforme correspond à un Utilisateur WP avec un profil.
 Le profil d’utilisateur est défini par sections:
@@ -24,14 +24,14 @@ Un membre peut combiner diverses compétences selon ce qu’il indique dans chaq
 * membre non-réalisateur (accepté d’office)
 * membre réalisateur (soumis à validation par un comité de KinoGeneva)
 
-//Remarque JR concernant la programmation et l’ordre des sections de profil d’utilisateur: Le statut de réalisateur étant soumis à validation par un administrateur WP du site, la section “Compétence réalisateur” vient en dernière position afin qu’un nouvel utilisateur ayant d’autres compétences puisse remplir toutes les autres sections sans conditions avant de comprendre que son statut de réalisateur est en attente de validation (autrement, il risquerait d’interrompre son inscription). Enfin, il faut prévoir un message clair pour que l’utilisateur ‘candidat réalisateur’ comprenne que son profil sera mis à jour sur le front-end après un certain délai.//
+''Remarque JR concernant la programmation et l’ordre des sections de profil d’utilisateur: Le statut de réalisateur étant soumis à validation par un administrateur WP du site, la section “Compétence réalisateur” vient en dernière position afin qu’un nouvel utilisateur ayant d’autres compétences puisse remplir toutes les autres sections sans conditions avant de comprendre que son statut de réalisateur est en attente de validation (autrement, il risquerait d’interrompre son inscription). Enfin, il faut prévoir un message clair pour que l’utilisateur ‘candidat réalisateur’ comprenne que son profil sera mis à jour sur le front-end après un certain délai.''
 
 
-== III. Membre participant au Kino Kabaret
+== III. Membre participant au Kino Kabaret ==
 
 Une fois inscrit comme membre de la plateforme KinoGeneva (=utilisateur WP avec un profil), on peut remplir un second formulaire d’inscription pour participer au Kino Kabaret. Particularité: un membre ayant plusieurs compétences (par ex. un réalisateur + technicien + comédien) n’est pas obligé de s’inscrire au Kino Kabaret avec toutes ses compétences (par ex. il peut se proposer comme comédien uniquement). Enfin, un membre de la plateforme ne participe pas nécessairement au Kino Kabaret, donc on doit prévoir de pouvoir filtrer les membres participants sur le front-end pour ne pas montrer des profils de personnes absentes.
 
-**Conséquences** (à discuter entre MS et JR pour voir ce qui est mieux à programmer):
+'''Conséquences''' (à discuter entre MS et JR pour voir ce qui est mieux à programmer):
 
 1. Pour des raisons de clarté sur le front-end utilisateur, il faut dissocier la section Kino Kabaret 2016 des sections du profil utilisateur. Ensuite, voir si ça peut rester une section du profil dans le back-end WP ou si au contraire, c’est mieux d’être dissocié du profil (par ex. une autre page avec un formulaire Formidable) sachant qu’il devra interagir avec certaines données (à activer/désactiver pour le moment du kabaret)
 
@@ -43,5 +43,5 @@ Une fois inscrit comme membre de la plateforme KinoGeneva (=utilisateur WP avec 
 
 3. Sur le front-end, cela revient à avoir un profil d’utilisateur “bis” dont les compétences et données relatives au Kabaret seront celles qui s’affichent lorsque qu’on filtre les profils d’utilisateur qui participent au Kino Kabaret. Vérifier que les interactions avec les différents plugins de BuddyPress restent possibles.
 
-//Remarque de JR: Comme je comprends BuddyPress, il semble que bcp de fonctions tournent autour du profil d’utilisateur. Je ne me rends pas compte dans quelles mesures il est possible d’avoir un profil “bis”. Si c’est impossible, peut-être qu’une solution serait que le formulaire Kino Kabaret “altère” temporairement le profil d’utilisateur pour le remettre en l’état une fois l’événement fini ?//
+''Remarque de JR: Comme je comprends BuddyPress, il semble que bcp de fonctions tournent autour du profil d’utilisateur. Je ne me rends pas compte dans quelles mesures il est possible d’avoir un profil “bis”. Si c’est impossible, peut-être qu’une solution serait que le formulaire Kino Kabaret “altère” temporairement le profil d’utilisateur pour le remettre en l’état une fois l’événement fini ?''
 
