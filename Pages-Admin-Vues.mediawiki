@@ -1,13 +1,13 @@
-= Pages de Gestion Admin
+= Pages de Gestion Admin=
 
 Ce tableau sert principalement à compter les entrées d'argent.
 
-== Vues admin
+== Vues admin==
 
-=== Vue Inscriptions & Participants Kabaret ...
+=== Vue Inscriptions & Participants Kabaret ...===
 
-- autant n'avoir qu'une seule vue, "Inscriptions"
-- on supprime la vue "Participants Kabaret"
+* autant n'avoir qu'une seule vue, "Inscriptions"
+* on supprime la vue "Participants Kabaret"
 
 === Vue Inscriptions === 
 
@@ -16,27 +16,26 @@ Pour ceux dont le nom n'est pas rempli, les mettre à la fin du tableau.
 Constat: on a eu des cas où l'inscription a été offerte. 
 Problème, on se dit en voyant le tableau: "X n'a pas payé".
 
-- les co-réal payent moins cher...
+* les co-réal payent moins cher...
 
-## Rendre visible les membres du *staff* (différents des bénévoles).
-- Ils ont la participation offerte
-- Pour les staffs: les repas sont offerts
-- Pour les bénévoles: quelques bons repas sont offerts.
+== Rendre visible les membres du *staff* (différents des bénévoles).==
+* Ils ont la participation offerte
+* Pour les staffs: les repas sont offerts
+* Pour les bénévoles: quelques bons repas sont offerts.
 
-- Faire éventuellement un autre tableau pour les bénévoles et le staff.
+* Faire éventuellement un autre tableau pour les bénévoles et le staff.
 
 Propositions:  [[https://bitbucket.org/ms-studio/kinogeneva/issues/140/page-admin-validation-des-inscriptions|#140]]
 
-- a) Pour la vue Inscriptions, ajouter un champ texte "Rabais" (et on entre la valeur) 
-- b) Un bouton "offert".
+* a) Pour la vue Inscriptions, ajouter un champ texte "Rabais" (et on entre la valeur) 
+* b) Un bouton "offert".
 
 Question: pourquoi y a-t-il un champ "Réal?"
 Expliciter le champ "Réal?"
 -> enlever ce champ, figure déjà dans "Rôles"
 
-# Au niveau des repas
-
-******
+= Au niveau des repas=
+----
 
 DEBUG: certains utilisateurs disparaissaient de la grande liste!
 Exemple: Olivier Linconnu, 
@@ -44,50 +43,47 @@ http://kino:8888/wp/wp-admin/user-edit.php?user_id=453
 
 À débugger !!!
 
-******
+----
 
-# CHAMP TEXTE: [[https://bitbucket.org/ms-studio/kinogeneva/issues/137/ajouter-un-champ-ditable-notes-aux-vues|#137]]
+CHAMP TEXTE: [[https://bitbucket.org/ms-studio/kinogeneva/issues/137/ajouter-un-champ-ditable-notes-aux-vues|#137]]
 Vérifier la faisabilité d'avoir un champ texte modificable (pour faire un commentaire, une note)
 
-******
+----
 
 Vue de la validation des réalisateurs:
 
 NOTE: 
-- les réalisateurs acceptés au Kabaret sont acceptés d'office sur la plateforme.
-- 
+* les réalisateurs acceptés au Kabaret sont acceptés d'office sur la plateforme.
 
-******
+
+----
 
 REAL PlateForme: 
 Ce groupe devra fonctionner dans le long terme: décider comment le gérer.
+-----
 
-******
-
-### Tableau Motivation: 
+=== Tableau Motivation: ===
 
 - vérifier le code, pour être sûr que ce soit à jour.
 - lien direct vers la page Vimeo?
+----
 
-******
+=== Tableau Bénévoles===
 
-### Tableau Bénévoles
-
-- Afficher aussi la colonne pour la gestion "à l'année" ... et aussi une colonne de notes.
+* Afficher aussi la colonne pour la gestion "à l'année" ... et aussi une colonne de notes.
 cf. [[https://bitbucket.org/ms-studio/kinogeneva/issues/137/ajouter-un-champ-ditable-notes-aux-vues|#137]]
-_ notes... (spécifiques à leur mission bénévole) ... ADMIN ONLY
-- P.ex. "Je l'ai appelé 15 fois, il répond pas..."
+* notes... (spécifiques à leur mission bénévole) ... ADMIN ONLY
+* P.ex. "Je l'ai appelé 15 fois, il répond pas..."
 
-******
-
-### Tableau des membres Hors-Cabaret
+----
+=== Tableau des membres Hors-Cabaret===
 
 Vérifier la validité de l'affichage!
 
-******
+----
 
-### Tableau Sessions
+===Tableau Sessions===
 
 C'est bien comme ça!
 
-*****
+----
