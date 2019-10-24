@@ -45,4 +45,3 @@ Simplification de l'interface
 
 Enlever la deuxième barre de navigation dans les profils
 
-***
