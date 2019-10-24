@@ -1,14 +1,14 @@
-= Choix d'une extension "Slider" 
+= Choix d'une extension "Slider" =
 
 Utilisé sur le site:
 
-=== **Revolution Slider:**
+=== **Revolution Slider:**===
 
 Exemple:  http://kinogeneva.ch/projection-bimestrielle-4/
 
 shortcode: [rev_slider bim4]
 
-[rev_slider alias="kinokab"]
+ [rev_slider alias="kinokab"]
 
 Deux articles seulement utilisaient Revolution Slider:
 
@@ -18,14 +18,14 @@ http://kinogeneva.ch/des-kinos-un-cabas-rais-de-lumiere/
 
 Courant 2016, Manuel a converti les images de ces articles en galeries, et a désactivé le plugin Revolution Slider.
 
-=== Alternative:
+=== Alternative:===
 
-==== Master Slider:
+==== Master Slider:====
 
 Exemple: http://c-sideprod.ch/films/socrate/
 
 shortcode: [masterslider id="6"]
 
-=== objectif: 
+=== objectif: ===
 
 Faire des sliders avec les images attachées, automatiquement.
