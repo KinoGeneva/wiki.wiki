@@ -1,4 +1,4 @@
-=== La documentation du site KinoGeneva ====
+=== La documentation du site KinoGeneva ===
 
 Ce wiki a été cloné de son ancien emplacement. De ce fait il est possible que les liens vers des commits ou des fichiers ne soient plus fonctionnels.
 
