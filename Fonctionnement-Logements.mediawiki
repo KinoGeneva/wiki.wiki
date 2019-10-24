@@ -1,4 +1,4 @@
-# Gestion des Logements
+== Gestion des Logements==
 
 Maintenir le fonctionnement, mais ajouter un champ pour "PRISE DE NOTES" pour le staff
 (indiquer si X a été appelé, confirmé, etc).
@@ -7,12 +7,5 @@ AFFICHAGE ADMIN:
 
 Créer seulement deux tableaux:
 
-- Ceux qui cherchent !
-- Ceux qui offrent !
-
-***
-
-Personnes qui utilisent ce système: 
-
-- Melissa?
-- Une nouvelle personne?
+*Ceux qui cherchent
+*Ceux qui offrent
