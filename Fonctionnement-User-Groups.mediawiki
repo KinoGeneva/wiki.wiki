@@ -47,15 +47,15 @@ Ils sont définis dans un fichier du plugin kinogeneva-settings:
 
 [[https://bitbucket.org/ms-studio/kinogeneva-settings/src/39ca6728426cd378459760b88ee5b2c516989b2b/buddypress/bp-fields.php?at=master|bp-fields.php]]
 
-== Opérations automatiques
+== Opérations automatiques==
 
 Voilà les opérations "automatisées" qui sont configurées pour les groupes.
 
 NOTE: voir aussi [[https://bitbucket.org/ms-studio/kinogeneva/wiki/Pages-Admin-Vues.wiki#!vues-admin|les pages kino-admin]] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
 
-=== 1) Statut des réalisateurs
+=== 1) Statut des réalisateurs===
 
-==== Réalisateur (plateforme)
+==== Réalisateur (plateforme)====
 
 Au moment de l'édition du profil par un membre: 
 
@@ -64,7 +64,7 @@ Au moment de l'édition du profil par un membre:
 * Un admin peut modifier la case, et peut le déplacer dans le groupe "Validés: Réalisateurs Plateforme" ou "Refusés: Réalisateurs Plateforme".
 * Tant que l'usager fait partie d'un de ces groupes, il ne peut plus modifier la case.
 
-==== Réalisateur (Kabaret 2016)
+==== Réalisateur (Kabaret 2016)====
 
 Au moment de l'édition du profil par un membre:
 
@@ -75,13 +75,13 @@ Au moment de l'édition du profil par un membre:
 
 Les vues [[https://bitbucket.org/ms-studio/kinogeneva/wiki/Pages-Admin-Vues.wiki#!vues-admin|kino-admin]] permettent de déplacer les réalisateurs d'un groupe à l'autre.
 
-=== 2) Statut des inscriptions
+=== 2) Statut des inscriptions===
 
 * Quand l'utilisateur a complété tous les onglets du processus d'inscription, il est automatiquement mis dans le groupe "Participants Kino : profil complet"
 
 On a aussi les groupes "Participants Kino : profil incomplet" et "Participants Kino : validés", il n'y a pas encore de règles automatiques pour ces groupes.
 
-=== 3) Logements
+=== 3) Logements===
 
 Au moment de l'édition du profil par un membre:
 
@@ -95,7 +95,7 @@ Les informations meta, une fois ajoutées dans la base de données, n'étaient p
 
 ** -> En début d'édition, il faut supprimer tous les logements pour que les informations saisies par les utilisateurs de l'édition en cours (sous l'onglet Kabaret) soient indiquées correctement dans les logements disponibles**.
 
-== Autres taxonomies utilisateurs:
+== Autres taxonomies utilisateurs:==
 
 * Logements = 
 * Compétences = création de groupes (Comédiens, Image, Staff...)
