@@ -1,6 +1,6 @@
-= Interface & terminologie Projet de film
+= Interface & terminologie Projet de film=
 
-== FICHE PROJET DE FILM
+== FICHE PROJET DE FILM==
 
 On utilise le plugin ACF pro. Les groupes de champs définis dans le plugin sont intégrés à la fiche projet, éditable via un menu ajouté sur l'entête du projet. 
 
@@ -14,7 +14,7 @@ Les informations demandées dans la fiche projet
 
 (°) A la fin du Kabaret, selon validation adminKino, ces informations sont envoyées dans les fiches de films cataloguées sur le front-end publique.
 
-=== 1. *°NOM (= titre du film), *° Synopsis (+ EN opt.) et *° Session
+=== 1. *°NOM (= titre du film), *° Synopsis (+ EN opt.) et *° Session===
 
 1.1 Deux champs text [FR / EN]
 
@@ -28,20 +28,20 @@ Les informations demandées dans la fiche projet
 
 [checkbox]
 
-**Notes**
+'''Notes'''
 * les informations sont éditables via les onglets du menu "gestion de projet"
 * le titre de la fiche projet est celui de la fiche projet (du film)
 
-=== 2. DESCRIPTION
+=== 2. DESCRIPTION===
 
 (plusieurs champs ou boutons radio, catégories, sous-catégories, tags.)
 [plusieurs choix possibles]
 
-==== 2.1 ° Réalisateur
+==== 2.1 ° Réalisateur====
 
 Liste déroulante des utilisateurs buddypress
 
-==== 2.2 ° Genre [FR / EN]
+==== 2.2 ° Genre [FR / EN]====
 
 Liste déroulante:
 
@@ -67,15 +67,15 @@ Liste déroulante:
 * Suspens
 * Western
 
-==== 2.3 Durée
+==== 2.3 Durée====
 
 Sélecteur de minute / seconde
 
-==== 2.3 Liste d’équipe
+==== 2.3 Liste d’équipe====
 
 Sous groupe de champs avec répétition:
 
-2.3.1 Rôle
+=====2.3.1 Rôle=====
 
 Liste déroulante:
 
@@ -114,15 +114,15 @@ Liste déroulante:
 * Technicien-ne postsynchronisation
 * Technicien-ne VFX / Compositing / 3D
 
-2.3.2 Membre Kino
+=====2.3.2 Membre Kino=====
 
 Liste déroulante des utilisateurs buddypress
 
-2.3.3 Hors membres Kino
+=====2.3.3 Hors membres Kino=====
 
 Champ texte
 
-==== 2.4 Comédiens
+==== 2.4 Comédiens====
 
 2.4.1 Comédien-ne-s membres Kino
 
@@ -132,7 +132,7 @@ Champ "utilisateur": on indique les 3 premières lettres et le champs propose de
 
 Un champ texte pour indiquer tous les noms.
 
-==== 2.5 * Lieux de tournage (Calendrier de Production)
+==== 2.5 * Lieux de tournage (Calendrier de Production)====
 
 Sous-groupe de champs avec répétition:
 
@@ -152,7 +152,7 @@ Sélecteur d'heure / minute
 
 Sélecteur d'heure / minute
 
-**NOTES**
+'''NOTES'''
 
 Pas encore opérationnel:
 
@@ -169,7 +169,7 @@ Cela envoie un auto “reply de confirmation de projection”:
 Ça passe ensuite en attente de validation de l’AdminKino.
 (Cette date ne s’affiche pas publiquement avant validation du comité/admin)
 
-==== 2.6 Besoins pour le tournage
+==== 2.6 Besoins pour le tournage====
 
 2.6.1 Équipe recherchée
 
