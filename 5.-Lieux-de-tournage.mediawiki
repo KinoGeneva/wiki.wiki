@@ -1,6 +1,4 @@
-= Lieux de tournage =
-
-Idées en vrac: 
+==Idées en vrac: ==
 
 * Afficher une carte Google Map avec tous les lieux de tournage.
 * Automatiser: quand un lieu est proposé (lors de la soumission du formulaire Buddypress), créer un objet "Lieu de tournage".
