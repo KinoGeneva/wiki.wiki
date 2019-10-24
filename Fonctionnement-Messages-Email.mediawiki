@@ -23,7 +23,7 @@ Pour compléter l'activation de votre compte, veuillez cliquer sur le lien ci-de
 
 Veuillez noter que le lien ne fonctionne qu’une fois. Par la suite veuillez vous rendre sur le site kinogeneva.ch et cliquer sur “login”.
 
-***
+-----
 
 Historiquement, ce message était modifé par un filtre, "bp_core_activation_signup_user_notification_message", qui a été déprécié avec BuddyPress 2.5.
 
