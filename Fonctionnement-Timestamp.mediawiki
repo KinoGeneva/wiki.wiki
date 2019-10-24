@@ -1,4 +1,4 @@
-= Le champ kino_timestamp_complete
+== Le champ kino_timestamp_complete==
 
 Le champ "kino_timestamp_complete_201x" est un champ user_meta introduit lors de l'édition 2017, afin de détecter le moment de l'inscription d'un utilisateur.
 
@@ -20,21 +20,19 @@ TODO: l'enregistrement du timestamp devrait se faire lorsque le profil est compl
 
 Ce champ est utilisé dans les endroits suivants:
 
-- Page impression badges
-- Page impression fiches
+* Page impression badges
+* Page impression fiches
 
 Dans les badges, on teste le champ de cette manière:
 
-{{{
-'meta_query' => array(
-  array(
-    'key' => 'kino_timestamp_complete_2018',
-    'value' => $kinodate_offset,
-    'type' => 'CHAR',
-    'compare' => '>'
-  )
-)
-}}}
+ 'meta_query' => array(
+   array(
+     'key' => 'kino_timestamp_complete_2018',
+     'value' => $kinodate_offset,
+     'type' => 'CHAR',
+     'compare' => '>'
+   )
+ )
 
 Le paramètre kinodate_offset est défini à 720 heures, c.à.d. 30 jours. Cela prend tous les participans, le "timestamp" ayant été implémenté plus tard.
 
