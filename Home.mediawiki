@@ -1,10 +1,8 @@
 === La documentation du site KinoGeneva 
 
-==== Table des matières:
+On utilise depuis 2019 la syntaxe MediaWiki afin d'obtenir les tables des matières par page, la table des matières globale ne fonctionnant plus sur ce wiki même en activant la syntaxe créole.
 
-<<toc / 2>>
-
-=== Syntaxe utilisée pour ce wiki
+=== Syntaxe utilisée pour ce wiki jusqu'en 2019 ===
 
 Ce wiki utilise la syntaxe "Creole", notamment parce qu'elle permet de générer des tables des matières (ce que Markdown ne permet pas). Voici [[http://www.wikicreole.org/|plus d'infos sur la syntaxe Creole]], un [[https://bitbucket.org/tlroche/aqmeii-na_n2o/wiki/CheatSheetPlus|CheatSheet]], et [[https://confluence.atlassian.com/bitbucket/macro-reference-for-creole-markup-317195809.html|des extras pour Bitbucket]].
 
@@ -14,6 +12,5 @@ Ce wiki utilise la syntaxe "Creole", notamment parce qu'elle permet de générer
 
 Ce wiki est un dossier Git, il peut être exporté avec cette commande:
 
-{{{
-$ git clone https://ms-studio@bitbucket.org/ms-studio/kinogeneva.git/wiki
-}}}
+
+ $ git clone https://github.com/KinoGeneva/wiki.wiki.git
