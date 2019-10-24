@@ -1,8 +1,6 @@
-= Les extensions utilisées sur Kinogeneva
+= Les extensions utilisées sur Kinogeneva= 
 
-<<toc>> 
-
-== Extensions Actives
+== Extensions Actives==
 
 * KinoGeneva Settings = plugin maison
 * Advanced Cron Manager = pour gestion des "moulinettes"
@@ -10,7 +8,7 @@
 * bbPress = logiciel de forum = sera utilisé pour des projets de films
 * Black Studio TinyMCE Widget
 
-=== Pour BuddyPress
+=== Pour BuddyPress===
 
 * BuddyPress - évidemment
 * BP Group Announcements
@@ -23,7 +21,7 @@
 * Buddypress xProfile Rich Text Field
 * Invite Anyone
 
-=== Autres extensions actives
+=== Autres extensions actives===
 
 * MailPoet Newsletters + MailPoet Newsletters Premium = vérifier si utile!
 * Menu Items Visibility Control
@@ -34,9 +32,11 @@
 * WP User Groups = pour classification des inscrits!
 * WPBakery Visual Composer = page builder, utilisé sur bcp de pages
 
----
+* Advanced Custom Fields - gestion des fiches projets film Kabaret / porfolio
 
-== Extensions Désactivées
+----
+
+== Extensions Désactivées==
 
 * BuddyPress Groups Calendar - Par WPMU DEV
 * Export User Data / Exportez les données utilisateurs.
@@ -48,9 +48,8 @@
 * Query Monitor bbPress & BuddyPress Conditionals
 * Really Simple CAPTCHA = utilisé pour les formulaires CF7
 
-== Extensions Eliminées (non utilisées en 2016)
+== Extensions Eliminées (non utilisées en 2016)==
 
-* Advanced Custom Fields
 * Akismet
 * Backup & Clone Master - par GetBusinessBlog.com
 * BP Redirect to Profile for Buddypress
@@ -75,4 +74,3 @@
 * TinyMCE Advanced
 * WooSidebars - Par WooThemes
 
-***
