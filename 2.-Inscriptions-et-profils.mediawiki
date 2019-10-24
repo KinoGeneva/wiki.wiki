@@ -1,7 +1,3 @@
-= Inscriptions et profils =
-
-<<toc>>
-
 == Notions générales BuddyPress: champs et groupes de champ ==
 
 Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress. 
