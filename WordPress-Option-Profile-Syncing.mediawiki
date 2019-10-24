@@ -1,6 +1,6 @@
-= Noms d'utilisateur et Profile Syncing
+= Noms d'utilisateur et Profile Syncing=
 
-=== Champs du profil WordPress
+=== Champs du profil WordPress===
 
 Concernant le nom d'utilisateur dans WordPress: il y a un réglage dans le profil général de WordPress, avec des champs Nom et Prénom:
 
@@ -12,12 +12,12 @@ Concernant le nom d'utilisateur dans WordPress: il y a un réglage dans le profi
 
 Lien: http://kinogeneva.ch/wp-admin/profile.php
 
-=== Champs de profil BuddyPress:
+=== Champs de profil BuddyPress:===
 
 * Nom (champ primaire, field_id = 1) 
 * Prénom
 
-=== Synchronisation
+=== Synchronisation===
 
 Il y a une option de synchronisation, on peut l'activer dans les réglages Buddypress:
 
@@ -28,14 +28,14 @@ http://kinogeneva.ch/wp-admin/admin.php?page=bp-settings
 Info :  "The BP-WP profile syncing is basically a syncing mechanism for full names and email addresses. 
 On the vast majority of BP installations, users will never have any contact with their WP profile data – all of their profile management will happen through BP, with changes automatically synced back to WP."
 
-=== Résultats: 
+=== Résultats: ===
 
-==== WP > BuddyPress:
+==== WP > BuddyPress:====
 
 * Si on met à jour "Nom à afficher publiquement": cela modifie le champ "Nom" dans BuddyPress.
 * Si on met à jour "Nom" et "Prénom": aucune influence sur les champs BuddyPress.
 
-==== Buddypress > WP:
+==== Buddypress > WP:====
 
 Si on met a jour le champ "Nom" de BuddyPress, on va mettre à jour les champs WP:
 
@@ -58,9 +58,9 @@ Si c'est le cas, l'espace est utilisé comme séparateur, et la fonction va mett
 * first_name = le prénom (1ère partie du champ)
 * last_name = nom de famille (2ème partie du champ)
 
----
+----
 
-=== Infos techniques:
+=== Infos techniques:===
 
 There are two functions that perform the ‘syncing’ of data.
 
