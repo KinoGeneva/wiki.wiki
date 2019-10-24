@@ -9,7 +9,7 @@ Il est possible que certaines page du wiki soit encore formatée avec l'ancienne
 
 Ce wiki utilise la syntaxe "Creole", notamment parce qu'elle permet de générer des tables des matières (ce que Markdown ne permet pas). Voici [http://www.wikicreole.org/ plus d'infos sur la syntaxe Creole], un [https://bitbucket.org/tlroche/aqmeii-na_n2o/wiki/CheatSheetPlus CheatSheet], et [https://confluence.atlassian.com/bitbucket/macro-reference-for-creole-markup-317195809.html des extras pour Bitbucket].
 
-=== Exporter le wiki
+=== Exporter le wiki===
 
 Ce wiki est un dossier Git, il peut être exporté avec cette commande:
 
