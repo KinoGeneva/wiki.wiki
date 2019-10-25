@@ -2,7 +2,7 @@
 
 Ce wiki a été cloné de son ancien emplacement. De ce fait il est possible que les liens vers des commits ou des fichiers ne soient plus fonctionnels.
 
-On utilise depuis 2019 la syntaxe MediaWiki afin d'obtenir les tables des matières par page, la table des matières globale ne fonctionnant plus sur ce wiki même en activant la syntaxe créole.
+On utilise depuis 2019 la syntaxe MediaWiki afin d'obtenir les tables des matières par page, la table des matières globale ne fonctionnant plus sur ce wiki même en activant la syntaxe creole.
 Il est possible que certaines page du wiki soit encore formatée avec l'ancienne syntaxe.
 
 ==== Syntaxe utilisée pour ce wiki jusqu'en 2019 ====
