@@ -16,7 +16,7 @@ Les groupes de champs suivants ne peuvent être remplis qu'après validation de 
 * Compétence Technicien
 * Compétence Réalisateur
 * Aide Bénévole
-* Kino Kabaret 2017
+* Kino Kabaret 2020
 
 
 == Affichage conditionnel des Groupes de champs ==
@@ -27,23 +27,23 @@ Cela est réglé dans le thème, avec la fonction kino_get_field_group_condition
 
 Voilà par exemple le filtrage pour la Compétence Comédien:
 
-{{{
-#!php
-if (!in_array( "comedien", $kino_user_role )) {
-  $forbidden_groups[] = "Compétence Comédien";
-}
-}}}
+
+ #!php
+ if (!in_array( "comedien", $kino_user_role )) {
+   $forbidden_groups[] = "Compétence Comédien";
+ }
+
 
 Les données $kino_user_role sont obtenues de cette manière:
 
-{{{
-#!php
-$kino_user_role = kino_user_participation( bp_displayed_user_id(), $kino_fields );
-}}}
+
+ #!php
+ $kino_user_role = kino_user_participation( bp_displayed_user_id(), $kino_fields );
+
 
 La fonction kino_user_participation() est définie dans /functions/bp-user-fields.php
 
-Cette fonction effectue un test sur les champs "cases à cocher" du profil, pour vérifier quelles cases ont été cochées. Elle retourne des infos pour les rôles (Réalisateur, Comédien, Technicien), la participation comme aide bénévole, la participation au Kabaret 2017.
+Cette fonction effectue un test sur les champs "cases à cocher" du profil, pour vérifier quelles cases ont été cochées. Elle retourne des infos pour les rôles (Réalisateur, Comédien, Technicien), la participation comme aide bénévole, la participation au Kabaret de l'année en cours.
 
 == Modifications des champs par JavaScript ==
 
@@ -60,6 +60,7 @@ La logique en détail se trouve dans **edit-javascript.php**
 === Validation des champs ===
 
 Pour assurer la validation des champs remplis côté navigateur, on utilise une librairie jQuery: jQuery Form Validator, par Victor Jonsson, documentation sous http://formvalidator.net
+La librairie est chargée (si édition de profil) depuis le CDN de la librairie via le fichier du thème functions/init.php
 
 On fait notamment les validations suivantes:
 
