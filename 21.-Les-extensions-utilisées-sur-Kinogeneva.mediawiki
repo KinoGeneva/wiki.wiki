@@ -5,8 +5,7 @@
 * KinoGeneva Settings = plugin maison
 * Advanced Cron Manager = pour gestion des "moulinettes"
 * BackUpWordPress
-* bbPress = logiciel de forum = sera utilisé pour des projets de films
-* Black Studio TinyMCE Widget
+* bbPress = logiciel de forum = utilisé pour des projets de films
 
 === Pour BuddyPress===
 
@@ -18,7 +17,7 @@
 * BuddyPress Docs
 * BuddyPress Group Email Subscription
 * Buddypress Xprofile Custom Fields Type
-* Buddypress xProfile Rich Text Field
+** ce plugin n'est plus maintenu par son auteur [https://github.com/donmik/buddypress-xprofile-custom-fields-type donmik] cependant il a été repris par BuddyDev - c'est cette nouvelle version qui est désormais installée 100% compatible avec l'ancienne version
 * Invite Anyone
 
 === Autres extensions actives===
@@ -36,8 +35,11 @@
 
 ----
 
-== Extensions Désactivées==
+== Extensions obsolètes, à supprimer ==
+* Buddypress xProfile Rich Text Field - n'est plus maintenu / aucun champs de profil ne l'utilisait
+* Black Studio TinyMCE Widget - n'est plus nécessaire depuis la version 4.8 de WordPress
 
+== Extensions Désactivées==
 * BuddyPress Groups Calendar - Par WPMU DEV
 * Export User Data / Exportez les données utilisateurs.
 * Formidable - testé mais non-utilisé
@@ -57,7 +59,8 @@
 * BuddyPress Real Names
 * CodeStyling Localization == Utilisé pour ???
 * CodeStyling Localization Preserver
-* Conditional Profile Feilds for BuddyPress - non maintenu
+* Conditional Profile Fields for BuddyPress - non maintenu
+** a été repris par BuddyDev [https://buddydev.com/plugins/conditional-profile-fields-for-buddypress/]
 * Convert Post Types
 * Custom Profile Filters for BuddyPress
 
