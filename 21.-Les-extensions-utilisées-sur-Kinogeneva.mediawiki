@@ -40,6 +40,10 @@
 * Advanced Custom Fields - gestion des fiches projets film Kabaret / porfolio
 
 ----
+== a tester
+* [https://buddydev.com/introducing-buddypress-user-profile-completion/]
+
+----
 
 == Extensions obsolètes, à supprimer ==
 * Buddypress xProfile Rich Text Field - n'est plus maintenu / aucun champs de profil ne l'utilisait
