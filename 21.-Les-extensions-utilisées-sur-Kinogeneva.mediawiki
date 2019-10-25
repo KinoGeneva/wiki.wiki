@@ -20,6 +20,12 @@
 ** ce plugin n'est plus maintenu par son auteur [https://github.com/donmik/buddypress-xprofile-custom-fields-type donmik] cependant il a été repris par BuddyDev - c'est cette nouvelle version qui est désormais installée 100% compatible avec l'ancienne version
 * Invite Anyone
 
+=== A activer ===
+* Conditional Profile Fields for BuddyPress - non maintenu
+** a été repris par BuddyDev [https://buddydev.com/plugins/conditional-profile-fields-for-buddypress/]
+** peut être utilisé pour la visibilité des champs "si oui..."
+** '''à n'utiliser que sur des champs non obligatoires'''
+
 === Autres extensions actives===
 
 * MailPoet Newsletters + MailPoet Newsletters Premium = vérifier si utile!
@@ -59,8 +65,6 @@
 * BuddyPress Real Names
 * CodeStyling Localization == Utilisé pour ???
 * CodeStyling Localization Preserver
-* Conditional Profile Fields for BuddyPress - non maintenu
-** a été repris par BuddyDev [https://buddydev.com/plugins/conditional-profile-fields-for-buddypress/]
 * Convert Post Types
 * Custom Profile Filters for BuddyPress
 
