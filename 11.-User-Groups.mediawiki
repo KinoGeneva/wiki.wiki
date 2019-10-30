@@ -40,6 +40,7 @@ NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-A
 === Infos techniques ===
 
 <code>buddypress/bp-xprofile/classes/class-bp-xprofile-user-admin.php</code>
+<code>buddypress/bp-xprofile/screens/edit.php</code>
 * '''xprofile_profile_field_data_updated''' Fires after the saving of each profile field, if successful.
 * '''xprofile_updated_profile''' Fires after all XProfile fields have been saved for the current profile. 
 
