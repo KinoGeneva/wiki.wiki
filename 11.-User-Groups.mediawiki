@@ -1,6 +1,6 @@
 = User Groups=
 
-On utilise un plugin pour gérer les groupes de membres: [[https://github.com/stuttter/wp-user-groups/|WP User Groups]], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
+On utilise un plugin pour gérer les groupes de membres: [https://github.com/stuttter/wp-user-groups WP User Groups], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
 
 NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
 
@@ -8,50 +8,38 @@ La page admin pour gérer les groupes: http://kinogeneva.ch/wp-admin/edit-tags.p
 
 == Groupes existants==
 
-Les groupes existant actuellement:
-
-* real-platform: les réalisateurs acceptés
-* real-kabaret
-
-* real-platform-pending : 'group-real-platform-pending'
-* real-kabaret-pending : 'group-real-kabaret-pending'
-
-* real-platform-canceled
-* real-kabaret-canceled
-
-* real-platform-rejected
-* real-kabaret-rejected
-
-* session-1
-* session-2
-* session-3
-* (super8)
-
-* candidats-vus-biens: les réalisateurs dont le profil a été évalué et jugé "bien"
-* candidats-vus-moyens
-
-* kino-pending - group-kino-pending : la personne a coché la case "Participation au Kabaret 2017"
-* kino-complete - group-kino-complete : la personne a rempli le dernier champ (Kabaret 2017)
-* kino-kabaret-profil-incomplet : 'group-kino-incomplete'
-* kino-approved
-
-* benevoles-kabaret : 'group-benevoles-kabaret' : la personne a coché la case
-
-* cherche-logement (200) - group-cherche-logement
-* offre-logement (201) - group-offre-logement
-
+* '''real-kabaret''' ACCEPTÉS: Réal. Kino Kabaret
+* '''real-platform''' ACCEPTÉS: Réal. Plateforme
+* '''real-kabaret-canceled''' ANNULÉS: Réal Kino Kabaret
+* '''real-platform-canceled''' ANNULÉS: Réal Plateforme
+* '''benevoles-kabaret''' Bénévoles Kabaret
+* '''candidats-vus-biens''' candidats vus biens, les réalisateurs en attente dont on a vus les dossiers
+* '''candidats-vus-moyens''' candidats vus moyens, Les réalisateurs en attente dont on a vus les dossiers mais sont moins biens.
+* '''cherche-logement''' les pts au KK qui ont besoin d'un logement
+* '''comptes-test''' pas encore utilisé, prévu pour stocker les comptes de tests (et les cachers à différents endroits de la PF)
+* '''real-kabaret-pending''' EN ATTENTE: Réal. Kabaret
+* '''real-platform-pending''' EN ATTENTE: Réal. Plateforme
+* '''kino-pending''' la personne a coché la case "Participation au Kabaret"
+* '''real-platform-pending''' EN ATTENTE: Réal. Plateforme
+* '''kino-kabaret-onglet-kk-vide''' Kino Kabaret (onglet Kino Kabaret vide)
+* '''kino-complete''' Kino Kabaret (Profil Complet)
+* '''kino-kabaret-profil-incomplet''' Kino Kabaret (Profil Incomplet)
+* '''offre-logement''' les pts au KK qui propose un logement pendant le Kabaret
+* '''real-kabaret-rejected''' REFUSÉS: Réal. Kino Kabaret
+* '''real-platform-rejected''' REFUSÉS: Réal. Plateforme
+* '''session-1''', '''session-2''' et '''session-3''' + '''session-super8''': Réal. de chaque session KK
 
 == Valeurs de l'année en cours ==
 
-Ils sont définis dans un fichier du plugin kinogeneva-settings:
-
-[[https://bitbucket.org/ms-studio/kinogeneva-settings/src/39ca6728426cd378459760b88ee5b2c516989b2b/buddypress/bp-fields.php?at=master|bp-fields.php]]
+Ils sont définis dans un fichier du plugin kinogeneva-settings
 
 == Opérations automatiques==
 
+'''A METTRE A JOUR'''
+
 Voilà les opérations "automatisées" qui sont configurées pour les groupes.
 
-NOTE: voir aussi [[https://bitbucket.org/ms-studio/kinogeneva/wiki/Pages-Admin-Vues.wiki#!vues-admin|les pages kino-admin]] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
+NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-Admin 15.-Pages-de-Gestion-Admin] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
 
 === 1) Statut des réalisateurs===
 
