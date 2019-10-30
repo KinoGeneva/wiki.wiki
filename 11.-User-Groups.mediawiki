@@ -1,5 +1,3 @@
-= User Groups=
-
 On utilise un plugin pour gérer les groupes de membres: [https://github.com/stuttter/wp-user-groups WP User Groups], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
 
 NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
