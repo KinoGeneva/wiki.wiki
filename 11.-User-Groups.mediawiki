@@ -40,6 +40,7 @@ Voilà les opérations "automatisées" qui sont configurées pour les groupes.
 NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-Admin 15.-Pages-de-Gestion-Admin] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
 
 === Infos techniques ===
+
 '''xprofile_updated_profile''' Fires after all XProfile fields have been saved for the current profile.
 cf. buddypress/bp-xprofile/classes/class-bp-xprofile-user-admin.php: 
 do_action( 'xprofile_updated_profile', $user_id, $posted_field_ids, $errors, $old_values, $new_values );
@@ -47,6 +48,12 @@ do_action( 'xprofile_updated_profile', $user_id, $posted_field_ids, $errors, $ol
 '''xprofile_data_after_save''' Fires after the current profile data instance gets saved.
 cf. buddypress/bp-xprofile/classes/class-bp-xprofile-profiledata.php
 do_action_ref_array( 'xprofile_data_after_save', array( $this ) );
+
+
+'''Note'''
+* les opérations automatiques seront déplacées. Auparavant situées dans kino-kleo-child/functions/bp-messages.php, elles seront déplacées dans le plugin KinoGeneva Settings.
+* les opérations seront appelées à l'aide d'un hook de BP au moment où l'utilisateur édite / enregistre son profil.
+* les opérations des [https://github.com/KinoGeneva/wiki/wiki/10.-User-Groups-:-Comp%C3%A9tences groupes de compétences] seront elles aussi déplacées à cet endroit (actuellement dans le plugin "Kino Moulinette").
 
 === 1) Statut des réalisateurs===
 
