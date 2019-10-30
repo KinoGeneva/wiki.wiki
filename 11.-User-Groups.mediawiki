@@ -50,7 +50,7 @@ cf. buddypress/bp-xprofile/classes/class-bp-xprofile-profiledata.php
 do_action_ref_array( 'xprofile_data_after_save', array( $this ) );
 
 
-[Notes]
+====Notes====
 * les opérations automatiques seront déplacées. Auparavant situées dans kino-kleo-child/functions/bp-messages.php, elles seront déplacées dans le plugin KinoGeneva Settings.
 * les opérations seront appelées à l'aide d'un hook de BP au moment où l'utilisateur édite / enregistre son profil.
 * les opérations des [https://github.com/KinoGeneva/wiki/wiki/10.-User-Groups-:-Comp%C3%A9tences groupes de compétences] seront elles aussi déplacées à cet endroit (actuellement dans le plugin "Kino Moulinette").
