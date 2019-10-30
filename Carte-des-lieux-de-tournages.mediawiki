@@ -23,6 +23,10 @@ Les paramètres des marqueurs peuvent pour le moment être modifiés seulement d
 * L'icone associée
 * carte sur laquelle ajouter le marqueurs
 
+A ce stade, aucune solution adéquate n'a été trouvée pour insérer plusieurs images via xprofile. Il n'y a donc qu'une image qui est affichée.
+
 ===Les lieux de tournages publics===
 
 Ils sont ajoutés manuellement par la prod en utisant le backend de WordPress, sous le menu Cartes > repères.
+
+L'éditeur de la description est visuel est support l'ajout d'une ou plusieurs images.
