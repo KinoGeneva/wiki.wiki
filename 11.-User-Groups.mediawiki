@@ -39,6 +39,16 @@ Voilà les opérations "automatisées" qui sont configurées pour les groupes.
 
 NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-Admin 15.-Pages-de-Gestion-Admin] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
 
+=== Infos techniques ===
+====hook====
+'''xprofile_updated_profile''' Fires after all XProfile fields have been saved for the current profile.
+cf. buddypress/bp-xprofile/classes/class-bp-xprofile-user-admin.php: 
+do_action( 'xprofile_updated_profile', $user_id, $posted_field_ids, $errors, $old_values, $new_values );
+
+'''xprofile_data_after_save''' Fires after the current profile data instance gets saved.
+cf. buddypress/bp-xprofile/classes/class-bp-xprofile-profiledata.php
+do_action_ref_array( 'xprofile_data_after_save', array( $this ) );
+
 === 1) Statut des réalisateurs===
 
 ==== Réalisateur (plateforme)====
