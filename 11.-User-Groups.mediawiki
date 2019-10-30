@@ -33,9 +33,7 @@ Ils sont définis dans un fichier du plugin kinogeneva-settings
 
 == Opérations automatiques==
 
-'''A METTRE A JOUR'''
-
-Voilà les opérations "automatisées" qui sont configurées pour les groupes.
+Opérations "automatisées" qui sont configurées pour les groupes.
 
 NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-Admin 15.-Pages-de-Gestion-Admin] qui opèrent aussi sur les groupes, notamment pour valider les réalisateurs, indiquer la comptabilité des participants, etc.
 
@@ -61,6 +59,8 @@ NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-A
 * les opérations automatiques seront déplacées. Auparavant situées dans kino-kleo-child/functions/bp-messages.php, elles seront déplacées dans le plugin KinoGeneva Settings.
 * les opérations seront appelées à l'aide d'un hook de BP au moment où l'utilisateur édite / enregistre son profil.
 * les opérations des [https://github.com/KinoGeneva/wiki/wiki/10.-User-Groups-:-Comp%C3%A9tences groupes de compétences] seront elles aussi déplacées à cet endroit (actuellement dans le plugin "Kino Moulinette").
+
+'''A METTRE A JOUR'''
 
 === 1) Statut des réalisateurs===
 
