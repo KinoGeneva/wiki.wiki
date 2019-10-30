@@ -41,14 +41,22 @@ NOTE: voir aussi [https://github.com/KinoGeneva/wiki/wiki/15.-Pages-de-Gestion-A
 
 === Infos techniques ===
 
-'''xprofile_updated_profile''' Fires after all XProfile fields have been saved for the current profile.
-cf. buddypress/bp-xprofile/classes/class-bp-xprofile-user-admin.php: 
-do_action( 'xprofile_updated_profile', $user_id, $posted_field_ids, $errors, $old_values, $new_values );
+<code>buddypress/bp-xprofile/classes/class-bp-xprofile-user-admin.php</code>
+* '''xprofile_profile_field_data_updated''' Fires after the saving of each profile field, if successful.
+* '''xprofile_updated_profile''' Fires after all XProfile fields have been saved for the current profile. 
 
-'''xprofile_data_after_save''' Fires after the current profile data instance gets saved.
-cf. buddypress/bp-xprofile/classes/class-bp-xprofile-profiledata.php
-do_action_ref_array( 'xprofile_data_after_save', array( $this ) );
+<code>buddypress/bp-xprofile/classes/class-bp-xprofile-profiledata.php</code>
 
+* '''xprofile_data_user_id_before_save''' Filters the data's user ID before saving to the database.
+* '''xprofile_data_field_id_before_save''' Filters the data's field ID before saving to the database.
+* '''xprofile_data_value_before_save''' Filters the data's value before saving to the database.
+* '''xprofile_data_last_updated_before_save''' Filters the data's value before saving to the database.
+* '''xprofile_data_before_save''' Fires before the current profile data instance gets saved.
+* '''xprofile_data_after_save''' Fires after the current profile data instance gets saved.
+
+<code>wp-admin/includes/user.php</code>
+* '''user_profile_update_errors''' This hook runs AFTER [https://codex.wordpress.org/Plugin_API/Action_Reference/edit_user_profile_update edit_user_profile_update] and [https://codex.wordpress.org/Plugin_API/Action_Reference/personal_options_update personal_options_update]. If you want to validate some custom fields before saving, a workaround is to check the $errors array in this same callback, after performing your validations, and save the data if it is empty. 
+[https://codex.wordpress.org/Plugin_API/Action_Reference/user_profile_update_errors cf. codex WP]
 
 ====Notes====
 * les opérations automatiques seront déplacées. Auparavant situées dans kino-kleo-child/functions/bp-messages.php, elles seront déplacées dans le plugin KinoGeneva Settings.
