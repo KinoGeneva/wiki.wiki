@@ -6,8 +6,8 @@ Elles sont gérées par le fichier <code>ajax.php</code> du plugin kinogeneva-se
 
 * sur les groupes (user-group) d'utilisateurs: réalisateurs plateforme et réalisateurs kabaret
 * sur les champs de profil des utilisateurs: réalisateurs plateforme et réalisateurs kabaret ('''à revoir?''')
-* sur la comptabilité (user-group). '''IMPORTANT''': le script permet d'accueillir des nouveaux montants, pour cela respecter dans le slug du groupe la syntaxe: "entree-25", "repas-125-offert":
-** l'objet: "entree", "repas", ...
+* sur la comptabilité (user-group). '''IMPORTANT''': le script permet d'accueillir des nouveaux montants, pour cela respecter dans le slug du groupe la syntaxe: "inscription-25", "repas-125-offert":
+** l'objet: "inscription", "repas", ...
 ** montant: "25", "100",...
 ** si offert, l'indiquer en dernier
 * sur les usermeta personnalisés qui servent à stocker les commentaires de la prod
