@@ -1,6 +1,15 @@
-= Pages de Gestion Admin=
-
 Ce tableau sert principalement à compter les entrées d'argent.
+
+== Actions depuis les vues admin ==
+
+Elles sont gérées par le fichier <code>ajax.php</code> du plugin kinogeneva-settings.php.
+
+* sur les groupes (user-group) d'utilisateurs: réalisateurs plateforme et réalisateurs kabaret
+* sur les champs de profil des utilisateurs: réalisateurs plateforme et réalisateurs kabaret ('''à revoir?''')
+* sur la comptabilité (user-group). '''IMPORTANT''': le script permet d'accueillir des nouveaux montants, pour cela respecter dans le slug du groupe la syntaxe: "entree-25", "repas-100-offert":
+** l'objet: "entree", "repas", ...
+** montant: "25", "100",...
+** si offert, l'indiquer en dernier
 
 == Vues admin==
 
