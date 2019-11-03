@@ -1,5 +1,3 @@
-Ce tableau sert principalement à compter les entrées d'argent.
-
 == Actions depuis les vues admin ==
 
 Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>kino-admin.php</code> et par le code jquery du fichier <code>js/kino-admin.js</code> du plugin kinogeneva-settings.
@@ -25,6 +23,8 @@ Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>k
 * on supprime la vue "Participants Kabaret"
 
 === Vue Inscriptions === 
+
+Ce tableau sert principalement à compter les entrées d'argent.
 
 Pour ceux dont le nom n'est pas rempli, les mettre à la fin du tableau.
 
