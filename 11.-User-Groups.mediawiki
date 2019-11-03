@@ -29,7 +29,7 @@ La page admin pour gérer les groupes: http://kinogeneva.ch/wp-admin/edit-tags.p
 
 == Valeurs de l'année en cours ==
 
-Ils sont définis dans un fichier du plugin kinogeneva-settings
+Ils sont définis dans un fichier <code>bp-fields.php</code> du plugin kinogeneva-settings
 
 == Opérations automatiques==
 
