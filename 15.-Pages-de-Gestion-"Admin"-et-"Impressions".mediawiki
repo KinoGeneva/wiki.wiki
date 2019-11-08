@@ -20,7 +20,7 @@ Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>k
 * sur les usermeta personnalisés qui servent à stocker les commentaires de la prod
 * sur la comptabilité (user-group). 
 
-===Ajoute de nouveaux montant à la comptabilité===
+=Ajout / manipulation des montant (comptabilité)=
 * créer le user-groupe compta correspondant en prenant garde à respecter la syntaxe, p.ex "inscription-25", "repas-125-offert":
 ** l'objet: "inscription", "repas", ...
 ** montant: "25", "100",...
