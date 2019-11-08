@@ -1,6 +1,9 @@
-Les pages kino-admin sont un contenu personnalisé ajouté par le plugin KinoGeneva Settings.
-Le template du thème actif pour afficher une page est automatiquement appelé à l'affichage d'une page kino-admin.
-Le contenu de la page est complété par le contenu correspondant, situé dans le répertoire <code>kino-admin</code> du plugin, le nom du fichier correspondant au slug de la page appelée.
+Les pages kino-admin et kino-print sont des contenus personnalisés ajoutés à WordPress par le plugin KinoGeneva Settings.
+
+=Affichage=
+* Admin: le template <code>page.php</code> du thème actif est automatiquement appelé à l'affichage. Le contenu de la page est complété par le contenu correspondant, situé dans le répertoire <code>kino-admin</code> du plugin, le nom du fichier correspondant au slug de la page appelée.
+* Impressions: les templates kino-print remplacent le template du thème actif, ils sont située dans le répertoire <code>kino-print</code> du plugin, le nom du fichier correspondant au slug de la page appelée. A la différence des pages Admin, les pages imprimables contiennent le html complet et leur propre feuilles de style, <code>css/30-print.css</code> et <code>css/31-print.css</code>
+
 
 =Ajouter une page Admin=
 
