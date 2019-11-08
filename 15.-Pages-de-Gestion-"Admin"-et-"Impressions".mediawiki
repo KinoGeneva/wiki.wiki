@@ -5,10 +5,11 @@ Les pages kino-admin et kino-print sont des contenus personnalisés ajoutés à 
 * '''Impression''' Les templates kino-print remplacent le template du thème actif, ils sont située dans le répertoire <code>kino-print</code> du plugin, le nom du fichier correspondant au slug de la page appelée. A la différence des pages Admin, les pages imprimables contiennent le html complet et leur propre feuilles de style, <code>css/30-print.css</code> et <code>css/31-print.css</code>
 * Ces manipulations de template sont situées dans respectivement dans les fichiers <code>kino-admin.php</code> et <code>kino-print.php</code> du plugin. Elles utilisent les hooks <code>template_redirect</code> et <code>the_content</code>.
 
-=Ajouter une page Admin=
+=Ajouter une page de gestion=
 
-* créer une nouvelle page Admin sous le menu ''Pages Admin'' du backend. Si du contenu est saisi dans la page, il sera inséré avant le contenu personnalisé
-* insérer le fichier qui contient le contenu de la page. Le nom du fichier doit correspondre au slug de la page Admin
+* créer une nouvelle page sous le menu ''Pages Admin'' ou "Impressions" du backend.
+* '''Admin''': Si du contenu est saisi dans la page, il sera inséré avant le contenu personnalisé.
+* insérer le fichier qui contient le contenu de la page. Le nom du fichier doit correspondre au slug de la page Admin/Impression.
 
 = Actions depuis les vues admin =
 
