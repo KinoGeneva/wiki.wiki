@@ -7,7 +7,7 @@ Les pages kino-admin et kino-print sont des contenus personnalisés ajoutés à 
 
 =Ajouter une page de gestion=
 
-* créer une nouvelle page sous le menu ''Pages Admin'' ou "Impressions" du backend.
+* créer une nouvelle page sous le menu ''Pages Admin'' ou ''Impressions'' du backend.
 * '''Admin''': Si du contenu est saisi dans la page, il sera inséré avant le contenu personnalisé.
 * insérer le fichier qui contient le contenu de la page. Le nom du fichier doit correspondre au slug de la page Admin/Impression.
 
