@@ -26,4 +26,5 @@ Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>k
 ** montant: "25", "100",...
 ** si offert, l'indiquer en dernier
 * ajouter les slugs des groupes dans les fichiers <code>kino-admin.php</code> (fonction <code>kino_wp_ajax()</code>) et <code>js/kino-admin.js</code> du plugin kinogeneva-settings.
-* éditer le template <code>kino-admin/inscriptions.php</code> du plugin kinogeneva-settings.
+* ne pas oublier l'action "reset"
+* éditer le template <code>kino-admin/inscriptions.php</code> du plugin.
