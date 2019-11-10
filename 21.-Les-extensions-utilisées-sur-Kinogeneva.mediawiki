@@ -6,6 +6,7 @@
 * Advanced Cron Manager = pour gestion des "moulinettes"
 * BackUpWordPress
 * bbPress = logiciel de forum = utilisé pour des projets de films
+* WP Vimeo Videos : utilisée pour charger les vidéos de présentation des comédiens
 
 === Pour BuddyPress===
 
