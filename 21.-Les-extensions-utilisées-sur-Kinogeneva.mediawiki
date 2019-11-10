@@ -7,6 +7,7 @@
 * BackUpWordPress
 * bbPress = logiciel de forum = utilisé pour des projets de films
 * WP Vimeo Videos : utilisée pour charger les vidéos de présentation des comédiens
+* WP Cerber Security, Antispam & Malware Scan : sécurité du site contre les attaques de force brute
 
 === Pour BuddyPress===
 
