@@ -7,21 +7,16 @@
 Le message de l'email d'activation est défini dans une fonction buddypress.
 Le message est personnalisé dans les fichiers <code>buddypress-fr_FR.po/po</code> dans le répertoire <code>wp-content/languages</code>
 
+'''envoyé au demandeur uniquement'''
+
 == Message de confirmation ==
 
-'''rubrique non à jour - à compléter '''
+'''envoyé au demandeur et à l'adresse de messagerie globale'''
+(onvafairedesfilms@kinogeneva.com) définie sous [[http://kinogeneva.ch/wp-admin/options-general.php|Réglages > Général]].
 
-Le message de confirmation est envoyé une fois que tous les champs obligatoires du profil sont remplis.
+== Notification en haut de l'affiche du profil ===
 
-Le contenu du message est défini dans la fonction {{{kino_edit_profile_notifications()}}}, dans [[https://bitbucket.org/ms-studio/kinogeneva/src/master/themes/kleo-child/functions/bp-messages.php|functions/bp-messages.php]]
+Le texte affiché est modifiable dans les réglages du plugin KinoGeneva Setting
 
-=== Définition des messages ===
-
-Ils sont modifiable dans les réglages du plugin KinoGeneva Settings
-
-=== Adresses de destination ===
-
-**L'email d'activation** (avec lien d'activation) est envoyé au demandeur uniquement.
-
-**L'email de confirmation** est envoyé au demandeur, et également à l'adresse de messagerie globale (onvafairedesfilms@kinogeneva.com) définie sous [[http://kinogeneva.ch/wp-admin/options-general.php|Réglages > Général]].
+Il est affiché avec le hook <code>bp_before_profile_content</code> placé dans le fichier <code>kinogeneva-settings/buddypress/bp-messages.php</code>.
 
