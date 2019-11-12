@@ -2,7 +2,7 @@
 
 Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_type=bp-email l'interface d'édition des emails].
 
-'''remarque générale''': quand on utilise l'outil BuddyPress "Réinstaller les emails (supprime puis restaure les paramètres par défaut)", les contenus des e-mails sont générés sur la base des traductions fournies.
+'''remarque générale''': quand on utilise l'outil BuddyPress "Réinstaller les emails", les contenus des e-mails sont générés sur la base des traductions fournies.
 
 Les traductions personnalisées peuvent être placées dans <code>wp-content/languages/buddypress-fr_FR.po</code> concernant. 
 
@@ -11,7 +11,7 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 '''envoyé au demandeur uniquement''': message d'activation du compte
 
 '''envoyé au demandeur et à l'adresse de messagerie globale'''
-(onvafairedesfilms@kinogeneva.com) définie sous [https://kinogeneva.ch/wp-admin/options-general.php Réglages > Général]
+définie sous [https://kinogeneva.ch/wp-admin/options-general.php Réglages > Général] (onvafairedesfilms@kinogeneva.com) 
 
 == contenu du message de confirmation (après validation) ==
 
