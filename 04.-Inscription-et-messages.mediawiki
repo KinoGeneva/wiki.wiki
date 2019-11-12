@@ -1,6 +1,6 @@
-= Personnaliser le contenu des e-mails automatiques =
+== Personnaliser le contenu des e-mails automatiques ==
 
-'''remarque''': en cas de modification des contenus des emails, il est nécessaire d'utiliser l'outil BuddyPress "Réinstaller les emails (supprime puis restaure les paramètres par défaut)". Cet outil génère les contenus des e-mails sur la base des traductions fournies.
+'''remarque générale''': en cas de modification des contenus des emails, il est nécessaire d'utiliser l'outil BuddyPress "Réinstaller les emails (supprime puis restaure les paramètres par défaut)". Cet outil génère les contenus des e-mails sur la base des traductions fournies.
 
 == Message d'activation ==
 
@@ -16,7 +16,7 @@ Le message est personnalisé dans les fichiers <code>buddypress-fr_FR.po/po</cod
 
 == Notification en haut de l'affiche du profil ===
 
-Le texte affiché est modifiable dans les réglages du plugin KinoGeneva Setting
+Le texte affiché est modifiable dans les réglages du plugin KinoGeneva Setting.
 
-Il est affiché avec le hook <code>bp_before_profile_content</code> placé dans le fichier <code>kinogeneva-settings/buddypress/bp-messages.php</code>.
+Il est affiché avec le hook <code>bp_before_profile_content</code>, placé dans le fichier <code>kinogeneva-settings/buddypress/bp-messages.php</code>.
 
