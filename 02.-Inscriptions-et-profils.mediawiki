@@ -21,6 +21,20 @@ Les groupes de champs suivants ne peuvent être remplis qu'après validation de 
 
 == Affichage conditionnel des Groupes de champs ==
 
+=== Mise à jour pour l'édition 2020 ===
+
+Pour permettre à ces conditions de fonctionner même après un changement de thème, la manière dont elles sont gérées a été revue. 
+
+Le code est dans le fichier <code>kinogeneva-settings/buddypress/xprofile_hide.php</code>.
+
+Il utilise deux hooks:
+* <code>bp_after_has_profile_parse_args</code>
+* <code>bp_profile_get_field_groups</code>
+
+En théorie le premier permet de définir les champs et les groupes de champs interdits à l'aide arguments <code>exclude_fields</code> et <code>exclude_groups</code>. Cependant il semble qu'il ne soit pas possible de cacher un groupe de champs ce cette façon sur l'édition du profil s'il contient des champs obligatoires. C'est pourquoi on utilise le second hook en complément.
+
+===Situation initiale ===
+
 Ces champs existent pour tous les utilisateurs, mais on va les afficher de manière conditionelle, en fonction des choix effectués sur le Profil Kinoïte.
 
 Cela est réglé dans le thème, avec la fonction kino_get_field_group_conditions() définie dans /functions/bp-group-tabs.php, 
@@ -45,73 +59,37 @@ La fonction kino_user_participation() est définie dans /functions/bp-user-field
 
 Cette fonction effectue un test sur les champs "cases à cocher" du profil, pour vérifier quelles cases ont été cochées. Elle retourne des infos pour les rôles (Réalisateur, Comédien, Technicien), la participation comme aide bénévole, la participation au Kabaret de l'année en cours.
 
-== Modifications des champs par JavaScript ==
+== Modifications des champs par JavaScript dès 2020 ==
 
-Un utilise du JavaScript pour influer sur des détails des formulaires: 
+=== Affichage / masquage conditionnel des champs ===
 
-* Pour effectuer une validation côté client (notamment rendre les champs obligatoires)
-* Pour rendre certains champs non-modifiables
-* Pour afficher et masquer certains champs
+Un plugin est installé pour afficher / masquer certains champs de manière conditionnelle. Il ne fonctionne que sur les champs '''non obligatoires'''.
 
-Le code est ajouté sur les pages d'édition à travers les templates buddypress, dans le dossier du thème: /buddypress/members/single/profile/edit.php
-
-La logique en détail se trouve dans **edit-javascript.php**
-
-=== Validation des champs ===
+=== Valider / désactiver des champs ===
 
 Pour assurer la validation des champs remplis côté navigateur, on utilise une librairie jQuery: jQuery Form Validator, par Victor Jonsson, documentation sous http://formvalidator.net
-La librairie est chargée (si édition de profil) depuis le CDN de la librairie via le fichier du thème functions/init.php
+La librairie est chargée (si édition de profil) depuis le CDN de la librairie via le fichier <code>kgs_scripts.php</code> du plugin KinoGeneva Settings.
+Les validations actives sur le site KinoGeneva sont dans le fichier <code>/js/edit-profile.js</code>
 
 On fait notamment les validations suivantes:
 
 * Limitation de longueur sur le champ "Présentez-vous"
 * Limitation de longueur sur "Mes motivations"
-* Champ d'acceptation des Conditions Générales: une fois le champ coché, on empêche la modification.
+* Champ d'acceptation des Conditions Générales: une fois le champ coché, on empêche la modification (le champ est de toute façon caché)
 * Pour les champs avec indication "obligatoire", on ajoute la validation javascript.
+
+== Modifications des champs par JavaScript avant 2020 ==
+
+'''Rubrique à mettre à jour'''
 
 Autre action Javascript : si le champ du Nom est identifique à l'identifiant, le champ est vidé par Javascript. Cela oblige le participant à vraiment entrer nom et prénom.
 
-=== Exceptions à la validation ===
+'''en 2017'''
 
-On a constaté des bugs avec les champs de type "checkbox group". Du coup, on ne rend pas la validation obligatoire pour les groupes de cases à cocher. Car mieux vaut quelques personnes qui oublient de remplir, plutôt que des participants qui n'arrivent pas à soumettre leur formulaire alors qu'il est rempli ...
-
-Idem pour les champs de type "fichier attaché" (field_type_file). On ne fait donc pas de validation, même s'ils sont marqués obligatoires.
-
-=== Code pour le groupe Kino Kabaret 2017 ===
-
-Code spécifique à ce groupe de champs:
+Code spécifique pour les réal:
 
 * Un code qui rend impossible la modification de la participation en tant que réalisateur, une fois la demande soumise par la personne.
 * Un code qui affiche les cases de choix de session, SI la personne coche le rôle réalisateur, et les masque si on décoche.
 * Un code qui rend obligatoire l'ajout du CV pour les rélisateurs.
-
-=== Actions de champ de profil effectués en PHP ===
-
-Une fonction PHP effectue des actions côté serveur quand un utilisateur édite son profil.
-
-Cela se passe dans /functions/bp-messages.php
-
-La fonction qui effectue des tests: 
-kino_edit_profile_notifications()
-
-Cette fonction est appelée dans /buddypress/members/singele/profile.php : elle est donc déclenchée quand l'utilisateur se promène dans les pages de Profil.
-
-Voici ce que fait cette fonction:
-
-* Elle gère d'une part les notifications affichées, et les emails envoyées à l'utilisateur.
-* Elle effectue également un "tri" dans les groupes-utilisateurs. 
-
-Voici les groupes utilisés:
-
-# group-real-platform-pending
-# group-real-kabaret-pending
-# group-benevoles-kabaret
-# group-cherche-logement
-# group-offre-logement
-# group-kino-pending
-# Si le profil semble complet, l'utilisateur est ajouté à group-kino-complete.
-
-On voit les groupes ici:
-https://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-group
 
 
