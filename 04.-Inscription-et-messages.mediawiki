@@ -1,6 +1,6 @@
 == Personnaliser le contenu des e-mails automatiques ==
 
-Les contenus sont modifiables via l'interface d'édition des emails.
+Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_type=bp-email l'interface d'édition des emails].
 
 '''remarque générale''': quand on utilise l'outil BuddyPress "Réinstaller les emails (supprime puis restaure les paramètres par défaut)", les contenus des e-mails sont générés sur la base des traductions fournies.
 
