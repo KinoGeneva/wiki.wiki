@@ -1,13 +1,16 @@
 = Situation en 2020 =
 
-Pour permettre un changement de thème prochain, certains éléments de personnalisations ont été déplacés dans le plugin.
+Pour permettre un changement de thème prochain, tous les éléments de personnalisation non directement liés au thème ont été déplacés dans le plugin KinoGeneva Settings.
 
-== fichiers présents dans le thème enfant de KLEO ==
+== fichiers présents dans le thème ==
 
-Il reste dans le thème seulement les modification directement liées au thème KLEO. Les copies présentent dans le thème enfant ont été reprise du thème KLEO mis à jour, en nov. 2019, puis modifiées comme suit:
+=== modifications des fichiers par défaut de KLEO ===
+Les copies présentent dans le thème enfant ont été reprise du thème KLEO mis à jour, en nov. 2019, puis modifiées comme suit:
 
-* <code>buddypress/members/register.php</code> mise en page en deux colonne pour l'ajout du formulaire de login (l'ajout étant lui-même géré par le plugin KinoGeneva Settings avec le hook <code>bp_before_register_page</code>)
+* <code>buddypress/members/register.php</code> mise en page en deux colonnes pour l'ajout du formulaire de login (l'ajout étant lui-même géré par le plugin KinoGeneva Settings avec le hook <code>bp_before_register_page</code>)
 * <code>members/single/profile/edit.php</code> Modification de l'affichage de la visibilité du champs et bouton du texte d'enregistrement
+
+=== AUTRES FICHIERS: A COMPLETER ===
 
 
 = Archives Pages Profil =
