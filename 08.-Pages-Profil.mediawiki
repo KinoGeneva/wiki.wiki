@@ -2,7 +2,7 @@
 
 Pour permettre un changement de thème prochain, certains éléments de personnalisations ont été déplacés dans le plugin.
 
-== fichiers présents dans le thème enfant de KLEO
+== fichiers présents dans le thème enfant de KLEO ==
 
 Il reste dans le thème seulement les modification directement liées au thème KLEO. Les copies présentent dans le thème enfant ont été reprise du thème KLEO mis à jour, en nov. 2019, puis modifiées comme suit:
 
