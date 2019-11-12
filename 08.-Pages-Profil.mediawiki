@@ -7,8 +7,10 @@ Pour permettre un changement de thème prochain, tous les éléments de personna
 === modifications des fichiers par défaut de KLEO ===
 Les copies présentent dans le thème enfant ont été reprise du thème KLEO mis à jour, en nov. 2019, puis modifiées comme suit:
 
+
 * <code>buddypress/members/register.php</code> mise en page en deux colonnes pour l'ajout du formulaire de login (l'ajout étant lui-même géré par le plugin KinoGeneva Settings avec le hook <code>bp_before_register_page</code>)
 * <code>members/single/profile/edit.php</code> Modification de l'affichage de la visibilité du champs et bouton du texte d'enregistrement
+* <code>functions/kleo_title.php</code> Filtre le titre KLEO pour afficher l'avatar et les boutons d'actions dans le titre du membre
 
 === AUTRES FICHIERS: A COMPLETER ===
 
