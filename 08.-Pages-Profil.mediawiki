@@ -1,4 +1,16 @@
-= Pages Profil =
+= Situation en 2020 =
+
+Pour permettre un changement de thème prochain, certains éléments de personnalisations ont été déplacés dans le plugin.
+
+== fichiers présents dans le thème enfant de KLEO
+
+Il reste dans le thème seulement les modification directement liées au thème KLEO. Les copies présentent dans le thème enfant ont été reprise du thème KLEO mis à jour, en nov. 2019, puis modifiées comme suit:
+
+* <code>buddypress/members/register.php</code> mise en page en deux colonne pour l'ajout du formulaire de login (l'ajout étant lui-même géré par le plugin KinoGeneva Settings avec le hook <code>bp_before_register_page</code>)
+* <code>members/single/profile/edit.php</code> Modification de l'affichage de la visibilité du champs et bouton du texte d'enregistrement
+
+
+= Archives Pages Profil =
 
 Les pages profil des membres sont produites par les templates suivants, situés dans buddypress/members/single/
 
