@@ -2,11 +2,14 @@ Précisions au sujet des messages email générés lors de l'inscription au site
 
 == Message d'activation ==
 
-Le message de l'email d'activation est défini dans une fonction buddypress. Le message est personnalisé dans le fichier de traduction [[https://bitbucket.org/ms-studio/kinogeneva/src/master/plugins/kinogeneva-settings/languages/buddypress-fr_FR.po|buddypress-fr_FR.po]] (dans le plugin KinoGeneva Settings).
+Le message de l'email d'activation est défini dans une fonction buddypress.
+Le message est personnalisé dans les fichiers <code>buddypress-fr_FR.po/po</code> dans le répertoire <code>wp-content/languages</code>
 
-Il est ensuite complété dans la fonction {{{kino_add_username_to_activation_email()}}}, dans [[https://bitbucket.org/ms-studio/kinogeneva/src/master/themes/kleo-child/functions/bp-messages.php|functions/bp-messages.php]]. Cette fonction ajoute le message "pour vous connecter par la suite..." avec rappel de l'identifiant.
+'''remarque''': en cas de modification des contenus des emails, il est nécessaire d'utiliser l'outil BuddyPress "Réinstaller les emails (supprime puis restaure les paramètres par défaut)". Cet outil génère les contenus des e-mails sur la base des traductions fournies.
 
 == Message de confirmation ==
+
+'''rubrique non à jour - à compléter '''
 
 Le message de confirmation est envoyé une fois que tous les champs obligatoires du profil sont remplis.
 
@@ -14,9 +17,7 @@ Le contenu du message est défini dans la fonction {{{kino_edit_profile_notifica
 
 === Définition des messages ===
 
-Le contenu des messages à fait l'objet des discussions suivantes:
-
-* https://bitbucket.org/ms-studio/kinogeneva/issues/62/
+Ils sont modifiable dans les réglages du plugin KinoGeneva Settings
 
 === Adresses de destination ===
 
@@ -24,6 +25,3 @@ Le contenu des messages à fait l'objet des discussions suivantes:
 
 **L'email de confirmation** est envoyé au demandeur, et également à l'adresse de messagerie globale (onvafairedesfilms@kinogeneva.com) définie sous [[http://kinogeneva.ch/wp-admin/options-general.php|Réglages > Général]].
 
-Pour discuter des adresses de destination, utiliser le ticket suivant: 
-
-* https://bitbucket.org/ms-studio/kinogeneva/issues/57/
