@@ -12,7 +12,7 @@ Le message est personnalisé dans les fichiers <code>buddypress-fr_FR.po/po</cod
 == Message de confirmation ==
 
 '''envoyé au demandeur et à l'adresse de messagerie globale'''
-(onvafairedesfilms@kinogeneva.com) définie sous [[http://kinogeneva.ch/wp-admin/options-general.php|Réglages > Général]].
+(onvafairedesfilms@kinogeneva.com) définie sous [https://kinogeneva.ch/wp-admin/options-general.php Réglages > Général].
 
 == Notification en haut de l'affiche du profil ===
 
