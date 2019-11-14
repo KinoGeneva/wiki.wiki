@@ -13,6 +13,7 @@ Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
 ** ajout d'une classe au div parent (pour les règles CSS)
 ** cache les deux sous-titres de niveau h4
 ** modification de la mise en page avec classes 'row' et 'col' pour placer le hook bp_before_register_page à gauche et le reste à droite
+** cache le feedback de la visibilité des champs xprofile
 
 ===Styles===
 * <code>css/01-dynamic-css-kleo.min.css</code> Minimisation des styles KLEO
