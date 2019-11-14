@@ -25,8 +25,7 @@ Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
 * <code>css/50-mediaqueries.css</code> Queries KINO/KLEO pour le formulaire de recherche avancé et les vues/édition de profil (colonnes)
 
 ===Fonctions===
-* <code>functions.php</code> Appelle les trois fichiers:
-** <code>functions/bp_profile.php</code> Insère des contenus sur les vues de profil
+* <code>functions.php</code> Appelle les fichiers:
 ** <code>functions/kleo_title.php</code> Modifie le titre de la page member pour insérer l'avatar et les boutons d'acion
 ** <code>functions/kino_css.php</code> Insère les feuilles de style complémentaires
 
