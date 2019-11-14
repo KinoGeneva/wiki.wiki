@@ -7,7 +7,7 @@ Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
 ** ajout de la classe kino-edit-profile
 ** affichage du feed-back de visibilité du champs modifié
 ** texte d'enregistrement = un bouton différent sur le dernier onglet
-* Fichiers ajoutés par des hooks:
+* Fichiers optionnels, ajoutés par le plugin KinoGeneva Settings s'ils existent
 ** <code>buddypress/members/single/profile/kabaret.php</code> et <code>buddypress/members/single/profile/personnal.php</code> Infos de profil 
 ** <code>buddypress/members/single/profile/video-comedien.php</code> Vidéo comédien
 
