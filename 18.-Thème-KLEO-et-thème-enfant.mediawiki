@@ -1,4 +1,41 @@
-=Réglages du thème Kleo=
+==Modifications apportées au thème==
+
+Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
+
+===BuddyPress===
+* <code>buddypress/members/single/profile/edit.php</code>
+** ajout de la classe kino-edit-profile
+** affichage du feed-back de visibilité du champs modifié
+** texte d'enregistrement = un bouton différent sur le dernier onglet
+* <code>buddypress/members/bps-form-legacy.php</code> Formulaire de recherche avancée des membres. Modèle du thème KLEO adapté pour le KINO
+* <code>buddypress/members/register.php</code> Modification de la mise en page uniquement. Le formulaire de login est ajouté par le plugin KinoGeneva Settings avec le hook <code>'bp_before_register_page'</code>. Le placement du hook est géré par le thème.
+** copie du fichier kleo/buddypress/members/register.php
+** ajout d'une classe au div parent (pour les règles CSS)
+** cache les deux sous-titres de niveau h4
+** modification de la mise en page avec classes 'row' et 'col' pour placer le hook bp_before_register_page à gauche et le reste à droite
+
+===Styles===
+* <code>css/01-dynamic-css-kleo.min.css</code> Minimisation des styles KLEO
+* <code>css/10-custom.css</code> Personnalisations propres au KINO et liées au thème KLEO
+* <code>css/50-mediaqueries.css</code> Queries KINO/KLEO pour le formulaire de recherche avancé et les vues/édition de profil (colonnes)
+
+===Fonctions===
+* <code>functions/kleo_title.php</code> Modifie le titre de la page member pour insérer l'avatar et les boutons d'acion
+* <code>functions/kino_css.php</code> Insère les feuilles de style complémentaires
+
+
+===Pages===
+* <code>archive-portfolio.php</code> The template for displaying Portfolio Archive - ''fichier non examiné à ce jour pour l'édition 2020''
+* <code>page-besoins.php</code> Dépend de buddypress, bp-groups. Affiche les projets (bp-groups) et leurs besoins (post). Fichier copié du template de kleo-child > buddypress > groups > groups-loop.php '''A REFAIRE''' - le thème KLEO a été mis à jour et le fichier groups-loop.php n'est plus présent dans le répertoire du thème enfant
+* <code>page-inscription-kino.php</code> Template de redirection
+** si connecté = redirige vers https://kinogeneva.ch/members/%username%/profile/edit/
+** si non-connecté = dirige vers la page https://kinogeneva.ch/inscription-membre/
+* <code>taxonomy-portfolio-category.php</code> The template for displaying Archive pages - ''fichier non examiné à ce jour pour l'édition 2020''
+
+===Autres===
+* le répertoire <code>plugins</code> a été automatiquement ajouté par le plugin '''Events Manager'''
+
+==Réglages du thème Kleo== 
 
 Au cas où le thème devait perdre ses réglages, voici les configurations effectuées dans Theme Options:
 
