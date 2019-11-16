@@ -28,7 +28,7 @@ Version de KLEO au moment de la copie des fichiers: '''Version : 4.9.9 '''
 * <code>css/01-dynamic-css-kleo.min.css</code> Minimisation des styles KLEO
 * <code>css/10-custom.css</code> Personnalisations propres au KINO et liées au thème KLEO
 * <code>css/50-mediaqueries.css</code> Queries KINO/KLEO pour le formulaire de recherche avancé et les vues/édition de profil (colonnes)
-<code>css/bp-profile.css</code> Le code CSS des templates personnalisés
+* <code>css/bp-profile.css</code> Le code CSS des templates personnalisés
 
 ===Fonctions===
 * <code>functions.php</code> Appelle les fichiers:
