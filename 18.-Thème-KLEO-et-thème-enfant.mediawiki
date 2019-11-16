@@ -2,7 +2,7 @@
 
 Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
 
-Version de KLEO au moment de la copie des fichiers: '''KLEO: Version : 4.9.9 '''
+Version de KLEO au moment de la copie des fichiers: '''Version : 4.9.9 '''
 
 ===BuddyPress===
 * <code>buddypress/members/single/profile/edit.php</code>
