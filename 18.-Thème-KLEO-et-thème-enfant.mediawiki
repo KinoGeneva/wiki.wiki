@@ -7,9 +7,11 @@ Les modifications sont gérées par le thème enfant "KinoGeneva 2020"
 ** ajout de la classe kino-edit-profile
 ** affichage du feed-back de visibilité du champs modifié
 ** texte d'enregistrement = un bouton différent sur le dernier onglet
-* Fichiers optionnels, ajoutés par le plugin KinoGeneva Settings s'ils existent
-** <code>buddypress/members/single/profile/kabaret.php</code> et <code>buddypress/members/single/profile/personnal.php</code> Infos de profil 
-** <code>buddypress/members/single/profile/video-comedien.php</code> Vidéo comédien
+* <code>buddypress/members/single/profile/profile-loop.php</code>
+** Ajout de deux fichiers d'affichage personnalisé:
+*** <code>buddypress/members/single/profile/kabaret.php</code> et <code>buddypress/members/single/profile/personnal.php</code> Infos de profil 
+*** <code>buddypress/members/single/profile/video-comedien.php</code> Vidéo comédien
+** désactive le groupe de champs "identité", remplacé par l'affichage personnalisé
 
 * <code>buddypress/members/bps-form-legacy.php</code> Formulaire de recherche avancée des membres. Modèle du thème KLEO adapté pour le KINO
 * <code>buddypress/members/register.php</code> Modification de la mise en page uniquement. Le formulaire de login est ajouté par le plugin KinoGeneva Settings avec le hook <code>'bp_before_register_page'</code>. Le placement du hook est géré par le thème.
