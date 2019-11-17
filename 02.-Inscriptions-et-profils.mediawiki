@@ -1,3 +1,56 @@
+== Synchronisation des champs entre WordPress et BuddyPress ==
+
+===Nom===
+Si sous '''Réglages > BuddyPress > Options''' la synchronisation des profils est activée, elle agit sur le nom de l'utilisateur du compte WordPress, sur les noms affichés sur le site et sur le champ primaire de BP, dans le cas où le nom complet est modifié via l'admin de WP.
+
+==== '''Synchronisation de BuddyPress à WP ====
+fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code> 
+fonction <code>xprofile_sync_wp_profile( $user_id = 0 )</code>
+
+Cherche un espace dans le contenu du champ primaire.
+* Si elle n'en trouve pas, elle définit que le champs primaire est le "prénom" du compte WP.
+* Si elle en trouve, elle définit dans l'ordre le champ "prénom" puis le champ "nom" du compte WP.
+* elle remplace également les champs du comptes WP: "non affiché" et "pseudo" par le contenu du champ primaire
+Elle est appelée après l'édition du profil.
+
+==== synchronisation de WP à BP ====
+fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code>
+fonction <code>xprofile_sync_bp_profile( &$errors, $update, &$user )</code>)
+
+Remplace le contenu du champ primaire par le "nom affiché" lorsqu'on édite le compte dans l'admin.
+
+==== affichage ====
+fichier <code>buddypress/bp-members/bp-members-functions.php</code>
+fonction <code>bp_core_get_user_displayname( $user_id_or_username )</code>
+hook <code>return apply_filters( 'bp_core_get_user_displayname', get_the_author_meta( 'display_name', $user_id ), $user_id );</code>
+La fonction d'affichage du nom de BP peut être filtrée pour modifier ce qu'elle retourne, par défaut le champs "nom affiché de WP.
+
+Ce hook pourrait être utilisé pour affiché les noms, prénoms inscrits dans les champs xprofile.
+
+'''Marche à suivre envisagée'''
+* ajouter les champs prénom et nom comme obligatoires
+* désactiver le champ primaire "prénom nom" - peut être fait facilement via <code>kinogeneva-settings/functions/buddypress/xprofile_hide.php</code>
+* désactiver la synchro de BP
+* ajouter une synchro au moment de l'édition du profil (hook <code>'xprofile_updated_profile'</code>) pour remplir les champs nom, prénom "non affiché" et "pseudo" du profil WP.
+* ajouter une synchro si le compte est modifié dans l'admin
+* via la base de données: synchroniser les infos existantes de la table des utilisateurs "wp_usermeta" vers la table des champs xprofile, "wp_bp_xprofile_data", pour remplir les nouveaux champs "prénom" et "nom" créés.
+
+'''Conséquences'''
+Le champ primaire ne sera plus saisi, et ne sera plus remplis.
+Nécessité de remplir le champ? Si oui, possible d'ajouter une synchro de plus au moment de l'édition du profil.
+
+===Email===
+Le champs email xprofile ne se synchronise pas avec l'email du compte WP.
+
+* Si l'on écrit aux membres avec MailPoet, ils reçoivent le courriel sur l'email du compte WP
+* s'ils demandent la réinitialisation du mot de passe, le message arrive également sur le mail renseigné dans WP.
+* pour modifier le mot de passe, il est obligatoire de passer par le formulaire frontend (sous profil > réglages). Le changement de mail du compte WP ne fonctionne pas via le backend (on ne reçoit jamais l'email de validation).
+* recherche de membre: la barre de recherche ne tient pas compte de l'adresse e-mail du compte wp.
+
+==== solution ====
+* Le mail pourrait cependant être synchronisé via un hook sur l'édition du profil, ce qui permettrait de maintenir à jour les e-mails des comptes WP.
+
+
 == Notions générales BuddyPress: champs et groupes de champ ==
 
 Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress. 
