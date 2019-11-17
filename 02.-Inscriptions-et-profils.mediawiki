@@ -3,7 +3,7 @@
 ===Nom===
 Si sous '''Réglages > BuddyPress > Options''' la synchronisation des profils est activée, elle agit sur le nom de l'utilisateur du compte WordPress, sur les noms affichés sur le site et sur le champ primaire de BP, dans le cas où le nom complet est modifié via l'admin de WP.
 
-==== '''Synchronisation de BuddyPress à WP ====
+====Synchronisation de BuddyPress à WP ====
 fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code> 
 fonction <code>xprofile_sync_wp_profile( $user_id = 0 )</code>
 
