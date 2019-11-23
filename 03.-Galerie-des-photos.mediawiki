@@ -16,5 +16,5 @@ Manières possibles d'implémenter cela:
 
 === Issues ===
 
-* [https://bitbucket.org/ms-studio/kinogeneva/issues/152/fiches-projet-upload-de-photos|#152: Fiches projet : Upload de photos]
-* [https://bitbucket.org/ms-studio/kinogeneva/issues/202/cr-er-une-page-photos-avec-filtres|#202: créer une page photos avec filtres]
+* [https://bitbucket.org/ms-studio/kinogeneva/issues/152/fiches-projet-upload-de-photos #152: Fiches projet : Upload de photos]
+* [https://bitbucket.org/ms-studio/kinogeneva/issues/202/cr-er-une-page-photos-avec-filtres #202: créer une page photos avec filtres]
