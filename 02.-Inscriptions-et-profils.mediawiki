@@ -99,10 +99,17 @@ Le plugin "Conditional Profile Fields for BuddyPress" est installé pour affiche
 
 === Valider / désactiver des champs ===
 
+Par défaut, BuddyPress ne retourne pas d'erreur de validation à l'édition du profil.
+
+==== librairie ====
 Pour assurer la validation des champs remplis côté navigateur, on utilise une librairie jQuery: jQuery Form Validator, par Victor Jonsson ([http://formvalidator.net documentation]).
 La librairie est chargée (si édition de profil) depuis le CDN de la librairie par le fichier <code>functions/buddypress/bp-profile.php</code> du plugin KinoGeneva Settings.
 
+==== code perso ====
+
 Les validations actives sur le site KinoGeneva sont dans le fichier <code>/js/edit-profile.js</code>
+Le fichier contient des valeurs chargées en même temps que le script, dans <code>functions/buddypress/bp-profile.php</code>. Cela comprend notamment les ids des champs BP.
+'''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés''' - il s'agit alors de mettre à jour le fichier contenant les ids des champs: <code>functions/buddypress/bp-fields.php</code>.
 
 * on empêche la navigation dans les onglets
 
