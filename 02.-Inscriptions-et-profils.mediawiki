@@ -97,6 +97,8 @@ Le plugin "Conditional Profile Fields for BuddyPress" est installé pour affiche
 ** Note: Quand on édite un profil contenant des champs cachés par le plugin, les valeurs précédemment saisies sont effacés de la base de données
 * on utiliser jquery pour agir sur les autres
 
+'''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés'''. Si des affichages conditionnel sont réglés sur une des checkbox, il s'agit de ré-éditer l'affichage conditionnel pour cocher la bonne valeur parmi les options.
+
 === Valider / désactiver des champs ===
 
 Par défaut, BuddyPress ne retourne pas d'erreur de validation à l'édition du profil.
@@ -108,7 +110,10 @@ La librairie est chargée (si édition de profil) depuis le CDN de la librairie 
 ==== code perso ====
 
 Les validations actives sur le site KinoGeneva sont dans le fichier <code>/js/edit-profile.js</code>
-Le fichier contient des valeurs chargées en même temps que le script, dans <code>functions/buddypress/bp-profile.php</code>. Cela comprend notamment les ids des champs BP.
+Le fichier contient des valeurs chargées en même temps que le script, dans <code>functions/buddypress/bp-profile.php</code>.
+
+Les valeurs chargées sont p.ex les ids des champs BP.
+
 '''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés''' - il s'agit alors de mettre à jour le fichier contenant les ids des champs: <code>functions/buddypress/bp-fields.php</code>.
 
 * on empêche la navigation dans les onglets
