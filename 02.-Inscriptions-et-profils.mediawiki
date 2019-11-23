@@ -1,4 +1,4 @@
-= Synchronisation des champs entre WordPress et BuddyPress ===
+= Synchronisation des champs entre WordPress et BuddyPress =
 
 ==Nom==
 Si sous '''Réglages > BuddyPress > Options''' la synchronisation des profils est activée, elle agit sur le nom de l'utilisateur du compte WordPress, sur les noms affichés sur le site et sur le champ primaire de BP, dans le cas où le nom complet est modifié via l'admin de WP.
