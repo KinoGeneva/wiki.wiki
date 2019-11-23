@@ -3,7 +3,7 @@
 ==Nom==
 Si sous '''Réglages > BuddyPress > Options''' la synchronisation des profils est activée, elle agit sur le nom de l'utilisateur du compte WordPress, sur les noms affichés sur le site et sur le champ primaire de BP, dans le cas où le nom complet est modifié via l'admin de WP.
 
-====Synchronisation de BuddyPress à WP ====
+===Synchronisation de BuddyPress à WP ===
 fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code> 
 fonction <code>xprofile_sync_wp_profile( $user_id = 0 )</code>
 
@@ -13,20 +13,20 @@ Cherche un espace dans le contenu du champ primaire.
 * elle remplace également les champs du comptes WP: "non affiché" et "pseudo" par le contenu du champ primaire
 Elle est appelée après l'édition du profil.
 
-==== synchronisation de WP à BP ====
+=== synchronisation de WP à BP ===
 fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code>
 fonction <code>xprofile_sync_bp_profile( &$errors, $update, &$user )</code>)
 
 Remplace le contenu du champ primaire par le "nom affiché" lorsqu'on édite le compte dans l'admin.
 
-==== affichage ====
+=== affichage ===
 * fichier <code>buddypress/bp-members/bp-members-functions.php</code>
 * fonction <code>bp_core_get_user_displayname( $user_id_or_username )</code>
 * hook <code>return apply_filters( 'bp_core_get_user_displayname', get_the_author_meta( 'display_name', $user_id ), $user_id );</code>
 
 La fonction d'affichage du nom de BP peut être filtrée pour modifier ce qu'elle retourne, par défaut le champs "nom affiché de WP.
 
-===Mis en place===
+=== Mise en place ===
 * ajout des champs prénom et nom comme obligatoires
 * synchro de BP désactivée
 * champ primaire "prénom nom" (pseudo par défaut) désactivé via <code>kinogeneva-settings/functions/buddypress/xprofile_hide.php</code>
@@ -43,7 +43,7 @@ Le champs email xprofile ne se synchronise pas avec l'email du compte WP.
 * pour modifier le mot de passe, il est obligatoire de passer par le formulaire frontend (sous profil > réglages). Le changement de mail du compte WP ne fonctionne pas via le backend (on ne reçoit jamais l'email de validation).
 * recherche de membre: la barre de recherche ne tient pas compte de l'adresse e-mail du compte wp.
 
-==== Mise en place ====
+=== Mise en place ===
 * Le mail pourrait cependant être synchronisé via un hook sur l'édition du profil, ce qui permettrait de maintenir à jour les e-mails des comptes WP.
 * La prod ne désire pas une telle synchronisation pour le moment (19.11.2019)
 
