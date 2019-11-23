@@ -76,7 +76,9 @@ Les groupes de champs suivants ne peuvent être remplis qu'après validation de 
 * Kino Kabaret
 * Fin: utiliser pour enregistrer les données du dernier onglet affiché avant une redirection
 
-== Exclusion conditionnelle de champs et groupes de champs ==
+== Exclusion et affichage conditionnel ==
+
+=== Exclusion conditionnelle ===
 
 L'exclusion d'un champ ou groupe de champ permet de le désactiver complètement. Les données précédemment saisies ne sont pas altérées.
 
