@@ -54,7 +54,7 @@ Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress.
 
 == Agir sur les champs ==
 * Récupérer le contenu d'un champ xprofile
-** <code>bp_get_profile_field_data( $field_id, $user_id )</code>
+** <code>bp_get_profile_field_data( array( 'field_id' => $field_id, 'user_id' => $user_id ) )</code>
 ** <code>xprofile_get_field_data( $field_id,  $user_id )</code>
 ** <code>xprofile_get_field_data( $field_id, $user_id, $multi_format = 'comma')</code> Retourne les valeurs multiples séparées par des virgules, plutôt qu'un tableau
 ** <code>BP_XProfile_ProfileData::get_value_byid( $field_id, $user_id )</code>
