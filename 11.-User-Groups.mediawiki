@@ -1,7 +1,7 @@
 On utilise un plugin pour gérer les groupes de membres: [https://github.com/stuttter/wp-user-groups WP User Groups], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
 
 = édition 2020 =
-
+== taxonomies utilisateurs et termes associés ==
 Plusieurs taxonomies d'utilisateurs ont été créées:
 * Plateforme (user-plateforme)
 * Kabaret (user-kabaret)
@@ -14,6 +14,14 @@ Les slugs des termes ont été pensés pour être utilisés de manière transver
 * '''arti''' pour artisan·ne / technicien·ne
 * '''real''' pour réalisateur·trice
 * '''bene''' pour bénévole
+
+
+== fonctions utiles ==
+Localisées dans le fichier <code>functions/user-group.php</code>
+
+* récupération de tous les utilisateurs d'un groupes par son ''slug'' <code>kino_get_users_ids_by_groups( array( $taxonomy, $term_slug ) )</code>
+* supprimer les utilisateurs du user-group "compte-test" <code>kino_remove_test_users( $user_ids )</code>
+* retourne les termes d'une taxonomie utilisateur sous forme de array slug => name <code>kino_get_user_terms( $user_id, $taxonomy )</code>
 
 = ancien fonctionnement =
 NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
