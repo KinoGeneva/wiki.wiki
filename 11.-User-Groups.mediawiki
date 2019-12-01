@@ -8,6 +8,11 @@ Plusieurs taxonomies d'utilisateurs ont été créées:
 * Onglets complets (user-complet)
 
 Certains termes de la taxonomie principale "Groupes" (user-group) ont été déplacés dans ces nouvelles catégories.
+Dans le groupe par défaut, il reste des groupes utiles en-dehors des rôles des utilisateurs:
+* Cherche logement (cherche-logement)
+* Comptes de tests (compte-test)
+* Offre logement (offre-logement)
+* Participant·es au Kino Kabaret (kabaret)
 
 Les slugs des termes ont été pensés pour être utilisés de manière transversale entre les différentes taxonomies et sont basés sur les 4 premières lettres sans accents des rôles de la plateforme et du Kabaret:
 * '''come''' pour comédien·ne
