@@ -1,5 +1,6 @@
-= Plugin: PaidMembershipsPro=
 Plugin non utilisé depuis plusieurs édition (oct. 2019)
+
+= Plugin: PaidMembershipsPro=
 
 Fonctionnement du plugin Paid Memberships Pro pour l'édition 2015
 
