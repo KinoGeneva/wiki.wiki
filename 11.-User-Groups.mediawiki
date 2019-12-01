@@ -1,5 +1,21 @@
 On utilise un plugin pour gérer les groupes de membres: [https://github.com/stuttter/wp-user-groups WP User Groups], un plugin créé par John James Jacoby (project lead for BuddyPress & bbPress).
 
+= édition 2020 =
+
+Plusieurs taxonomies d'utilisateurs ont été créées:
+* Plateforme (user-plateforme)
+* Kabaret (user-kabaret)
+* Onglets complets (user-complet)
+
+Certains termes de la taxonomie principale "Groupes" (user-group) ont été déplacés dans ces nouvelles catégories.
+
+Les slugs des termes ont été pensés pour être utilisés de manière transversale entre les différentes taxonomies et sont basés sur les 4 premières lettres sans accents des rôles de la plateforme et du Kabaret:
+* '''come''' pour comédien·ne
+* '''arti''' pour artisan·ne / technicien·ne
+* '''real''' pour réalisateur·trice
+* '''bene''' pour bénévole
+
+= ancien fonctionnement =
 NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
 
 La page admin pour gérer les groupes: http://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-group
