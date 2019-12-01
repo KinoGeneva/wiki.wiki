@@ -1,3 +1,5 @@
+voir https://github.com/KinoGeneva/wiki/wiki/02.-Inscriptions-et-profils
+
 = Noms d'utilisateur et Profile Syncing=
 
 === Champs du profil WordPress===
