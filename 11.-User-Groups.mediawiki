@@ -20,6 +20,17 @@ Les slugs des termes ont été pensés pour être utilisés de manière transver
 * '''real''' pour réalisateur·trice
 * '''bene''' pour bénévole
 
+Le terme du rôle réalisateur·trice comprend des sous-termes. Les réals tous statuts confondus se retrouvent dans le groupe parent '''real''' et dans un sous-terme:
+* real-accepted
+* real-canceled
+* real-pending
+* real-rejected
+
+== ajout dans les groupes ==
+
+Cela se fait durant deux moments principaux:
+# au moment où l'utilisateur·trice enregistre son profil, avec le hook <code>xprofile_updated_profile</code>, cf. <code>functions/buddypress/xprofile_actions.php</code>
+# via la page admin de validation des réals, cf. <code>functions/kino-admin.php</code>
 
 == fonctions utiles ==
 Localisées dans le fichier <code>functions/user-group.php</code>
