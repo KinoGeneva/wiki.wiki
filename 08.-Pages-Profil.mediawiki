@@ -4,7 +4,9 @@ Les éléments de personnalisation de KinoGeneva sont scindés en deux catégori
 
 Pour permettre un changement de thème prochain, tous les éléments de personnalisation de la seconde catégorie ont été déplacés dans le plugin KinoGeneva Settings.
 
-== fichiers du plugin
+== fichiers du plugin ==
+
+
 
 == fichiers du thème ==
 
