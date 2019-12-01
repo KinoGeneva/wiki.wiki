@@ -1,3 +1,5 @@
+Passage à MailPoet 3 pour l'édition 2020. Documentation à faire
+
 == Gestion de MailChimp==
 
 Groupes d'adresses utilisées dans MailChimp:
