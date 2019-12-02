@@ -64,16 +64,17 @@ Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress.
 == Organisation des champs ==
 Il est possible de grouper les champs par Groupes de champs. C'est ce que nous faisons pour le Kino, voici les groupes de champs utilisés (sous Utilisateurs > Champs de profil):
 
-* Profil Kinoïte: ce premier groupe de champs ("primaire") est celui que l'on remplit lors de l'inscription initiale sur le site.
+* Groupe "primaire": ce premier groupe de champs est celui que l'on remplit lors de l'inscription initiale sur le site. Il ne comprend que l'acceptation des conditions d'utilisation et ne sera plus affiché par la suite (cf. plus bas)
 
-Les groupes de champs suivants ne peuvent être remplis qu'après validation de l'adresse email... donc on envoie des notifications pour pousser les participants à remplir ces champs
-
+Les groupes de champs suivants ne peuvent être remplis qu'après validation de l'adresse email.
+* Profil Kinoïte
 * Identité
 * Compétence Comédien
 * Compétence Technicien
 * Compétence Réalisateur
 * Aide Bénévole
 * Kino Kabaret
+
 * Fin: utiliser pour enregistrer les données du dernier onglet affiché avant une redirection
 
 == Exclusion et affichage conditionnel ==
@@ -91,10 +92,11 @@ Il utilise deux hooks:
 Le premier permet de définir les champs et les groupes de champs interdits à l'aide des arguments <code>exclude_fields</code> et <code>exclude_groups</code>. Cependant il semble qu'il ne soit pas possible de cacher un groupe de champs de cette façon sur l'édition du profil s'il contient des champs obligatoires. C'est pourquoi on utilise le second hook en complément.
 
 === Remarque sur visibilité des champs et des onglets sur la vue d'un profil ===
-BuddyPres gère la visibilité des champs et groupes de champs lorsqu'on visite un profil et autorise 3 niveaux:
-* seulement moi
-* seulement les membres connecté·es
-* tout le monde
+# BuddyPres gère la visibilité des champs et groupes de champs lorsqu'on visite un profil et autorise 3 niveaux:
+** seulement moi
+** seulement les membres connecté·es
+** tout le monde
+# l'outil de recherche avancée n'est pas altéré par ces réglages - il s'agit donc de vérifier que dans l'outil de recherche avancée, l'on ne met pas à disposition des champs de recherche que l'on souhaite réserver aux admins.
 
 Le plugin KinoGeneva Settings agit sur ces niveaux de visibilité pour p.ex cacher certains champs "vue admin" au membre lui-même. C'est le cas notamment de l'onglet bénévole qui inclut plusieurs champs qui servent pour définir des options qui seront ensuite utilisées dans les formulaires de recherche.
 
