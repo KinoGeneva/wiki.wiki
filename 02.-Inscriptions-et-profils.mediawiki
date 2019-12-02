@@ -90,6 +90,17 @@ Il utilise deux hooks:
 
 Le premier permet de définir les champs et les groupes de champs interdits à l'aide des arguments <code>exclude_fields</code> et <code>exclude_groups</code>. Cependant il semble qu'il ne soit pas possible de cacher un groupe de champs de cette façon sur l'édition du profil s'il contient des champs obligatoires. C'est pourquoi on utilise le second hook en complément.
 
+=== Remarque sur visibilité des champs et des onglets sur la vue d'un profil ===
+BuddyPres gère la visibilité des champs et groupes de champs lorsqu'on visite un profil et autorise 3 niveaux:
+* seulement moi
+* seulement les membres connecté·es
+* tout le monde
+
+Le plugin KinoGeneva Settings agit sur ces niveaux de visibilité pour p.ex cacher certains champs "vue admin" au membre lui-même. C'est le cas notamment de l'onglet bénévole qui inclut plusieurs champs qui servent pour définir des options qui seront ensuite utilisées dans les formulaires de recherche.
+
+Si aucun champ de l'onglet n'est visible publiquement, alors l'onglet ne s'affiche pas quand on regarde le profil en tant que membre.
+
+
 === Affichage conditionnel ===
 
 Le plugin "Conditional Profile Fields for BuddyPress" est installé pour afficher / masquer certains champs de manière conditionnelle. Il ne fonctionne que sur les champs '''non obligatoires'''.
