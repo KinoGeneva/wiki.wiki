@@ -93,9 +93,9 @@ Le premier permet de définir les champs et les groupes de champs interdits à l
 
 === Remarque sur visibilité des champs et des onglets sur la vue d'un profil ===
 # BuddyPres gère la visibilité des champs et groupes de champs lorsqu'on visite un profil et autorise 3 niveaux:
-** seulement moi
-** seulement les membres connecté·es
-** tout le monde
+#* seulement moi
+#* seulement les membres connecté·es
+#* tout le monde
 # l'outil de recherche avancée n'est pas altéré par ces réglages - il s'agit donc de vérifier que dans l'outil de recherche avancée, l'on ne met pas à disposition des champs de recherche que l'on souhaite réserver aux admins.
 
 Le plugin KinoGeneva Settings agit sur ces niveaux de visibilité pour p.ex cacher certains champs "vue admin" au membre lui-même. C'est le cas notamment de l'onglet bénévole qui inclut plusieurs champs qui servent pour définir des options qui seront ensuite utilisées dans les formulaires de recherche.
