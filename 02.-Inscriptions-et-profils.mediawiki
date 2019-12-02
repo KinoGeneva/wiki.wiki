@@ -98,7 +98,8 @@ Le premier permet de définir les champs et les groupes de champs interdits à l
 #* tout le monde
 # Le plugin KinoGeneva Settings agit sur ces niveaux de visibilité pour p.ex cacher certains champs "vue admin" au membre lui-même. C'est le cas notamment de l'onglet bénévole qui inclut plusieurs champs qui servent pour définir des options qui seront ensuite utilisées dans les formulaires de recherche.
 # l'outil de recherche avancée n'est altéré par aucun de ces réglages (BuddyPress ou KinoGeneva settings) - il s'agit donc de vérifier que dans l'outil de recherche avancée, l'on ne met pas à disposition des champs de recherche que l'on souhaite réserver aux admins.
-# Si aucun champ de l'onglet n'est visible publiquement, alors l'onglet ne s'affiche pas quand on regarde le profil en tant que membre. La visibilité des champs dépend des réglages tels que décrit ci-dessus: réglages BuddyPress et code KinoGeneva Settings. C'est le cas notamment de l'onglet bénévoles.
+# Si aucun champ de l'onglet n'est visible publiquement, alors l'onglet ne s'affiche pas quand on regarde le profil en tant que membre. La visibilité des champs dépend des réglages tels que décrit ci-dessus: réglages BuddyPress et code KinoGeneva Settings. C'est le cas notamment de l'onglet bénévoles, lorsqu'on visite en tant que non admin le profil d'un autre membre.
+# un 4ème niveau de filtres est appliqué par le thème. Comme des fichiers d'affichage personnaisés sont définis, on cache les groupes de champs dont les infos sont redondantes (sauf pour les admins).
 
 
 === Affichage conditionnel ===
