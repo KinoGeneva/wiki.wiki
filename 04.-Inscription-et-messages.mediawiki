@@ -1,4 +1,4 @@
-== Personnaliser le contenu des e-mails automatiques ==
+== Personnaliser les e-mails automatiques ==
 
 Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_type=bp-email l'interface d'édition des emails].
 
@@ -6,7 +6,7 @@ Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_
 
 Les traductions personnalisées peuvent être placées dans <code>wp-content/languages/buddypress-fr_FR.po</code> concernant. 
 
-== Ajouter des e-mails automatiques == 
+=== Ajout d'e-mails automatiques ===
 Le site utilise le nouveau système de messages introduit avec BuddyPress 2.5 (mars 2016). 
 
 La documentation officielle:
