@@ -28,23 +28,8 @@ Des e-mails automatiques aux réalisateurs plateforme ont été mis en place:
 '''envoyé au demandeur et à l'adresse de messagerie globale'''
 définie sous [https://kinogeneva.ch/wp-admin/options-general.php Réglages > Général] (onvafairedesfilms@kinogeneva.com) 
 
-== contenu du message de confirmation (après validation) ==
-
- Votre inscription au Kino Kabaret est bien prise en compte.
-
- Le paiement des frais de participation s’effectue en liquide et sur place, au lieu central.
- 
- Pour toutes les informations pratiques et le programme du Kino Kabaret, voir: https://kinogeneva.ch/informations- pratiques/
-
- Pour toute question relative à votre inscription, n’hésitez pas à contacter Alex à l’adresse onvafairedesfilms@kinogeneva.ch
-
 == Notification en haut de l'affiche du profil ==
 
 Le texte affiché est modifiable dans les réglages du plugin KinoGeneva Setting.
 
 Il est affiché avec le hook <code>bp_before_profile_content</code>, placé dans le fichier <code>kinogeneva-settings/buddypress/bp-messages.php</code>.
-
-
-== email BuddyPress ==
-
-
