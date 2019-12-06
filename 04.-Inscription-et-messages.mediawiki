@@ -21,12 +21,11 @@ Des e-mails automatiques aux réalisateurs plateforme ont été mis en place:
 * [https://codex.buddypress.org/emails/custom-emails/ Custom Emails]
 * [https://codex.buddypress.org/emails/email-tokens/ Email Tokens]
 
-== Destinataires ==
+=== Destinataires ===
 
-'''envoyé au demandeur uniquement''': message d'activation du compte
+* Les e-mails automatiques de BuddyPress sont envoyés à l'adresse e-mail du compte WordPress du membre (et pas à son adresse de profil).
 
-'''envoyé au demandeur et à l'adresse de messagerie globale'''
-définie sous [https://kinogeneva.ch/wp-admin/options-general.php Réglages > Général] (onvafairedesfilms@kinogeneva.com) 
+* un e-mail est envoyé à la personne gérant les bénévoles dès inscription d'un bénévole Kabaret, cela se fait via le fichier <code>functions/buddypress/xprofile_actions.php</code> du plugin KinoGeneva Settings.
 
 == Notification en haut de l'affiche du profil ==
 
