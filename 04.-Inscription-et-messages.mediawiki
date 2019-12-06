@@ -17,7 +17,7 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 
 * un e-mail est envoyé à la personne gérant les bénévoles dès inscription d'un bénévole Kabaret, cela se fait via le fichier <code>functions/buddypress/xprofile_actions.php</code> du plugin KinoGeneva Settings.
 
-* des emails sont envoyés aux membres ayant un profil incomplet
+* des emails sont '''prévus''' aux membres ayant un profil incomplet
 *# Ont coché "OUI" pour le Kabaret, profil "vide" à part premier onglet
 *# Ont coché "OUI" pour le Kabaret, seulement certaines infos manquantes
 *# Anciens membres: n'ont rien coché pour le Kabaret, ont un profil
