@@ -10,10 +10,12 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 
 === Ajout d'e-mails automatiques ===
 
-* Des e-mails automatiques aux réalisateurs plateforme ont été mis en place via le système de BuddyPress - ils sont envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil).
+* via le système de BuddyPress: des e-mails automatiques aux réalisateurs plateforme ont été mis en place  - ils sont envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil).
 ** réals en attente de validation
 ** réals validé·es
 ** réals non validé·es
+
+* via le système de BuddyPress: 4 e-mails sont ajoutés par le plugin <code> plug-in Group Email Subscription</code> lors de son installation. Attention leur contenu par défaut est en anglais.
 
 * un e-mail est envoyé à la personne gérant les bénévoles dès inscription d'un bénévole Kabaret, cela se fait via le fichier <code>functions/buddypress/xprofile_actions.php</code> du plugin KinoGeneva Settings.
 
@@ -28,6 +30,10 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 * [https://codex.buddypress.org/emails/ Emails]
 * [https://codex.buddypress.org/emails/custom-emails/ Custom Emails]
 * [https://codex.buddypress.org/emails/email-tokens/ Email Tokens]
+
+== Design des e-mails ==
+
+L'affichage de tous les e-mails envoyés par le site est géré par le plugin <code>WP Better Emails</code>. Ils ont ainsi une apparence uniforme. Le template peut être modifié dans les [https://kinogeneva.ch/wp-admin/options-general.php?page=wpbe_options réglages du plugin].
 
 == Notification en haut de l'affiche du profil ==
 
