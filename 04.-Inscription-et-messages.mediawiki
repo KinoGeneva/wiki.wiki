@@ -6,7 +6,7 @@ Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_
 
 '''remarque générale''': quand on utilise l'outil BuddyPress "Réinstaller les emails", les contenus des e-mails sont générés sur la base des traductions fournies.
 
-Les traductions personnalisées peuvent être placées dans <code>wp-content/languages/buddypress-fr_FR.po</code> concernant. 
+Les traductions personnalisées peuvent être placées dans <code>wp-content/languages/</code>.
 
 === Ajout d'e-mails automatiques ===
 
