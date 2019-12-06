@@ -6,6 +6,20 @@ Les contenus sont modifiables via [https://kinogeneva.ch/wp-admin/edit.php?post_
 
 Les traductions personnalisées peuvent être placées dans <code>wp-content/languages/buddypress-fr_FR.po</code> concernant. 
 
+== Ajouter des e-mails automatiques == 
+Le site utilise le nouveau système de messages introduit avec BuddyPress 2.5 (mars 2016). 
+
+La documentation officielle:
+
+* [https://codex.buddypress.org/emails/ Emails]
+* [https://codex.buddypress.org/emails/custom-emails/ Custom Emails]
+* [https://codex.buddypress.org/emails/email-tokens/ Email Tokens]
+
+Des e-mails automatiques aux réalisateurs plateforme ont été mis en place:
+* réals en attente de validation
+* réals validé·es
+* réals non validé·es
+
 == Destinataires ==
 
 '''envoyé au demandeur uniquement''': message d'activation du compte
@@ -32,10 +46,4 @@ Il est affiché avec le hook <code>bp_before_profile_content</code>, placé dans
 
 == email BuddyPress ==
 
-Le site utilise le nouveau système de messages introduit avec BuddyPress 2.5 (mars 2016). 
 
-La documentation officielle:
-
-* [https://codex.buddypress.org/emails/ Emails]
-* [https://codex.buddypress.org/emails/custom-emails/ Custom Emails]
-* [https://codex.buddypress.org/emails/email-tokens/ Email Tokens]
