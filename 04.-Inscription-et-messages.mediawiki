@@ -10,8 +10,7 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 
 === Ajout d'e-mails automatiques ===
 
-* Des e-mails automatiques aux réalisateurs plateforme ont été mis en place via le système de BuddyPress - 
-ils sont envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil).
+* Des e-mails automatiques aux réalisateurs plateforme ont été mis en place via le système de BuddyPress - ils sont envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil).
 ** réals en attente de validation
 ** réals validé·es
 ** réals non validé·es
