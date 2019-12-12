@@ -35,6 +35,7 @@
 * Polylang
 * Simple History
 * WP Better Emails
+* Easy WP SMTP
 * WP Comment Humility
 * WP User Groups = pour classification des inscrits!
 * WPBakery Visual Composer = page builder, utilisé sur bcp de pages
