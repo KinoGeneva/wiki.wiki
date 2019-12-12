@@ -1,3 +1,7 @@
+== Envoi de mails du site ==
+
+Le plugin Easy WP SMTP est installé afin d'envoyer les messages avec le serveur d'envoi SMTP d'infomaniak et l'adresse e-mail onvafairedesfilms@kinogeneva.ch.
+
 == Personnaliser les e-mails automatiques ==
 
 Le site utilise le nouveau système de messages introduit avec BuddyPress 2.5 (mars 2016). 
