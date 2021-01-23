@@ -124,8 +124,8 @@ Le plugin "Conditional Profile Fields for BuddyPress" est installé pour affiche
 
 ==== Modification temporaire du core de BuddyPress ====
 
-Par défaut, BuddyPress retourne une erreur de validation à l'édition du profil si le champ est obligatoire '''après l'enregistrement''' (après que le formulaire soit envoy).
-Cependant, l'erreur n'est pas affichée sur le site car les boutons d'enregistrement d'un onglet, qui normalement ré-affiche le même onglet, sont redéfinis pour amener le membre à l'onglet suivant. 
+Par défaut, BuddyPress retourne une erreur de validation à l'édition du profil si le champ est obligatoire '''après l'enregistrement''' (après que le formulaire soit envoyé).
+Cependant, l'erreur n'est pas affichée sur le site car les boutons d'enregistrement d'un onglet, qui normalement ré-affiche le même onglet, sont redéfinis pour amener le membre à l'onglet suivant. Voir <code>kinogeneva-settings/inc/buddypress/bp-redirections.php</code> fonction <code>kino_get_the_profile_group_edit_form_action</code>.
 
 En cas d'erreur de validation, le contenu de l'onglet '''n'est par défaut pas enregistré''' mais le membre '''n'en est pas informé'''.
 
