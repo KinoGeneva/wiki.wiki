@@ -14,14 +14,22 @@ Les traductions personnalisées peuvent être placées dans <code>wp-content/lan
 
 === Ajout d'e-mails automatiques ===
 
-* via le système de BuddyPress: des e-mails automatiques aux réalisateurs plateforme ont été mis en place  - ils sont envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil).
-** réals en attente de validation
-** réals validé·es
-** réals non validé·es
+'''Notes:'''
 
-* via le système de BuddyPress: 4 e-mails sont ajoutés par le plugin <code> plug-in Group Email Subscription</code> lors de son installation. Attention leur contenu par défaut est en anglais.
+1. des groupes de membres sont créés <code>kinogeneva-settings/inc/user-group/user-group_register.php</code> en tant que taxonomies d'utilisateurs. L'assignation de certains termes à un membre génère des e-mail, voir <code>kinogeneva-settings/inc/user-group/user-group_actions.php</code> fonction <code>kino_send_email_by_role</code>
 
-* un e-mail est envoyé à la personne gérant les bénévoles dès inscription d'un bénévole Kabaret, cela se fait via le fichier <code>functions/buddypress/xprofile_actions.php</code> du plugin KinoGeneva Settings.
+2. des e-mails automatiques ont été mis en place via le système d'email automatiques de BuddyPress. Le code pour ré-utilisation (ré-installation sur un autre site p.ex) est stocké dans le fichier <code>kinogeneva-settings/kgs_install.php</code> mais '''doit impérativement être revu avant utilisation''': le code fait référence à des identifiants renseignés en dur. Le code de création des emails ne doit être exécuter qu'une fois.
+
+* email au membre lors de l'assignation à un groupe réal (<code>user-plateforme</code> ou <code>user-kabaret</code>)
+** envoyés à l'adresse e-mail du '''compte WordPress''' du membre (et pas à son adresse de profil)
+** pour les assignations suivantes:
+*** réals en attente de validation
+*** réals validé·es
+*** réals non validé·es
+
+* un e-mail est envoyé à la personne gérant les bénévoles dès inscription d'un bénévole Kabaret (assignation au groupe). L'email à qui envoyer le mail peut être modifié dans les réglages du plugin.
+
+* 4 e-mails sont ajoutés par le plugin <code> plug-in Group Email Subscription</code> lors de son installation. Attention leur contenu par défaut est en anglais.
 
 * des emails sont '''prévus''' aux membres ayant un profil incomplet
 *# Ont coché "OUI" pour le Kabaret, profil "vide" à part premier onglet
@@ -43,4 +51,4 @@ L'affichage de tous les e-mails envoyés par le site est géré par le plugin <c
 
 Le texte affiché est modifiable dans les réglages du plugin KinoGeneva Setting.
 
-Il est affiché avec le hook <code>bp_before_profile_content</code>, placé dans le fichier <code>kinogeneva-settings/buddypress/bp-messages.php</code>.
+Il est affiché avec le hook <code>bp_before_profile_content</code>, placé dans le fichier <code>kinogeneva-settings/inc/buddypress/bp-messages.php</code>.
