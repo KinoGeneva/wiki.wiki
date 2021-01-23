@@ -20,26 +20,36 @@ Ainsi les projets de l'édition précédente peuvent facilement être publiés d
 
 3. Voir fichier <code>kinogeneva-settings/inc/buddypress/bp-projets.php</code>
 
-* <code>kgs_projet_search</code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
-* <code></code>: 
+* <code>kgs_projet_search</code>: ajoute la recherche avancée dans la vue des projets
+* <code>filter_bp_has_groups</code>: étend la recherche de projets aux données meta du projet
+* <code>kgs_groups_get_group</code> et <code>kgs_groups_get_groups</code>: récupère les données ACF du portfolio lié au projet et les inscrits dans l'objet $group
+* <code>get_projet_acf_data</code>: utilise la fonction ACF pour récupérer les données d'un post et restructure les données pour récupérer uniquement les infos qui nous intéressent y compris les sous-champs
+* <code>get_projet_post_id</code>: récupère la donnée : id du groupe et id de l'article associé
+* <code>filter_bp_get_group_avatar</code>: remplace l'avatar du projet par celui du premier réal renseigné dans la fiche projet ou par le réal, fiche projet avant 2020 (un seul réal)
+* <code>kino_projet_title</code>: remplace le titre du projet par le titre de travail de la fiche projet et ajoute le nom du/des réals au titre dans le répertoire des projets
+* <code>kino_projet_synopsis</code>:  remplace la description du projet par le synopsis de la fiche projet
+* <code>kgs_display_projets_besoins</code>: ajoute la liste des besoins sur les projets dans le répertoire des projets
+* <code>kgs_projet_real</code>: l'id de l'utilisateur alimente le champs ACF réal si ce dernier est vide
+* <code>kgs_projet_titre</code>: le champs titre du projet alimente le champs ACF titre de travail si ce dernier est vide
+* <code>kgs_projet_synopsis</code>: le champs description du projet alimente le champs ACF synopsis si ce dernier est vide
+* <code>kgs_get_lieux</code>: menu déroulant des lieux de tournages alimente le champ ACF
+* <code>kgs_real_create_project</code>: permet aux contributeurs (roles WP) de créer des groupes
+* <code>acf_save_post_projet</code>: 
+** mises à jour du portfolio avec les informations ACF du projet 
+** inscription des données ACF dans les meta du groupe
+** mise à jour des membres du groupe et de leurs rôles
+* <code>tsm_do_acf_form_head</code>: ajoute au header tous les scripts de ACF permettant d'enregistrer les données sur l'écran des fiches projets
+* <code>remove_group_admin_tab</code>: modification du sous-menu gestion du projet
+* <code>remove_projet_tabs</code>: modification du menu du projet
+* <code>add_group_tab</code>: ajout d'un item "fiche-projet" au menu du projet
+** <code>fiche_projet_screen</code>: fonction appelée lors du clic sur le menu
+** <code>fiche_projet_form</code>: template du formulaire à afficher
+* <code>kino_set_new_group_status</code>: Les nouveaux projets sont réglés par défaut sur 'private'
+* <code>kino_new_group_javascript</code>: masque le statut public à la création d'un groupe
+* <code>kgs_bp_add_profile_navigation</code>: navigation dans les projets
+** <code>kgs_bp_next_projet</code>
+** <code>kgs_bp_prev_projet</code> 
+* <code>projets_kino_style</code>: Enregistre et charge un fichier CSS spécifique aux projets.
 
 
 == Anciennes informations ==
