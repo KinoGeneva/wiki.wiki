@@ -1,9 +1,16 @@
+'''Important, à faire: Modifier la gestion des champs obligatoires.'''
+Voir rubrique Validation / désactivation des champs
+
 = Synchronisation des champs entre WordPress et BuddyPress =
 
-==Nom==
+==Nom du membre==
 Si sous '''Réglages > BuddyPress > Options''' la synchronisation des profils est activée, elle agit sur le nom de l'utilisateur du compte WordPress, sur les noms affichés sur le site et sur le champ primaire de BP, dans le cas où le nom complet est modifié via l'admin de WP.
 
-===Synchronisation de BuddyPress à WP ===
+L'option est '''désactivée'''. On utilise des fonctions personnalisées pour synchroniser le nom.
+
+=== Fonctionnement par défaut avec la synchro active ===
+
+==== De BuddyPress à WP ====
 fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code> 
 fonction <code>xprofile_sync_wp_profile( $user_id = 0 )</code>
 
@@ -13,46 +20,48 @@ Cherche un espace dans le contenu du champ primaire.
 * elle remplace également les champs du comptes WP: "non affiché" et "pseudo" par le contenu du champ primaire
 Elle est appelée après l'édition du profil.
 
-=== synchronisation de WP à BP ===
+==== De WP à BP ====
 fichier <code>buddypress/bp-xprofile/bp-xprofile-functions.php</code>
 fonction <code>xprofile_sync_bp_profile( &$errors, $update, &$user )</code>)
 
 Remplace le contenu du champ primaire par le "nom affiché" lorsqu'on édite le compte dans l'admin.
 
-=== affichage ===
+==== Affichage ====
 * fichier <code>buddypress/bp-members/bp-members-functions.php</code>
 * fonction <code>bp_core_get_user_displayname( $user_id_or_username )</code>
 * hook <code>return apply_filters( 'bp_core_get_user_displayname', get_the_author_meta( 'display_name', $user_id ), $user_id );</code>
 
 La fonction d'affichage du nom de BP peut être filtrée pour modifier ce qu'elle retourne, par défaut le champs "nom affiché de WP.
 
-=== Mise en place ===
+=== Mise en place de la synchro sur le site ===
 * ajout des champs prénom et nom comme obligatoires
 * synchro de BP désactivée
-* champ primaire "prénom nom" (pseudo par défaut) désactivé via <code>kinogeneva-settings/functions/buddypress/xprofile_hide.php</code>
+* champ primaire "prénom nom" (pseudo par défaut) désactivé via <code>kinogeneva-settings/inc/buddypress/xprofile_hide.php</code> fonction <code>kino_exclude_fields</code> (champ primaire, id 1)
 
-* synchro au moment de l'édition du profil pour remplir les champs nom, prénom "non affiché" et "pseudo" du profil WP via <code>functions/buddypress/xprofile_actions.php</code>.
-* synchro si le compte est modifié dans l'admin via <code>functions/buddypress/bp-profile.php</code>
+* synchro au moment de l'édition du profil pour remplir les champs nom, prénom "non affiché" et "pseudo" du profil WP via <code>kinogeneva-settings/inc/buddypress/xprofile_actions.php</code> (voir case <code>complet-id</code>).
+* synchro si le compte est modifié dans l'admin via <code>kinogeneva-settings/inc/buddypress/bp-profile.php</code> fonction <code>kino_xprofile_sync_bp_profile</code>
 * lors de la mise en place, les infos existantes de la table des utilisateurs ont été utilisées pour remplir les nouveaux champs
 
-==Email==
-Le champs email xprofile ne se synchronise pas avec l'email du compte WP.
+== Email du membre==
+Le champs email xprofile ne se synchronise pas avec l'email du compte WP (même avec la synchro BP active).
 
 * Si l'on écrit aux membres avec MailPoet, ils reçoivent le courriel sur l'email du compte WP
 * s'ils demandent la réinitialisation du mot de passe, le message arrive également sur le mail renseigné dans WP.
-* pour modifier le mot de passe, il est obligatoire de passer par le formulaire frontend (sous profil > réglages). Le changement de mail du compte WP ne fonctionne pas via le backend (on ne reçoit jamais l'email de validation).
+* Le changement de mail du compte WP ne fonctionne pas via le backend (on ne reçoit jamais l'email de validation).
 * recherche de membre: la barre de recherche ne tient pas compte de l'adresse e-mail du compte wp.
 
-=== Mise en place ===
+=== Mise en place de la synchro sur le site ===
 * Le mail pourrait cependant être synchronisé via un hook sur l'édition du profil, ce qui permettrait de maintenir à jour les e-mails des comptes WP.
-* La prod ne désire pas une telle synchronisation pour le moment (19.11.2019)
+* La prod '''ne désire pas''' une telle synchronisation pour le moment (19.11.2019)
 
+== Mot de passe du membre ==
+Pour modifier le mot de passe, il est obligatoire de passer par le formulaire frontend (sous profil > réglages).
 
 = Champs et groupes de champ de profile =
 
 Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress. 
 
-== Agir sur les champs ==
+== Comment agir sur les champs ==
 * Récupérer le contenu d'un champ xprofile
 ** <code>bp_get_profile_field_data( array( 'field_id' => $field_id, 'user_id' => $user_id ) )</code>
 ** <code>xprofile_get_field_data( $field_id,  $user_id )</code>
@@ -64,7 +73,7 @@ Buddypress ajoute des champs supplémentaires aux utilisateurs de WordPress.
 == Organisation des champs ==
 Il est possible de grouper les champs par Groupes de champs. C'est ce que nous faisons pour le Kino, voici les groupes de champs utilisés (sous Utilisateurs > Champs de profil):
 
-* Groupe "primaire": ce premier groupe de champs est celui que l'on remplit lors de l'inscription initiale sur le site. Il ne comprend que l'acceptation des conditions d'utilisation et ne sera plus affiché par la suite (cf. plus bas)
+* Groupe "primaire": ce premier groupe de champs est celui que l'on remplit lors de l'inscription initiale sur le site. Il ne comprend que l'acceptation des conditions d'utilisation et n'est plus affiché par la suite, lorsque le membre édite son profile (cf. plus bas).
 
 Les groupes de champs suivants ne peuvent être remplis qu'après validation de l'adresse email.
 * Profil Kinoïte
@@ -83,7 +92,7 @@ Les groupes de champs suivants ne peuvent être remplis qu'après validation de 
 
 L'exclusion d'un champ ou groupe de champ permet de le désactiver complètement. Les données précédemment saisies ne sont pas altérées.
 
-Le code est dans le fichier <code>kinogeneva-settings/buddypress/xprofile_hide.php</code>.
+Le code est dans le fichier <code>kinogeneva-settings/inc/buddypress/xprofile_hide.php</code>.
 
 Il utilise deux hooks:
 * <code>bp_after_has_profile_parse_args</code>
@@ -99,7 +108,7 @@ Le premier permet de définir les champs et les groupes de champs interdits à l
 # Le plugin KinoGeneva Settings agit sur ces niveaux de visibilité pour p.ex cacher certains champs "vue admin" au membre lui-même. C'est le cas notamment de l'onglet bénévole qui inclut plusieurs champs qui servent pour définir des options qui seront ensuite utilisées dans les formulaires de recherche.
 # l'outil de recherche avancée n'est altéré par aucun de ces réglages (BuddyPress ou KinoGeneva settings) - il s'agit donc de vérifier que dans l'outil de recherche avancée, l'on ne met pas à disposition des champs de recherche que l'on souhaite réserver aux admins.
 # Si aucun champ de l'onglet n'est visible publiquement, alors l'onglet ne s'affiche pas quand on regarde le profil en tant que membre. La visibilité des champs dépend des réglages tels que décrit ci-dessus: réglages BuddyPress et code KinoGeneva Settings. C'est le cas notamment de l'onglet bénévoles, lorsqu'on visite en tant que non admin le profil d'un autre membre.
-# un 4ème niveau de filtres est appliqué par le thème. Comme des fichiers d'affichage personnaisés sont définis, on cache les groupes de champs dont les infos sont redondantes (sauf pour les admins).
+# un 4ème niveau de filtres est appliqué '''par le thème'''. Comme des fichiers d'affichage personnalisés sont définis, on cache les groupes de champs dont les infos sont redondantes (sauf pour les admins).
 
 
 === Affichage conditionnel ===
@@ -111,32 +120,46 @@ Le plugin "Conditional Profile Fields for BuddyPress" est installé pour affiche
 
 '''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés'''. Si des affichages conditionnel sont réglés sur une des checkbox, il s'agit de ré-éditer l'affichage conditionnel pour cocher la bonne valeur parmi les options.
 
-=== Valider / désactiver des champs ===
+=== Validation / désactivation des champs ===
 
-Par défaut, BuddyPress ne retourne pas d'erreur de validation à l'édition du profil.
+==== Modification temporaire du core de BuddyPress ====
 
-==== librairie ====
+Par défaut, BuddyPress retourne une erreur de validation à l'édition du profil si le champ est obligatoire '''après l'enregistrement''' (après que le formulaire soit envoy).
+Cependant, l'erreur n'est pas affichée sur le site car les boutons d'enregistrement d'un onglet, qui normalement ré-affiche le même onglet, sont redéfinis pour amener le membre à l'onglet suivant. 
+
+En cas d'erreur de validation, le contenu de l'onglet '''n'est par défaut pas enregistré''' mais le membre '''n'en est pas informé'''.
+
+Actuellement, le caractère obligatoire est défini depuis l'interface d'édition des champs de BuddyPress. Seuls quelques champs sont définis comme obligatoire via du code sur mesure, dans le cas de champs ''conditionnellement obligatoires''.
+
+'''Résultat:''' si un champ obligatoire est masqué via le code sur mesure, il est tout de même testé par BuddyPress. Le code renvoie une erreur de validation (le contenu de l'onglet n'est pas enregistré, le membre n'est pas informé).
+
+'''Mesure temporaire:''' le problème a été constaté au début des inscriptions de l'édition 2020. La solution temporaire a été de modifier le code du core de BuddyPress dans le fichier <code>buddypress/bp-xprofile/screens/edit.php:59</code>pour commenter la ligne 59 : définition de <code>$errors = true</code>
+
+''' A faire'''': Modifier la gestion des champs obligatoires.
+
+==== Librairie ====
 Pour assurer la validation des champs remplis côté navigateur, on utilise une librairie jQuery: jQuery Form Validator, par Victor Jonsson ([http://formvalidator.net documentation]).
-La librairie est chargée (si édition de profil) depuis le CDN de la librairie par le fichier <code>functions/buddypress/bp-profile.php</code> du plugin KinoGeneva Settings.
 
-==== code perso ====
+La librairie est chargée (si édition de profil) depuis le CDN de la librairie par le fichier <code>kinogeneva-settings/inc/buddypress/bp-profile.php</code> du plugin KinoGeneva Settings.
 
-Les validations actives sur le site KinoGeneva sont dans le fichier <code>/js/edit-profile.js</code>
-Le fichier contient des valeurs chargées en même temps que le script, dans <code>functions/buddypress/bp-profile.php</code>.
+==== Code perso ====
 
-Les valeurs chargées sont p.ex les ids des champs BP.
+Les validations actives sur le site KinoGeneva sont dans le fichier <code>kinogeneva-settings/js/edit-profile.js</code>
 
-'''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés''' - il s'agit alors de mettre à jour le fichier contenant les ids des champs: <code>functions/buddypress/bp-fields.php</code>.
+Le fichier contient des variables chargées par la localisation du script, dans <code>kinogeneva-settings/inc/buddypress/bp-profile.php</code>, p.ex les ids des champs BP.
+
+'''Lorsqu'on modifie un champ de type ''checkbox'', les ids des champs sont également modifiés''' - il s'agit alors de mettre à jour le fichier contenant les ids des champs: <code>kinogeneva-settings/inc/buddypress/bp-fields.php</code>.
 
 * on empêche la navigation dans les onglets
 
 * on applique les validations
 ** validation standards sur les champs obligatoires
-** Limitation de longueur sur le champ "Présentez-vous"
-** Limitation de longueur sur "Mes motivations"
-** rôles Kabaret disponibles dépendent des rôles plateforme sélectionnés
-** champs rendus obligatoires pour certains rôles (CV, liens, ...)
-** rôle réal soumis à validation de la prod
+** validation spécifiques et conditionnelles, notamment
+*** Limitation de longueur sur le champ "Présentez-vous"
+*** Limitation de longueur sur "Mes motivations"
+*** rôles Kabaret disponibles dépendent des rôles plateforme sélectionnés
+*** champs rendus obligatoires pour certains rôles (CV, liens, ...)
+*** rôle réal soumis à validation de la prod
 
 * On ajoute les affichages conditionnels
 ** scénario à soumettre?
