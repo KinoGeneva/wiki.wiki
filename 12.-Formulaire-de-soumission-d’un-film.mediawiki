@@ -1,10 +1,50 @@
-== Formulaire de soumission d’un film==
+== Depuis 2020 ==
 
 A ce jour (oct. 2019) les projets de film d'une édition du Kabaret sont soumis via une formulaire frontend dont les champs sont gérés par le plugin ACF (plusieurs groupes de champs).
 
 Des contenus personnalisés de type "portfolios" sont créés et édités. Chaque portfolio est associé au projet par son identifiant unique.
 
 Ainsi les projets de l'édition précédente peuvent facilement être publiés dans la rubrique dédiée l'an d'après.
+
+=== Affichage frontend ===
+
+1. Templates dans le thème actif : <code>themes/kleo-child-new/buddypress/groups/</code>
+
+2. Voir sous <code>/kinogeneva-settings/templates/buddypress/</code>:
+
+* <code>projet-besoins.php</code>: affiche les besoins, appelé : 
+** dans '''le thème''' par le fichier <code>themes/kleo-child-new/buddypress/groups/single/projet-full.php</code> pour la vue d'un projet
+** par le hook <code>bp_directory_groups_item</code> dans le fichier <code>kinogeneva-settings/inc/buddypress/bp-projets.php</code> fonction <code>kgs_display_projets_besoins</code>
+* <code>projet-form.php</code>: formulaire de soumission d'un projet, affiché sur le groupe BP, par le hook <code>bp_actions</hook> dans le fichier <code>kinogeneva-settings/inc/buddypress/bp-projets.php</code>, fonction <code>add_group_tab</code>
+* <code>projets-search.php</code>: formulaire de recherche avancée d'un projet de film, , appelé par le hook <code>bp_before_groups_loop</code> dans le fichier <code>kinogeneva-settings/inc/buddypress/bp-projets.php</code> fonction <code>kgs_projet_search</code>
+
+3. Voir fichier <code>kinogeneva-settings/inc/buddypress/bp-projets.php</code>
+
+* <code>kgs_projet_search</code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+* <code></code>: 
+
+
+== Anciennes informations ==
+
+=== Formulaire de soumission d’un film===
 
 Ce formulaire pourrait servir:
 
@@ -14,7 +54,7 @@ Ce formulaire pourrait servir:
 En effet, selon comment évolue l’espace de travail collaboratif autour d’un projet de film (‘Groupe’ dans BuddyPress) auquel on associera des profils, des fonctions, des textes, des images, etc., on peut imaginer implémenter une fonction “soumettre le film fini” qui redirige vers une page de soumission d’un film contenant le formulaire formidable dans lequel les champs seraient pré-remplis.
 L’utilisateur vérifie et/ou corrige éventuellement des données avant d’envoyer le film à l’administrateur.
 
-== Différents types de soumission==
+=== Différents types de soumission===
 
 Selon type de “projets de film”, distinguer les types de soumission:
 
@@ -24,7 +64,7 @@ Selon type de “projets de film”, distinguer les types de soumission:
 
 Cela peut se faire par une taxonomie “type de films”.
 
-== Validation d’une soumission===
+=== Validation d’une soumission===
 
 Décider si l’étape de validation (via le formulaire formidable) est la même pour tous les types de films (et on retrouve un champs à choix avec les 3 “types de films” dans le formulaire), ou si elle varie selon les types de soumissions (3 pages de validation différentes).
 
