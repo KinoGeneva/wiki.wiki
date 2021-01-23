@@ -29,15 +29,16 @@ Le terme du rôle réalisateur·trice comprend des sous-termes. Les réals tous 
 == ajout dans les groupes ==
 
 Cela se fait durant deux moments principaux:
-# au moment où l'utilisateur·trice enregistre son profil, avec le hook <code>xprofile_updated_profile</code>, cf. <code>functions/buddypress/xprofile_actions.php</code>
-# via la page admin de validation des réals, cf. <code>functions/kino-admin.php</code>
+# au moment où l'utilisateur·trice enregistre son profil, avec le hook <code>xprofile_updated_profile</code>, cf. <code>kinogeneva-settings/inc/buddypress/xprofile_actions.php</code> fonction <code>kino_xprofile_field_to_groups</code>
+# via la page admin de validation des réals, cf. <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> fonction <code>kino_wp_ajax</code>
 
 == fonctions utiles ==
-Localisées dans le fichier <code>functions/user-group.php</code>
+Localisées dans le fichier <code>kinogeneva-settings/inc/user-group/user-group_functions.php</code>
 
 * récupération de tous les utilisateurs d'un groupes par son ''slug'' <code>kino_get_users_ids_by_groups( array( $taxonomy, $term_slug ) )</code>
 * supprimer les utilisateurs du user-group "compte-test" <code>kino_remove_test_users( $user_ids )</code>
 * retourne les termes d'une taxonomie utilisateur sous forme de array slug => name <code>kino_get_user_terms( $user_id, $taxonomy )</code>
+* récupère les termes et la hiérarchie d'une taxonomie <code>kgs_get_terms_hierarchical( $taxonomy )</code>
 
 = ancien fonctionnement =
 NOTE: Starting in 0.2.1 you can use the wp_get_users_of_group() function!
