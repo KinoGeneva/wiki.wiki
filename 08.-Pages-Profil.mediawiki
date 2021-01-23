@@ -41,6 +41,7 @@ Pour permettre un changement de thème prochain, tous les éléments de personna
 ** mise à jour du prénom / nom (cf. synchronisation des profils)
 ** définit l'avatar BP par la photos du profil.
 ** gestion du marqueur sur les cartes des lieux de tournage
+* <code>kinogeneva-settings/inc/buddypress/xprofile_hide.php</code> : gère les groupes de champs ou champs exclus conditionnellement
 
 == fichiers du thème ==
 
