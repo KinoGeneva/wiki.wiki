@@ -18,9 +18,9 @@ Une carte de type "multi-couche" est affichée sur le site KinoGeneva, c'est la 
 
 L'[https://www.mapsmarker.com/kb/reference/database-api/ API de MapsMarker v4. ] permet de crééer et de mettre à jour les marqueurs en interaction avec les actions sur le site. Ici nous l'utilisons pour créer et/ou de mettre à jour un marqueur pour chaque lieu de tournage proposé par un membre de la communauté via son profile (BP Xprofile), sous l'onglet Kabaret.
 
-Le code est ajouté dans le plugin KinoGeneva Settings, fichier <code>buddypress/xprofile_field_to_mapsmarker.php</code>. Il utilise le hook <code>xprofile_updated_profile</code>.
+Voir fichier <code>kinogeneva-settings/inc/buddypress/xprofile_actions.php</code> (case <code>possible-tournage</code>).
 
-Les paramètres des marqueurs peuvent pour le moment être modifiés seulement directement dans le code:
+Les paramètres des marqueurs peuvent sont modifiables dans le code:
 * titre du marqueur
 * description
 * L'icone associée
@@ -32,7 +32,7 @@ A ce stade, aucune solution adéquate n'a été trouvée pour insérer plusieurs
 
 Ils sont ajoutés manuellement par la prod en utisant le backend de WordPress, sous le menu Cartes > repères.
 
-L'éditeur de la description est visuel est support l'ajout d'une ou plusieurs images.
+L'éditeur de la description est visuel et supporte l'ajout d'une ou plusieurs images.
 
 == Archives ==
 
