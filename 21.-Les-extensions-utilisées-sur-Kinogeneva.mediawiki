@@ -1,6 +1,21 @@
-= Les extensions utilisées sur Kinogeneva= 
+== Licences d'utilisations ==
+
+1) Cela fait un moment maintenant que le thème et l'éditeur de page n'ont plus été mis à jour, puisque cela nécessite une clé de licence que
+vous n'avez pas. Cela risque à terme de générer des dysfonctionnements, surtout avec les récentes revues du code de WordPress.
+
+Voici le site du thème: https://seventhqueen.com/themes/kleo/
+
+La licence annuelle est à 59$ et vient je crois avec l'éditeur de page. Seule la licence pour le thème est a priori requise. Si vous avez le budget pour ça, ce serait plus qu'utile.
+
+2) Il y a une extension permettant de générer des cartes avec des marqueurs. Cette extension aussi nécessite une licence annuelle pour permettre la mise à jour du code. Idéalement il faudrait la renouveler, pour les mêmes raisons. 
+Voici le lien du plugin : https://www.mapsmarker.com/
+
+La licence annuelle revient $ 39$.
+
 
 == Extensions Actives==
+
+''Note'' - pas mis à jour récemment. Pour voir les extensions utilisées, aller sur [https://kinogeneva.ch/wp-admin/plugins.php l'admin du site].
 
 * KinoGeneva Settings = plugin maison
 * Advanced Cron Manager = pour gestion des "moulinettes"
