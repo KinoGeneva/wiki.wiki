@@ -1,14 +1,41 @@
 Les pages kino-admin et kino-print sont des contenus personnalisés ajoutés à WordPress par le plugin KinoGeneva Settings.
 
-=== Affichage ===
+== Affichage ==
 
-Le contenu de la page appelée est inséré:
-* pour les pages kino-admin: par le hook <code>the_content</code> dans le fichier <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> fonction <code>kgs_admin_content</code>
-* pour les pages kino-print : par le hook <code>template_redirect</code> dans le fichier <code>kinogeneva-settings/inc/kino-print.php</code> fonction <code>kino_print_redirect</code>. A la différence des pages Admin, les pages imprimables contiennent le html complet et leur propre feuilles de style, voir sous <code>kinogeneva-settings/css/</code>
+* '''Admin''' Le template <code>page.php</code> du thème actif est automatiquement appelé à l'affichage pour la mise en forme générale du CPT. Le contenu de la page est complété par le contenu correspondant, situé dans le répertoire <code>kinogeneva-settings/templates/kino-admin</code> du plugin, le nom du fichier correspondant au slug de la page appelée.
 
-Les deux fonctions appelées incluent le template de la page spécifique appelée, qui sont dans les répertoires <code>kinogeneva-settings/templates/kino-admin</code> et <code>kinogeneva-settings/templates/kino-print</code>.
+* '''Impression''' Les templates kino-print remplacent le template du thème actif, ils sont située dans le répertoire <code>kinogeneva-settings/templates/kino-print</code> du plugin, le nom du fichier correspondant au slug de la page appelée. 
 
-=== Fonctions ===
+* Ces manipulations de template sont situées respectivement dans les fichiers <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> fonction <code>kgs_admin_content</code> et <code>kinogeneva-settings/inc/kino-print.php</code> fonction <code>kino_print_redirect</code> du plugin. Elles utilisent les hooks <code>template_redirect</code> et <code>the_content</code>.
+
+* A la différence des pages Admin, les pages imprimables contiennent le html complet et leur propre feuilles de style, voir sous <code>kinogeneva-settings/css/</code>
+
+==Ajouter une page de gestion==
+
+* créer une nouvelle page sous le menu ''Pages Admin'' ou ''Impressions'' du backend.
+* '''Admin''': Si du contenu est saisi dans la page, il sera inséré avant le contenu personnalisé.
+* insérer le fichier qui contient le contenu de la page. Le nom du fichier doit correspondre au slug de la page Admin/Impression.
+
+== Actions depuis les vues admin ==
+
+Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> et par le code jquery du fichier <code>kinogeneva-settings/js/kino-admin.js</code> du plugin KinoGeneva Settings.
+
+* sur les groupes (user-group) d'utilisateurs: réalisateurs plateforme et réalisateurs kabaret
+* sur les champs de profil des utilisateurs: réalisateurs plateforme et réalisateurs kabaret ('''à revoir?''')
+* sur les usermeta personnalisés qui servent à stocker les commentaires de la prod
+* sur la comptabilité (user-group). 
+
+=== Comptabilité : Ajout / manipulation des montants ===
+
+* [https://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-compta depuis l'admin], créer le user-groupe compta correspondant en '''prenant garde à respecter la syntaxe''', p.ex "inscription-25", "repas-125-offert":
+** l'objet: "inscription", "repas", ...
+** montant: "25", "100",...
+** si offert, l'indiquer en dernier
+* ajouter les slugs des groupes dans les fichiers <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> (fonction <code>kino_wp_ajax()</code>) et <code>kinogeneva-settings/js/kino-admin.js</code> du plugin kinogeneva-settings.
+* ne pas oublier l'action "reset"!
+* éditer le template <code>kinogeneva-settings/templates/kino-admin/inscriptions.php</code> du plugin.
+
+== Fonctions utilisées ==
 
 * Fichier <code>kinogeneva-settings/inc/user-group/kino-admin.php</code>
 ** <code>kino_admin_scripts</code>: charge les styles et scripts pour les pages kino-admin
@@ -24,41 +51,3 @@ Les deux fonctions appelées incluent le template de la page spécifique appelé
 ** <code>kgs_return_niveau</code>: retourne le niveau abrégé
 ** <code>kino_register_post_type_kino_print</code>: créé le contenu CPT des pages imprimables
 ** <code>kinorole_testing</code>: plus utilisé 
-
-
-===Ajouter une page de gestion===
-
-* créer une nouvelle page sous le menu ''Pages Admin'' ou ''Impressions'' du backend.
-* '''Admin''': Si du contenu est saisi dans la page, il sera inséré avant le contenu personnalisé.
-* insérer le fichier qui contient le contenu de la page. Le nom du fichier doit correspondre au slug de la page Admin/Impression.
-
-=== Actions depuis les vues admin ===
-
-Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> et par le code jquery du fichier <code>kinogeneva-settings/js/kino-admin.js</code> du plugin KinoGeneva Settings.
-
-==== Comptabilité : Ajout / manipulation des montants ====
-
-* [https://kinogeneva.ch/wp-admin/edit-tags.php?taxonomy=user-compta depuis l'admin], créer le user-groupe compta correspondant en '''prenant garde à respecter la syntaxe''', p.ex "inscription-25", "repas-125-offert":
-** l'objet: "inscription", "repas", ...
-** montant: "25", "100",...
-** si offert, l'indiquer en dernier
-* ajouter les slugs des groupes dans les fichiers <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> (fonction <code>kino_wp_ajax()</code>) et <code>kinogeneva-settings/js/kino-admin.js</code> du plugin kinogeneva-settings.
-* ne pas oublier l'action "reset"!
-* éditer le template <code>kinogeneva-settings/templates/kino-admin/inscriptions.php</code> du plugin.
-
-== Ancien fonctionnement ==
-
-===Affichage===
-* '''Admin''' Le template <code>page.php</code> du thème actif est automatiquement appelé à l'affichage. Le contenu de la page est complété par le contenu correspondant, situé dans le répertoire <code>kino-admin</code> du plugin, le nom du fichier correspondant au slug de la page appelée.
-* '''Impression''' Les templates kino-print remplacent le template du thème actif, ils sont située dans le répertoire <code>kino-print</code> du plugin, le nom du fichier correspondant au slug de la page appelée. 
-* Ces manipulations de template sont situées respectivement dans les fichiers <code>kino-admin.php</code> et <code>kino-print.php</code> du plugin. Elles utilisent les hooks <code>template_redirect</code> et <code>the_content</code>.
-
-
-=== Actions depuis les vues admin ===
-
-Elles sont gérées par la fonction <code>kino_wp_ajax</code> du fichier <code>kino-admin.php</code> et par le code jquery du fichier <code>js/kino-admin.js</code> du plugin KinoGeneva Settings.
-
-* sur les groupes (user-group) d'utilisateurs: réalisateurs plateforme et réalisateurs kabaret
-* sur les champs de profil des utilisateurs: réalisateurs plateforme et réalisateurs kabaret ('''à revoir?''')
-* sur les usermeta personnalisés qui servent à stocker les commentaires de la prod
-* sur la comptabilité (user-group). 
