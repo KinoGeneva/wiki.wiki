@@ -1,10 +1,6 @@
-= Interface & terminologie Projet de film=
+Ces informations datent de la mise en place. A ce jour (édition 2020), je ne sais pas si elles sont à jour. 
 
 == FICHE PROJET DE FILM==
-
-On utilise le plugin ACF pro. Les groupes de champs définis dans le plugin sont intégrés à la fiche projet, éditable via un menu ajouté sur l'entête du projet. 
-
-Les champs: titre, description, session sont liées au projet et ne sont pas dans les champs ACF de la fiche projet.
 
 On part dans une version FR pour tout ce qui est taxonomie, catégories, etc. On les traduira par la suite via Polylang
 
