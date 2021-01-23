@@ -54,6 +54,8 @@ Ainsi les projets de l'édition précédente peuvent facilement être publiés d
 
 == Anciennes informations ==
 
+Voir aussi [https://github.com/KinoGeneva/wiki/wiki/OLD-Fonctionnement-Projets Fonctionnement Projets] pour des détails sur les besoins identifiés lors de la mise en place.
+
 === Formulaire de soumission d’un film===
 
 Ce formulaire pourrait servir:
