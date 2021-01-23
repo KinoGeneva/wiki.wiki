@@ -18,7 +18,29 @@ Pour permettre un changement de thème prochain, tous les éléments de personna
 ** <code>kino_xprofile_sync_bp_profile</code>: Remplis les champs xprofile 'prénom' et 'nom' au moment où l'utilisateur est édité dans le backend
 ** Constante <code>BP_DEFAULT_COMPONENT</code>: Définit le composant (premier onglet affiché) par défaut sur le profile 
 ** <code>remove_xprofile_links</code>: Supprime les liens sur les champs de profil
-
+* <code>kinogeneva-settings/inc/buddypress/bp-user-fields.php</code> Fonctions utilisées pour gérer les profils.
+** <code>extract_emails</code>: retourne l'attribut 'href=mailto' d'un lien mail au format html
+** <code>extract_images</code>: récupère les attributs 'src' d'images au format html
+** <code>skip_accents</code>: retourne une chaîne de caractères sans les accents
+** <code>extract_links</code>: récupère le href d'un lien de profil sans le html
+** <code>kgs_get_user_xfields</code>: retourne les valeurs xprofile pour un·e utilisateur·trice d'une liste de champs de champs
+** <code>kgs_get_xfield</code>: récupère les valeurs d'un champ de profil pour tous les utilisateurs
+** <code>get_short_niveau</code>: retourne le niveau au format abrégé
+** <code>kino_check_real_checkbox</code>: coche la checkbox "réal" sur les champs de profil de rôles
+** <code>kino_uncheck_real_checkbox</code>: décoche la checkbox "réal" sur les champs de profil de rôles
+** <code>kino_uncheck_role_checkbox</code>: décoche la checkbox de rôle sur le champ de profil rôle Kabaret
+** <code>get_required_fields</code>: retourne les ids des champs obligatoires tels que définis dans les champs xprofile, indexés par onglet
+** <code>get_user_required_fields</code>: teste tous les champs requis dans les profils des ids utilisateurs·trice reçus et retourne un tableau des champs manquants indexé par onglet
+** <code>kgs_get_ids_by_empty_xfield</code>: récupère les ids dont le champ de profil renseigné est vide
+** <code>kino_user_fields_auto</code>: plus utilisé
+** <code>kino_user_participation</code>: retourne un tableau indexé de la participation d'un membre
+** <code>kino_process_niveau</code>:  plus utilisé
+* <code>kinogeneva-settings/inc/buddypress/xprofile_actions.php</code>: actions effectuées au moment de l'enregistrement d'un onglet:
+** placement des utilisateur dans les user-group en fonction des données xprofile
+** pour les réal, agit dans certains cas sur la donnée du profil (cocher / décocher la participation du membre comme réal).
+** mise à jour du prénom / nom (cf. synchronisation des profils)
+** définit l'avatar BP par la photos du profil.
+** gestion du marqueur sur les cartes des lieux de tournage
 
 == fichiers du thème ==
 
