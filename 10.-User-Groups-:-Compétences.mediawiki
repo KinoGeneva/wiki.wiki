@@ -27,6 +27,10 @@ Exemple: https://kinogeneva.ch/impression-fiches/?kinorole=postprod
 
 ==Comment les kinoïtes sont-ils classés dans ces groupes?==
 
+'''Depuis 2020''': voir <code>kinogeneva-settings/inc/kgs_cron.php</code> fonction <code>kgs_competences</code>
+
+'''Avant 2020''':
+
 Cette action est effectuée par le script "kino_super_moulinette" qui, lorsque l'extension Kino-Moulinette est active, va s'exécuter une fois par heure. Elle va classer les inscrits dans les groupes, en fonction des champs de leur profil.
 
 Il existe une fonction, dans kinogeneva-settings, pour ajouter un membre à une compétence: kino_add_to_comp(). 
