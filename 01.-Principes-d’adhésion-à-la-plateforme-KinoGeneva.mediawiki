@@ -37,5 +37,7 @@ Particularité: un membre ayant plusieurs compétences (par ex. un réalisateur 
 
 Enfin, un membre de la plateforme ne participe pas nécessairement au Kino Kabaret, on peut filtrer les membres participants sur le front-end pour ne pas montrer des profils de personnes absentes, à l'aide de la recherche avancée.
 
-
+==== Onglet Kabaret ====
+Pour l'édition du Kabaret de l'année, on insère une case à cocher sur le premier onglet de profil. Il existe une case par édition, ce qui permet de stocker la participation aux différentes éditions.
+L'onglet Kabaret apparaît si la case de participation est cochée.
 
