@@ -6,6 +6,18 @@ Pour permettre un changement de thème prochain, tous les éléments de personna
 
 == fichiers du plugin ==
 
+* <code>kinogeneva-settings/inc/buddypress/bp-fields.php</code>
+** <code>kino_test_fields</code>: Associe les identifiants de champs BP à des noms qui sont utilisés - dans le cas de changement d'identifiant, seul ce fichier doit être mis à jour
+** <code>kino_test_accounts</code>: plus utilisé, remplacé par une option dans les réglages du plugin
+* <code>/kinogeneva-settings/inc/buddypress/bp-profile.php</code>
+** <code>kino_add_member_subnav</code> : ajout de liens au sous menu de navigation du profil membre
+** <code>bp_edit_profile_scripts</code>: inclusion de la bibliothèque 'form validator'
+** <code>kino_xprofile_remove_rich_text</code>: désactive tinymce sur buddypress xprofile
+** <code>kino_custom_profile_edit_fields</code>: texte d'aide de la vidéo comédien
+** <code>bp_after_profile_edit_content</code>: sert pour effectuer une redirection après l'édition du profil, sur le dernier onglet
+** <code>kino_xprofile_sync_bp_profile</code>: Remplis les champs xprofile 'prénom' et 'nom' au moment où l'utilisateur est édité dans le backend
+** Constante <code>BP_DEFAULT_COMPONENT</code>: Définit le composant (premier onglet affiché) par défaut sur le profile 
+** <code>remove_xprofile_links</code>: Supprime les liens sur les champs de profil
 
 
 == fichiers du thème ==
