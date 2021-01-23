@@ -14,7 +14,15 @@ La page "films" est la **page archive** du portfolio. Elle utilise le template *
 
 ===Template d'un film unique===
 
-Utilise le template de Kleo, **single-portfolio.php**
+'''Depuis 2020:'''
+
+Utilise du template <code>kinogeneva-settings/templates/portfolio/single-portfolio.php</code> appelé par le hook <code>the_content</code>, voir fichier <code>kinogeneva-settings/inc/portfolio-films.php</code>.
+
+Le template affiche les données assignées aux projets (groupes de travail BuddyPress), qui sont gérées par ACF.
+
+'''Avant 2020''': 
+
+Utilise le template de Kleo, ''single-portfolio.php''
 
 ===Template des catégories===
 
@@ -22,9 +30,9 @@ Les films sont classifiés avec une taxonomie, "portfolio-category". Les pages d
 
 Un filtre permet de modifier le "slug" de portfolio-category: 
 
-{{{
-apply_filters( 'kleo_portfolio_cat_slug', 'portfolio-category' )
-}}}
+ apply_filters( 'kleo_portfolio_cat_slug', 'portfolio-category' )
+
+''' Depuis 2020''': la fonction est renommée <code>kino_portfolio_cat_slug</code> et est dans le fichier <code>kinogeneva-settings/inc/portfolio-films.php</code>.
 
 Nous l'utilisons pour changer le slug en "lesfilms", afin d'avoir des permaliens comme ceci: http://kinogeneva.ch/lesfilms/kabaret-2014/
 
@@ -39,6 +47,8 @@ Le filtrage repose sur Isotope (dans kleo/assets/js/app.js - ligne 1671), il se 
 La solution: au lieu de trier dynamiquement, les éléments du menu envoient vers les pages spécifiques des catégories (Kino 2015, Kino 2016...).
 
 Au lieu d'utiliser la fonction kleo_portfolio_items(), on a créé une nouvelle fonction, kino_film_category_filter() (dans functions/portfolio-films.php).
+
+''' Depuis 2020''': la fonction <code>kino_film_category_filter</code> est dans le fichier <code>kinogeneva-settings/inc/portfolio-films.php</code>.
 
 === Issues ===
 
