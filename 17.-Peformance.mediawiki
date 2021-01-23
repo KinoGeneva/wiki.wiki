@@ -1,4 +1,4 @@
-= Performance =
+''Notes'': information datant de l'édition 2018
 
 Suite à la migration sur un server Infomaniak Cloud, le site continue à présenter des lenteurs et à consommer beaucoup de RAM.
 
