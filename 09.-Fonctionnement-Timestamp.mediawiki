@@ -8,7 +8,11 @@ Utilité pour l'impression des badges: on peut imprimer à postériori les nouve
 
 À quel moment le champ est-il enregistré?
 
-Le champ est enregistré par le plugin Kino Moulinette, via une action qui est effectuée chaque heure.
+'''Depuis 2020''', la tâche cron est déplacée dans le fichier <code>kinogeneva-settings/inc/kgs_cron.php</code> et le plugin moulinette est supprimé.
+
+Le timestamp a été renommé pour '''timestamp_complete_2020'''. Le code du fichier doit être modifié lors d'une nouvelle édition pour modifier le nom de la donnée meta.
+
+''' Avant 2020''', Le champ est enregistré par le plugin Kino Moulinette, via une action qui est effectuée chaque heure.
 
 Attention: lors du passage au serveur Cloud Infomaniak en Novembre 2017, ce plugin a été temporairement désactivé. 
 
@@ -27,16 +31,20 @@ Dans les badges, on teste le champ de cette manière:
 
  'meta_query' => array(
    array(
-     'key' => 'kino_timestamp_complete_2018',
+     'key' => 'timestamp_complete_2020',
      'value' => $kinodate_offset,
      'type' => 'CHAR',
      'compare' => '>'
    )
  )
 
-Le paramètre kinodate_offset est défini à 720 heures, c.à.d. 30 jours. Cela prend tous les participans, le "timestamp" ayant été implémenté plus tard.
+Le paramètre kinodate_offset est défini à 720 heures, c.à.d. 30 jours. Cela prend tous les participants, le "timestamp" ayant été implémenté plus tard.
 
 Pages admin:
+
+'''Depuis 2020''': la prod a demandé la suppression de cette info des vues admin.
+
+'''avant 2020''':
 
 * Gestion bénévoles: information affichée
 * Gestion logements: information affichée
