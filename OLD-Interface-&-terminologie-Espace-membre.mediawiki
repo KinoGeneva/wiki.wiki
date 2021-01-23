@@ -1,4 +1,4 @@
-= Interface & terminologie Espace membre=
+Ces informations datent de la mise en place. A ce jour (édition 2020), je ne sais pas si elles sont à jour.
 
 == 1. home de l’espace==
 
