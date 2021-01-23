@@ -5,6 +5,9 @@ Ce wiki a été cloné de son ancien emplacement. De ce fait il est possible que
 On utilise depuis 2019 la syntaxe MediaWiki afin d'obtenir les tables des matières par page, la table des matières globale ne fonctionnant plus sur ce wiki même en activant la syntaxe creole.
 Il est possible que certaines page du wiki soit encore formatée avec l'ancienne syntaxe.
 
+==== Suivi par projets ====
+Différents [https://github.com/orgs/KinoGeneva/projects projets] ont été mis en place pour assurer le suivi des demandes et des modifications.
+
 ==== Syntaxe utilisée pour ce wiki jusqu'en 2019 ====
 
 Ce wiki utilise la syntaxe "Creole", notamment parce qu'elle permet de générer des tables des matières (ce que Markdown ne permet pas). Voici [http://www.wikicreole.org/ plus d'infos sur la syntaxe Creole], un [https://bitbucket.org/tlroche/aqmeii-na_n2o/wiki/CheatSheetPlus CheatSheet], et [https://confluence.atlassian.com/bitbucket/macro-reference-for-creole-markup-317195809.html des extras pour Bitbucket].
