@@ -1,11 +1,12 @@
 == Gestion des Logements==
 
-Maintenir le fonctionnement, mais ajouter un champ pour "PRISE DE NOTES" pour le staff
-(indiquer si X a été appelé, confirmé, etc).
+La [https://kinogeneva.ch/kino-admin/gestion-logements/ page admin des logements] a été revue pour l'édition 2020 selon les besoins de la personne qui gérait les logements de cette édition. Elle propose deux tableaux, ceux qui cherchent un logement et ceux qui logent.
 
-AFFICHAGE ADMIN: 
+Le fonctionnement des logements repose : 
 
-Créer seulement deux tableaux:
+* sur l'assignation à des groupes d'utilisateur de la taxonomie <code>user-logement</code> pour ceux qui sont logés lors de l'édition du profil, voir fichier <code>kinogeneva-settings/inc/buddypress/xprofile_actions.php</code>.
+* sur la création de termes de la même taxonomie pour ceux qui proposent, lors de la vue de la page admin des logements. Voir fichier <code>kinogeneva-settings/templates/kino-admin/gestion-logements.php</code>
 
-*Ceux qui cherchent
-*Ceux qui offrent
+Les logements sont assignés par la prod via la page admin, qui : 
+* met à jour les termes et inscrit des notes par des actions ajax. Voir <code>kinogeneva-settings/inc/user-group/kino-admin.php</code> fonction <code>kino_wp_ajax</code>.
+* propose un fichier d'export en CSV.
